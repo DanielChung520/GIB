@@ -1,0 +1,212 @@
+{
+  "form_name": "10001CIEP_MTRX",
+  "blocks": [
+    "BUTTON",
+    "GLOBAL",
+    "IEP_PACK_D",
+    "PARAMETER",
+    "SYSTEM",
+    "TOOLS"
+  ],
+  "items": {
+    "TOOLS": [
+      "FUNCTION_MODE"
+    ],
+    "PARAMETER": [
+      "BLOCK$",
+      "D$",
+      "DATEITEM$",
+      "FUNCTION_MODE$",
+      "FUNID$",
+      "I$",
+      "Q$",
+      "Q_FORM$",
+      "STD_Q_BLOCK$",
+      "U$"
+    ],
+    "SYSTEM": [
+      "CURRENT_BLOCK",
+      "CURRENT_FORM",
+      "CURRENT_ITEM",
+      "EVENT_WINDOW",
+      "MESSAGE_LEVEL",
+      "MODE"
+    ],
+    "GLOBAL": [
+      "BUBBLE_ITEM",
+      "DATETYPE",
+      "FUNID",
+      "P_DATE",
+      "USER"
+    ],
+    "BUTTON": [
+      "BEG_DATE",
+      "END_DATE",
+      "TRAN_CODE"
+    ],
+    "IEP_PACK_D": [
+      "PRT_TYPE"
+    ]
+  },
+  "tables": [
+    "BND_CTRL",
+    "BND_CUSTS",
+    "BND_CUSTS_M",
+    "BND_FLAG",
+    "BND_GROUP",
+    "BND_NON_GROUP_PRT_V",
+    "BND_PROC",
+    "BND_PROCMANAGER_TAIFLEXCHI_TO_ENGBND",
+    "BND_PRTMST",
+    "BND_TEST",
+    "BND_TRANS_IMP",
+    "BND_TRANS_IMP_SEQ",
+    "MSG_DATA",
+    "MSG_LOG",
+    "RLS_DATE",
+    "SC_FUNS",
+    "SC_FUNS_VERSION",
+    "SC_GROUP_M",
+    "SC_USER_FUNS",
+    "SC_USER_ROLE",
+    "STD_COLOR",
+    "STD_FRAME",
+    "STD_PRO_MENU",
+    "STD_Q",
+    "STD_Q_BLOCK",
+    "STD_Q_INS"
+  ],
+  "sql_selects": [
+    "select Description||' ('||Fun_name||')',Description into f_name ,v_desc from Sc_Funs",
+    "SELECT DESCRIPTION || '' ('' || FUN_NAME || '')'' ,DESCRIPTION FROM SC_FUNS",
+    "SELECT COUNT(1) INTO V_COUNT FROM BND_TRANS_IMP",
+    "SELECT COUNT(1) FROM BND_TRANS_IMP",
+    "SELECT COUNT(*) INTO V_CHECK FROM STD_Q",
+    "SELECT COUNT(*) FROM STD_Q",
+    "SELECT V_PROG_NAME||' '||FUNID_NAME INTO V_HELP_NAME FROM CT_FUNS",
+    "SELECT P_BLOCK_NAME||'.'||P_COLUMN_NAME ITEM_NAME,P_CONDITION,P_COLUMN_TYPE, P_COLUMN_VALUE,P_ATTRIBUTE,P_DISPLAY,P_ID,P_COLUMN_NAME FROM BND_TEST",
+    "SELECT P_COLUMN_NAME ,P_ATTRIBUTE,P_DISPLAY,P_COLOR INTO V_COLUMN_NAME,V_D_ATTRIBUTE,V_D_DISPLAY,V_D_COLOR FROM BND_TEST",
+    "SELECT P_COLUMN_NAME ,P_ATTRIBUTE,P_DISPLAY,P_COLOR INTO V_COLUMN_NAME,V_D_ATTRIBUTE,V_D_DISPLAY,V_D_COLOR FROM BND_TEST",
+    "SELECT P_BLOCK_NAME || ''.'' || P_COLUMN_NAME ITEM_NAME,P_CONDITION,P_COLUMN_TYPE,P_COLUMN_VALUE,P_ATTRIBUTE,P_DISPLAY,P_ID,P_COLUMN_NAME FROM BND_TEST",
+    "SELECT P_COLUMN_NAME,P_ATTRIBUTE,P_DISPLAY,P_COLOR FROM BND_TEST",
+    "SELECT P_COLUMN_NAME,P_ATTRIBUTE,P_DISPLAY,P_COLOR FROM BND_TEST",
+    "select Priv_I,Priv_U,Priv_D,Priv_Q from Sc_User_Funs",
+    "select Priv_I,Priv_U,Priv_D,Priv_Q from Sc_User_Funs",
+    "SELECT GROUP_CODE FROM SC_GROUP_M",
+    "SELECT GROUP_ID FROM SC_GROUP_M",
+    "SELECT GROUP_CODE FROM SC_GROUP_M",
+    "SELECT PRIV_I,PRIV_U,PRIV_D,PRIV_Q FROM SC_USER_FUNS",
+    "SELECT GROUP_CODE FROM SC_GROUP_M",
+    "SELECT GROUP_ID FROM SC_GROUP_M",
+    "SELECT GROUP_CODE FROM SC_GROUP_M",
+    "SELECT COUNT(1) FROM BND_TRANS_IMP",
+    "select * from fun_col_position",
+    "select * from fun_col_position_d",
+    "SELECT * FROM FUN_COL_POSITION",
+    "SELECT * FROM FUN_COL_POSITION_D",
+    "select funid,segment1||segment2||ver_type||b.fun_name,fun_type,meun_type,substr(b.fun_name,1,instr(b.fun_name,'_')-1) into v_funid,v_fun_name,v_fun_type,v_menu_type,v_sys from sc_funs",
+    "select fun_name,fun_type,meun_type ,substr(fun_name,1,instr(fun_name,'_')-1) into v_fun_name,v_fun_type,v_menu_type,v_sys from sc_funs",
+    "select Segment1||Segment2||ver_type||Fun_Name into a_function from Sc_Funs_version",
+    "SELECT FUNID,SEGMENT1 || SEGMENT2 || VER_TYPE || B.FUN_NAME ,FUN_TYPE,MEUN_TYPE,SUBSTR(B.FUN_NAME,1,INSTR(B.FUN_NAME,''_'') - 1 ) FROM SC_FUNS",
+    "SELECT FUN_NAME,FUN_TYPE,MEUN_TYPE,SUBSTR(FUN_NAME,1,INSTR(FUN_NAME,''_'') - 1 ) FROM SC_FUNS",
+    "SELECT COUNT(*) FROM STD_Q",
+    "SELECT * FROM IEP_ITXN_M_D_VIEW",
+    "SELECT * FROM IEP_ETXN_M_D_VIEW",
+    "SELECT * FROM IEP_ITXN_M_D_VIEW",
+    "SELECT * FROM IEP_ETXN_M_D_VIEW",
+    "SELECT DISTINCT D.CODE,D.NAME,M.ADDR FROM BND_CUSTS_M",
+    "select group_prt from bnd_group",
+    "SELECT PRT_NO,PRT_EDESC,UOM_RATE,BND_CTRL,PRT_UOM FROM BND_NON_GROUP_PRT_V",
+    "SELECT DISTINCT PRT_NO,PRT_EDESC,PRT_UOM FROM BND_PRTMST",
+    "SELECT DISTINCT PRT_UOM FROM BND_PRTMST",
+    "SELECT * FROM IEP_SHIP_BY",
+    "select * from iep_payment_term",
+    "select * from iep_trade_term"
+  ],
+  "sql_inserts": [
+    "INSERT INTO BND_TRANS_IMP",
+    "INSERT INTO BND_TRANS_IMP",
+    "INSERT INTO BND_TRANS_IMP",
+    "INSERT INTO BND_TRANS_IMP"
+  ],
+  "sql_updates": [],
+  "sql_deletes": [
+    "DELETE FROM BND_TRANS_IMP",
+    "DELETE FROM BND_TRANS_IMP"
+  ],
+  "triggers": [
+    "KEY-CLRFRM",
+    "KEY-ENTQRY",
+    "KEY-EXEQRY",
+    "KEY-EXIT",
+    "KEY-LISTVAL",
+    "ON-ERROR",
+    "ON-MESSAGE",
+    "PRE-FORM",
+    "WHEN-BUTTON",
+    "WHEN-MOUSE",
+    "WHEN-NEW",
+    "WHEN-VALIDATE",
+    "WHEN-WINDOW"
+  ],
+  "procedures": [
+    "ALERT_MESSAGE",
+    "ALERT_NOTE",
+    "BUTTON_HELP",
+    "CALL_CALENDAR",
+    "CHOOSE_COLOR",
+    "DEL_TIMER",
+    "EXP_EXCEL",
+    "GROUP_PROPERTY",
+    "INSERT_DATA",
+    "LOGIN_FORM",
+    "PRE_Q",
+    "PRTMST_PROPERTY",
+    "SET_BLOCK_PRIV",
+    "SET_COL_POSITION",
+    "SET_FUNC_PRIV"
+  ],
+  "functions": [
+    "FROM",
+    "GET_CURRENT_FORM_PATH",
+    "GET_DIRECTORY_SEPARATOR",
+    "GET_FUNCTION_VERSION",
+    "SC_FUNS_VERSION"
+  ],
+  "parameters": [
+    "BLOCK$",
+    "D$",
+    "DATEITEM$",
+    "FUNCTION_MODE$",
+    "FUNID$",
+    "I$",
+    "Q$",
+    "Q_FORM$",
+    "STD_Q_BLOCK$",
+    "U$"
+  ],
+  "globals": [
+    "BUBBLE_ITEM",
+    "DATETYPE",
+    "FUNID",
+    "P_DATE",
+    "USER"
+  ],
+  "block_relations": [
+    "STD_Q",
+    "STD_Q_INS"
+  ],
+  "menu_items": [
+    "EDIT.EDIT",
+    "EDIT.PASTE",
+    "QUERY.ENTER_QUERY",
+    "QUERY.EXECUTE_QUERY",
+    "RECORD.DELETE_RECORD",
+    "RECORD.DUPLICATE_RECORD",
+    "RECORD.INSERT_RECORD",
+    "STD_PRO_MENU.ENTER_QUERY"
+  ],
+  "canvas_names": [],
+  "lov_references": 52,
+  "estimated_complexity": "very_complex"
+}

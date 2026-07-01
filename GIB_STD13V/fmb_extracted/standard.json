@@ -1,0 +1,119 @@
+{
+  "form_name": "standard",
+  "blocks": [
+    "GLOBAL",
+    "HEADER",
+    "PARAMETER",
+    "SYSTEM"
+  ],
+  "items": {
+    "SYSTEM": [
+      "CURRENT_BLOCK",
+      "CURRENT_FORM",
+      "CURRENT_ITEM",
+      "CURSOR_ITEM",
+      "EVENT_WINDOW",
+      "MESSAGE_LEVEL",
+      "MODE",
+      "MOUSE_ITEM",
+      "TRIGGER_ITEM"
+    ],
+    "GLOBAL": [
+      "BUBBLE_ITEM",
+      "DATETYPE",
+      "FUNID",
+      "P_DATE"
+    ],
+    "HEADER": [
+      "BUTTON_HELP"
+    ],
+    "PARAMETER": [
+      "BLOCK$",
+      "D$",
+      "DATEITEM$",
+      "FUNID$",
+      "I$",
+      "Q$",
+      "U$"
+    ]
+  },
+  "tables": [
+    "MSG_ALERT",
+    "MSG_DATA",
+    "MSG_LOG",
+    "SC_FUNS",
+    "SC_USER_FUNS"
+  ],
+  "sql_selects": [
+    "select 'x' from sales_organ",
+    "select Description||' ('||Fun_name||')',Description into f_name ,v_desc from Sc_Funs",
+    "SELECT DESCRIPTION || '' ('' || FUN_NAME || '')'' ,DESCRIPTION FROM SC_FUNS",
+    "select Priv_I,Priv_U,Priv_D,Priv_Q from Sc_User_Funs",
+    "SELECT PRIV_I,PRIV_U,PRIV_D,PRIV_Q FROM SC_USER_FUNS",
+    "select * from fun_col_position",
+    "select * from fun_col_position_d",
+    "SELECT * FROM FUN_COL_POSITION",
+    "SELECT * FROM FUN_COL_POSITION_D"
+  ],
+  "sql_inserts": [],
+  "sql_updates": [],
+  "sql_deletes": [],
+  "triggers": [
+    "KEY-CLRFRM",
+    "KEY-DELREC",
+    "ON-ERROR",
+    "ON-MESSAGE",
+    "PRE-FORM",
+    "WHEN-BUTTON",
+    "WHEN-MOUSE",
+    "WHEN-NEW",
+    "WHEN-TIMER",
+    "WHEN-WINDOW"
+  ],
+  "procedures": [
+    "ALERT_MESSAGE",
+    "BUTTON_HELP",
+    "CALL_CALENDAR",
+    "CHANGE_PRIVIGE",
+    "DEL_TIMER",
+    "IMPLEMENTS",
+    "MSG_ALERT",
+    "RESET_TIMER_LOV_BUTTON",
+    "SET_BLOCK_PRIV",
+    "SET_COL_POSITION",
+    "SET_FUNC_PRIV",
+    "TOOLBAR_ACTIONS"
+  ],
+  "functions": [
+    "GET_CURRENT_FORM_PATH",
+    "GET_DIRECTORY_SEPARATOR"
+  ],
+  "parameters": [
+    "BLOCK$",
+    "D$",
+    "DATEITEM$",
+    "FUNID$",
+    "I$",
+    "Q$",
+    "U$"
+  ],
+  "globals": [
+    "BUBBLE_ITEM",
+    "DATETYPE",
+    "FUNID",
+    "P_DATE"
+  ],
+  "block_relations": [],
+  "menu_items": [
+    "EDIT.EDIT",
+    "EDIT.PAST",
+    "QUERY.ENTER_QUERY",
+    "QUERY.EXECUTE_QUERY",
+    "RECORD.DELETE_RECORD",
+    "RECORD.DUPLICATE_RECORD",
+    "RECORD.INSERT_RECORD"
+  ],
+  "canvas_names": [],
+  "lov_references": 40,
+  "estimated_complexity": "complex"
+}

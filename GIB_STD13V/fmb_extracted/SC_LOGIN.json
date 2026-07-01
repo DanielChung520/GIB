@@ -1,0 +1,103 @@
+{
+  "form_name": "SC_LOGIN",
+  "blocks": [
+    "GLOBAL",
+    "LOGIN",
+    "PARAMETER",
+    "SYSTEM"
+  ],
+  "items": {
+    "GLOBAL": [
+      "LOGON_SERVER",
+      "LOGON_STYTLE",
+      "ORG",
+      "ROLE",
+      "USER"
+    ],
+    "LOGIN": [
+      "LOGON_SERVER",
+      "PASSWORD",
+      "USER_ID"
+    ],
+    "SYSTEM": [
+      "CURRENT_FORM"
+    ],
+    "PARAMETER": [
+      "ERR"
+    ]
+  },
+  "tables": [
+    "SC_LOGIN",
+    "SC_ORGANIZATION",
+    "SC_PWD",
+    "SC_PWDMANAGER_CMMTGET_PWDSC_",
+    "SC_SCHEMA_PWD",
+    "SC_SECURITY",
+    "SC_USERS"
+  ],
+  "sql_selects": [
+    "SELECT ORG_ID,DESCRIPTION,rownum FROM SC_ORGANIZATION",
+    "SELECT COUNT(*) INTO V_CHECK FROM SC_USERS",
+    "SELECT ORG_ID INTO :ORG_ID FROM SC_USERS",
+    "SELECT ORG_ID FROM SC_ORGANIZATION",
+    "SELECT COUNT(*) FROM SC_USERS",
+    "SELECT SCHEMA_USERNAME,SCHEMA_PASSWORD INTO V_USER,V_PWD FROM SC_SCHEMA_PWD",
+    "SELECT COUNT(*) INTO V_CHECK FROM SC_USERS",
+    "SELECT SCHEMA_USERNAME,SCHEMA_PASSWORD FROM SC_SCHEMA_PWD",
+    "SELECT COUNT(*) FROM SC_USERS",
+    "SELECT SCHEMA_USERNAME,SCHEMA_PASSWORD INTO V_USER,V_PWD FROM SC_SCHEMA_PWD",
+    "SELECT COUNT(*) INTO V_CHECK FROM SC_USERS",
+    "SELECT SCHEMA_USERNAME,SCHEMA_PASSWORD FROM SC_SCHEMA_PWD",
+    "SELECT COUNT(*) FROM SC_USERS",
+    "select 'Y',exp_date,eff_date,PASSWORD into v_flag,v_exp_date ,v_eff_date,V_PWD from SC_USERS",
+    "select role into v_role from SC_users",
+    "select email into v_email from SC_users",
+    "select exp_date into v_exp_date from SC_users",
+    "select DECODE(START_CHANGE_PWD_FLAG,'Y',DECODE(START_CHANGE_PWD_PUM,'Y',ADD_MONTHS(START_CHANGE_PWD_DATE,START_CHANGE_PWD_NUM*12)-START_CHANGE_PWD_MES_D,'M',ADD_MONTHS(START_CHANGE_PWD_DATE,START_CHANGE_PWD_NUM)-START_CHANGE_PWD_MES_D,'D',START_CHANGE_PWD_DATE+START_CHANGE_PWD_NUM-START_CHANGE_PWD_M...",
+    "SELECT ''Y'',EXP_DATE,EFF_DATE,PASSWORD FROM SC_USERS",
+    "SELECT ROLE FROM SC_USERS",
+    "SELECT EMAIL FROM SC_USERS",
+    "SELECT EXP_DATE FROM SC_USERS",
+    "SELECT DECODE(START_CHANGE_PWD_FLAG,''Y'',DECODE(START_CHANGE_PWD_PUM,''Y'',ADD_MONTHS(START_CHANGE_PWD_DATE,START_CHANGE_PWD_NUM * 12 ) - START_CHANGE_PWD_MES_D ,''M'',ADD_MONTHS(START_CHANGE_PWD_DATE,START_CHANGE_PWD_NUM) - START_CHANGE_PWD_MES_D ,''D'',START_CHANGE_PWD_DATE + START_CHANGE_PWD_NUM...",
+    "SELECT COUNT(*) INTO V_CHECK FROM SC_USERS"
+  ],
+  "sql_inserts": [],
+  "sql_updates": [],
+  "sql_deletes": [],
+  "triggers": [
+    "KEY-DOWN",
+    "KEY-NEXT",
+    "KEY-UP",
+    "PRE-FORM",
+    "WHEN-BUTTON",
+    "WHEN-VALIDATE"
+  ],
+  "procedures": [
+    "ALERT_MESSAGE",
+    "LOGIN"
+  ],
+  "functions": [
+    "CHECK_ACCOUNT",
+    "GET_CURRENT_FORM_PATH",
+    "GET_DIRECTORY_SEPARATOR",
+    "GET_EMAIL",
+    "GET_EXPIRED_DATE",
+    "GET_MES_DATE",
+    "GET_ROLE"
+  ],
+  "parameters": [
+    "ERR"
+  ],
+  "globals": [
+    "LOGON_SERVER",
+    "LOGON_STYTLE",
+    "ORG",
+    "ROLE",
+    "USER"
+  ],
+  "block_relations": [],
+  "menu_items": [],
+  "canvas_names": [],
+  "lov_references": 0,
+  "estimated_complexity": "complex"
+}

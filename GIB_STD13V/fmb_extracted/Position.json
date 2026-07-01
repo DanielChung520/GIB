@@ -1,0 +1,84 @@
+{
+  "form_name": "Position",
+  "blocks": [
+    "FUN_COL_POSITION",
+    "MASTER",
+    "PARAMETER",
+    "SYSTEM"
+  ],
+  "items": {
+    "PARAMETER": [
+      "BK",
+      "CAN",
+      "FUN",
+      "TAB"
+    ],
+    "MASTER": [
+      "TAB"
+    ],
+    "SYSTEM": [
+      "BLOCK_STATUS",
+      "COORDINATION_OPERATION",
+      "CURSOR_ITEM",
+      "FORM_STATUS",
+      "MASTER_BLOCK",
+      "MESSAGE_LEVEL",
+      "MODE",
+      "RECORD_STATUS",
+      "TRIGGER_BLOCK"
+    ],
+    "FUN_COL_POSITION": [
+      "BLOCK",
+      "CANVAS",
+      "COL",
+      "FUNID",
+      "TAB"
+    ]
+  },
+  "tables": [
+    "BND_CTRL",
+    "BND_GROUP"
+  ],
+  "sql_selects": [
+    "SELECT 1 FROM FUN_COL_POSITION_D",
+    "SELECT 1 FROM FUN_COL_POSITION_D",
+    "SELECT ''Y'' FROM BND_GROUP"
+  ],
+  "sql_inserts": [],
+  "sql_updates": [],
+  "sql_deletes": [],
+  "triggers": [
+    "KEY-CLRFRM",
+    "ON-CHECK",
+    "ON-CLEAR",
+    "ON-MESSAGE",
+    "ON-POPULATE",
+    "WHEN-BUTTON",
+    "WHEN-NEW"
+  ],
+  "procedures": [
+    "CHECK_PACKAGE_FAILURE",
+    "CLEAR_ALL_MASTER_DETAILS",
+    "QUERY_MASTER_DETAILS"
+  ],
+  "functions": [
+    "FIRST_CHANGED_BLOCK_BELOW"
+  ],
+  "parameters": [
+    "BK",
+    "CAN",
+    "FUN",
+    "TAB"
+  ],
+  "globals": [],
+  "block_relations": [
+    "CURBLK",
+    "CURDTL",
+    "DETAIL",
+    "FUN_COL_POSITION"
+  ],
+  "menu_items": [],
+  "canvas_names": [],
+  "lov_references": 5,
+  "estimated_complexity": "medium"
+}

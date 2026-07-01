@@ -1,0 +1,62 @@
+{
+  "form_name": "GetCalendar",
+  "blocks": [
+    "GLOBAL",
+    "PARAMETER",
+    "SYSTEM"
+  ],
+  "items": {
+    "SYSTEM": [
+      "EVENT_WINDOW"
+    ],
+    "GLOBAL": [
+      "P_DATE"
+    ],
+    "PARAMETER": [
+      "DATE"
+    ]
+  },
+  "tables": [
+    "SC_FUNS",
+    "SC_FUNS_TEMP",
+    "SC_SFUN",
+    "STD_BUTTON",
+    "STD_TOOLTIP"
+  ],
+  "sql_selects": [],
+  "sql_inserts": [
+    "INSERT INTO SC_FUNS"
+  ],
+  "sql_updates": [],
+  "sql_deletes": [
+    "DELETE FROM SC_FUNS_TEMP"
+  ],
+  "triggers": [
+    "WHEN-BUTTON",
+    "WHEN-MOUSE",
+    "WHEN-NEW",
+    "WHEN-TIMER",
+    "WHEN-WINDOW"
+  ],
+  "procedures": [
+    "DATE_CHOOSEN",
+    "DATE_CLICK",
+    "DISPLAY_CAL",
+    "GET_DATE",
+    "SET_DAY_LABELS"
+  ],
+  "functions": [],
+  "parameters": [
+    "DATE"
+  ],
+  "globals": [
+    "P_DATE"
+  ],
+  "block_relations": [
+    "DATE_CONTROL_BLOCK"
+  ],
+  "menu_items": [],
+  "canvas_names": [],
+  "lov_references": 176,
+  "estimated_complexity": "medium"
+}

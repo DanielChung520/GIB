@@ -1,0 +1,45 @@
+{
+  "form_name": "STD_COLOR",
+  "blocks": [
+    "GLOBAL",
+    "SYSTEM"
+  ],
+  "items": {
+    "SYSTEM": [
+      "CURRENT_FORM",
+      "MESSAGE_LEVEL"
+    ],
+    "GLOBAL": [
+      "FUNID"
+    ]
+  },
+  "tables": [
+    "BND_TEST",
+    "SC_FUNS",
+    "STD_COLOR"
+  ],
+  "sql_selects": [
+    "SELECT MAX(FUN_NAME) FROM SC_FUNS"
+  ],
+  "sql_inserts": [],
+  "sql_updates": [
+    "update old"
+  ],
+  "sql_deletes": [],
+  "triggers": [
+    "WHEN-BUTTON",
+    "WHEN-NEW",
+    "WHEN-WINDOW"
+  ],
+  "procedures": [],
+  "functions": [],
+  "parameters": [],
+  "globals": [
+    "FUNID"
+  ],
+  "block_relations": [],
+  "menu_items": [],
+  "canvas_names": [],
+  "lov_references": 6,
+  "estimated_complexity": "simple"
+}

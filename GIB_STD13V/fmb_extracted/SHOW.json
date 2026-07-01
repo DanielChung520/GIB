@@ -1,0 +1,49 @@
+{
+  "form_name": "SHOW",
+  "blocks": [
+    "GLOBAL",
+    "SYSTEM"
+  ],
+  "items": {
+    "GLOBAL": [
+      "USER"
+    ],
+    "SYSTEM": [
+      "CURRENT_FORM"
+    ]
+  },
+  "tables": [],
+  "sql_selects": [
+    "SELECT company_NAME INTO :HDR_COMP FROM COMPANYs",
+    "SELECT COMPANY_NAME FROM COMPANYS",
+    "SELECT company_NAME INTO :HDR_COMP FROM COMPANYs",
+    "SELECT COMPANY_NAME FROM COMPANYS",
+    "SELECT COMPANY_NAME FROM COMPANYS",
+    "SELECT COMPANY_NAME FROM COMPANYS",
+    "SELECT COMPANY_NAME FROM COMPANYS",
+    "SELECT COMPANY_NAME FROM COMPANYS",
+    "SELECT COMPANY_NAME FROM COMPANYS"
+  ],
+  "sql_inserts": [],
+  "sql_updates": [],
+  "sql_deletes": [],
+  "triggers": [
+    "WHEN-BUTTON",
+    "WHEN-NEW",
+    "WHEN-WINDOW"
+  ],
+  "procedures": [],
+  "functions": [
+    "GET_CURRENT_FORM_PATH",
+    "GET_DIRECTORY_SEPARATOR"
+  ],
+  "parameters": [],
+  "globals": [
+    "USER"
+  ],
+  "block_relations": [],
+  "menu_items": [],
+  "canvas_names": [],
+  "lov_references": 0,
+  "estimated_complexity": "medium"
+}

@@ -1,0 +1,203 @@
+{
+  "form_name": "07001SDIS_DTRP",
+  "blocks": [
+    "BND_APP_DIS_V",
+    "BND_DIS_TRANSE",
+    "GLOBAL",
+    "MASTER",
+    "PARAMETER",
+    "SYSTEM",
+    "TOOLS"
+  ],
+  "items": {
+    "SYSTEM": [
+      "CURRENT_BLOCK",
+      "CURRENT_FORM",
+      "CURRENT_ITEM",
+      "EVENT_WINDOW",
+      "LAST_RECORD",
+      "MESSAGE_LEVEL",
+      "MODE",
+      "TRIGGER_ITEM"
+    ],
+    "GLOBAL": [
+      "DATETYPE",
+      "FUNID",
+      "P_DATE",
+      "USER"
+    ],
+    "PARAMETER": [
+      "BLOCK$",
+      "D$",
+      "DATEITEM$",
+      "FUNCTION_MODE$",
+      "FUNID$",
+      "I$",
+      "Q$",
+      "QTY",
+      "U$"
+    ],
+    "TOOLS": [
+      "FUNCTION_MODE"
+    ],
+    "MASTER": [
+      "CUST_NAME",
+      "CUST_NAME_TO"
+    ],
+    "BND_DIS_TRANSE": [
+      "ID",
+      "ISSUE_QTY",
+      "RECV_QTY",
+      "REL_DATE",
+      "TRAN_DATE_CHI"
+    ],
+    "BND_APP_DIS_V": [
+      "TRAN_QTY"
+    ]
+  },
+  "tables": [
+    "BND_APP_DIS_V",
+    "BND_CUSTS",
+    "BND_DIS_TRANSE",
+    "BND_PROC",
+    "BND_PROCESS",
+    "BND_PROCESSMANAGERPERIOD_IDB",
+    "BND_PROCMANAGERCHI_TO_ENGBND",
+    "BND_PROCMANAGERENG_TO_CHIBND",
+    "BND_PRTMST",
+    "BND_REASON",
+    "GIB_DTRP",
+    "MSG_DATA",
+    "MSG_LOG",
+    "SC_FUNS",
+    "SC_FUNS_VERSION",
+    "SC_USER_FUNS",
+    "STD_FRAME",
+    "STD_PRO_MENU",
+    "TXN_DATE",
+    "TXN_ID",
+    "TXN_MAPPING",
+    "TXN_TYPE"
+  ],
+  "sql_selects": [
+    "select Description||' ('||Fun_name||')',Description into f_name ,v_desc from Sc_Funs",
+    "SELECT DESCRIPTION || '' ('' || FUN_NAME || '')'' ,DESCRIPTION FROM SC_FUNS",
+    "SELECT NAME INTO :MASTER.CUST_NAME FROM BND_CUSTS",
+    "SELECT NAME FROM BND_CUSTS",
+    "SELECT NAME INTO :MASTER.CUST_NAME_TO FROM BND_CUSTS",
+    "SELECT NAME FROM BND_CUSTS",
+    "select prt_edesc into :prt_desc from bnd_prtmst",
+    "SELECT PRT_EDESC FROM BND_PRTMST",
+    "SELECT NAME FROM BND_CUSTS",
+    "SELECT PRT_EDESC FROM BND_PRTMST",
+    "SELECT NAME FROM BND_CUSTS",
+    "select name into :ship_to_desc from bnd_custs",
+    "SELECT NAME FROM BND_CUSTS",
+    "SELECT SEGMENT1 || SEGMENT2 || VER_TYPE || FUN_NAME FROM SC_FUNS_VERSION",
+    "SELECT PRT_EDESC FROM BND_PRTMST",
+    "SELECT NAME FROM BND_CUSTS",
+    "SELECT NAME FROM BND_CUSTS",
+    "SELECT V_PROG_NAME||' '||FUNID_NAME INTO V_HELP_NAME FROM CT_FUNS",
+    "select Segment1||Segment2||ver_type||Fun_Name into a_function from Sc_Funs_version",
+    "SELECT SEGMENT1 || SEGMENT2 || VER_TYPE || FUN_NAME FROM SC_FUNS_VERSION",
+    "SELECT SEGMENT1 || SEGMENT2 || VER_TYPE || FUN_NAME FROM SC_FUNS_VERSION",
+    "select Priv_I,Priv_U,Priv_D,Priv_Q from Sc_User_Funs",
+    "SELECT PRIV_I,PRIV_U,PRIV_D,PRIV_Q FROM SC_USER_FUNS",
+    "select * from fun_col_position",
+    "select * from fun_col_position_d",
+    "SELECT * FROM FUN_COL_POSITION",
+    "SELECT * FROM FUN_COL_POSITION_D",
+    "select code,user_desc from bnd_reason",
+    "SELECT CODE,USER_DESC FROM BND_REASON",
+    "select prt_no,prt_edesc from bnd_prtmst",
+    "select code,desc_chi from t_dept",
+    "select code,curr_desc from currency",
+    "select CUST_CODE code,name from bnd_custs_M",
+    "select code,name from bnd_vendor",
+    "select prt_no,prt_edesc from bnd_prtmst",
+    "select user_code,tran_desc from bnd_tran_type",
+    "select app_code,app_desc from bnd_app_type"
+  ],
+  "sql_inserts": [
+    "insert into txn_mapping",
+    "INSERT INTO TXN_MAPPING"
+  ],
+  "sql_updates": [
+    "update bnd_dis_transe",
+    "UPDATE BND_DIS_TRANSE",
+    "UPDATE APP_UPDATE"
+  ],
+  "sql_deletes": [],
+  "triggers": [
+    "KEY-CLRF",
+    "KEY-CLRFRM",
+    "KEY-ENTQRY",
+    "KEY-EXEQRY",
+    "KEY-EXIT",
+    "ON-ERROR",
+    "ON-MESSAGE",
+    "POST-QUERY",
+    "PRE-FORM",
+    "PRE-QUERY",
+    "WHEN-BUTTON",
+    "WHEN-MOUSE",
+    "WHEN-NEW",
+    "WHEN-VALIDATE",
+    "WHEN-WINDOW"
+  ],
+  "procedures": [
+    "ALERT_MESSAGE",
+    "ALERT_NOTE",
+    "CALL_CALENDAR",
+    "EXP_EXCEL",
+    "INSERT_TXN_MAPPING",
+    "LOGIN_FORM",
+    "PRE_Q",
+    "REASON_LIST",
+    "SET_BLOCK_PRIV",
+    "SET_COL_POSITION",
+    "SET_FUNC_PRIV"
+  ],
+  "functions": [
+    "FRM_FILE",
+    "FROM",
+    "GET_CURRENT_FORM_PATH",
+    "GET_DIRECTORY_SEPARATOR",
+    "GET_FUNCTION_VERSION",
+    "OPEN_DATA_FILE",
+    "SC_FUNS_VERSION"
+  ],
+  "parameters": [
+    "BLOCK$",
+    "D$",
+    "DATEITEM$",
+    "FUNCTION_MODE$",
+    "FUNID$",
+    "I$",
+    "Q$",
+    "QTY",
+    "U$"
+  ],
+  "globals": [
+    "DATETYPE",
+    "FUNID",
+    "P_DATE",
+    "USER"
+  ],
+  "block_relations": [
+    "BND_DIS_TRANSE"
+  ],
+  "menu_items": [
+    "EDIT.EDIT",
+    "EDIT.PASTE",
+    "QUERY.ENTER_QUERY",
+    "QUERY.EXECUTE_QUERY",
+    "RECORD.DELETE_RECORD",
+    "RECORD.DUPLICATE_RECORD",
+    "RECORD.INSERT_RECORD",
+    "STD_PRO_MENU.ENTER_QUERY"
+  ],
+  "canvas_names": [],
+  "lov_references": 76,
+  "estimated_complexity": "very_complex"
+}

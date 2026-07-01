@@ -1,0 +1,110 @@
+{
+  "form_name": "PRTSER",
+  "blocks": [
+    "GLOBAL",
+    "SEQ_ID",
+    "SYSTEM"
+  ],
+  "items": {
+    "SEQ_ID": [
+      "CREATE_USER",
+      "DESFORMAT",
+      "DESNAME",
+      "DESTYPE",
+      "ID",
+      "PRINT_FLAG",
+      "PRINT_STATUS",
+      "REPORT_ID",
+      "RUN_JOB_TIME_TYPE"
+    ],
+    "SYSTEM": [
+      "CURRENT_FORM",
+      "EVENT_WINDOW",
+      "LAST_RECORD",
+      "MESSAGE_LEVEL"
+    ],
+    "GLOBAL": [
+      "QTIME"
+    ]
+  },
+  "tables": [
+    "SC_USERS"
+  ],
+  "sql_selects": [
+    "Select 'Y' Into V_Alive From V",
+    "SELECT USERNAME INTO V_NAME FROM SC_USERS",
+    "SELECT ''Y'' FROM V",
+    "SELECT USERNAME FROM SC_USERS",
+    "SELECT SEQID_SEQ.NEXTVAL,DESTYPE,DESNAME,DESFORMAT,BACKGROUND,COPIES,CURRENCY,R_DECIMAL,R_MODE,ORIENTATION,PRINTJOB,THOUSANDS,HOST,PRINTER_NAME,REPORT_ID,SYS_ID,MODULE_FOLDER,0,CREATE_USER,RUN_JOB_TIME_TYPE,DECODE(RUN_EVERY_TYPE,''YEAR'',ADD_MONTHS(RUN_JOB_TIME,NVL(RUN_EVERY_COUNT,1) * 12 ),''MONTH'...",
+    "Select Nvl(Max(Report_Process),1) Into :Global.QTime From Printer_Center",
+    "SELECT NVL(MAX(REPORT_PROCESS),1) FROM PRINTER_CENTER",
+    "select MSG into err from ERRORS",
+    "SELECT MSG FROM ERRORS",
+    "Select Decode(:Seq_ID.Print_Flag,0,' ',1,' ',2,' 3,' ',4,' L',5,' ~') Into :Seq_ID.Print_Status From Dual",
+    "SELECT DECODE(:b1,0,'' '',1,'' '',2,'' '',3,'' '',4,'' L'',5,'' ~'') FROM DUAL",
+    "SELECT SEQID_SEQ.NEXTVAL, DESTYPE, DESNAME, DESFORMAT, BACKGROUND, COPIES, CURRENCY, R_DECIMAL, R_MODE, ORIENTATION, PRINTJOB, THOUSANDS, HOST, PRINTER_NAME, REPORT_ID, SYS_ID, MODULE_FOLDER, CREATE_USER, RUN_JOB_TIME_TYPE , DECODE(RUN_EVERY_TYPE,'YEAR',ADD_MONTHS(RUN_JOB_TIME,NVL(RUN_EVERY_COUNT,1)...",
+    "SELECT SEQID_SEQ.NEXTVAL,DESTYPE,DESNAME,DESFORMAT,BACKGROUND,COPIES,CURRENCY,R_DECIMAL,R_MODE,ORIENTATION,PRINTJOB,THOUSANDS,HOST,PRINTER_NAME,REPORT_ID,SYS_ID,MODULE_FOLDER,0,CREATE_USER,RUN_JOB_TIME_TYPE,DECODE(RUN_EVERY_TYPE,''YEAR'',ADD_MONTHS(RUN_JOB_TIME,NVL(RUN_EVERY_COUNT,1) * 12 ),''MONTH'...",
+    "SELECT NVL(MAX(REPORT_PROCESS),1) FROM PRINTER_CENTER"
+  ],
+  "sql_inserts": [
+    "Insert Into Seq_Id",
+    "INSERT INTO SEQ_ID"
+  ],
+  "sql_updates": [
+    "UPDATE SEQ_ID",
+    "UPDATE SEQ_ID",
+    "Update Seq_Id",
+    "Update Seq_Id",
+    "Update Seq_Id",
+    "UPDATE SEQ_ID",
+    "UPDATE SEQ_ID",
+    "UPDATE SEQ_ID",
+    "UPDATE SEQ_ID",
+    "Update Seq_Id",
+    "UPDATE SEQ_ID",
+    "Update Seq_Id",
+    "UPDATE SEQ_ID",
+    "UPDATE SEQ_ID",
+    "UPDATE SEQ_ID",
+    "Update Seq_Id",
+    "UPDATE SEQ_ID",
+    "UPDATE SEQ_ID",
+    "UPDATE SEQ_ID",
+    "UPDATE SEQ_ID",
+    "UPDATE SEQ_ID",
+    "UPDATE SEQ_ID",
+    "UPDATE SEQ_ID",
+    "UPDATE SEQ_ID"
+  ],
+  "sql_deletes": [],
+  "triggers": [
+    "KEY-CLRFRM",
+    "ON-ERROR",
+    "ON-MESSAGE",
+    "POST-QUERY",
+    "WHEN-MOUSE",
+    "WHEN-NEW",
+    "WHEN-TIMER",
+    "WHEN-WINDOW"
+  ],
+  "procedures": [
+    "ALERT_MESSAGE",
+    "CALL_NEXT_TIME",
+    "SET_DEST"
+  ],
+  "functions": [
+    "GET_CURRENT_FORM_PATH",
+    "GET_DIRECTORY_SEPARATOR"
+  ],
+  "parameters": [],
+  "globals": [
+    "QTIME"
+  ],
+  "block_relations": [
+    "SEQ_ID"
+  ],
+  "menu_items": [],
+  "canvas_names": [],
+  "lov_references": 6,
+  "estimated_complexity": "complex"
+}

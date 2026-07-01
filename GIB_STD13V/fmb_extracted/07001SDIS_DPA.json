@@ -1,0 +1,197 @@
+{
+  "form_name": "07001SDIS_DPA",
+  "blocks": [
+    "BND_DEPOSIT_APP",
+    "GLOBAL",
+    "PARAMETER",
+    "SYSTEM",
+    "TOOLS"
+  ],
+  "items": {
+    "SYSTEM": [
+      "CURRENT_BLOCK",
+      "CURRENT_FORM",
+      "CURRENT_ITEM",
+      "EVENT_WINDOW",
+      "LAST_RECORD",
+      "MESSAGE_LEVEL",
+      "MODE",
+      "TAB_NEW_PAGE"
+    ],
+    "GLOBAL": [
+      "DATETYPE",
+      "FUNID",
+      "P_DATE",
+      "USER"
+    ],
+    "PARAMETER": [
+      "APP_AMT",
+      "BLOCK$",
+      "D$",
+      "DATEITEM$",
+      "FUNCTION_MODE$",
+      "FUNID$",
+      "I$",
+      "P_ID",
+      "Q$",
+      "U$"
+    ],
+    "TOOLS": [
+      "FUNCTION_MODE"
+    ],
+    "BND_DEPOSIT_APP": [
+      "APP_DATE",
+      "APP_DATE_CHI",
+      "CLOSE_FLAG",
+      "DOCU_DATE",
+      "DOCU_DATE_CHI",
+      "NEXT_ID",
+      "PERIOD_ID"
+    ]
+  },
+  "tables": [
+    "BND_DEPOSIT",
+    "BND_DEPOSIT_APP",
+    "BND_DEP_MASTER",
+    "BND_DIS_PERIOD",
+    "BND_LOOKUP",
+    "BND_LOOKUPMANAGERPARABND",
+    "BND_PROC",
+    "BND_PROCMANAGERCHI_TO_ENGBND",
+    "BND_PROCMANAGERENG_TO_CHIBND",
+    "BND_PRTMST",
+    "GIB_DPA",
+    "MSG_DATA",
+    "MSG_LOG",
+    "SC_FUNS",
+    "SC_FUNS_VERSION",
+    "SC_USER_FUNS",
+    "STD_PRO_MENU",
+    "TXN_DATE",
+    "TXN_ID",
+    "TXN_MAPPING",
+    "TXN_TYPE"
+  ],
+  "sql_selects": [
+    "select Description||' ('||Fun_name||')',Description into f_name ,v_desc from Sc_Funs",
+    "SELECT DESCRIPTION || '' ('' || FUN_NAME || '')'' ,DESCRIPTION FROM SC_FUNS",
+    "SELECT DESCRIPTION || '' ('' || FUN_NAME || '')'' ,DESCRIPTION FROM SC_FUNS",
+    "SELECT PRT_EDESC FROM BND_PRTMST",
+    "select id into :bnd_deposit_app.period_id from bnd_dis_period",
+    "select 'Y' into v_flag from bnd_deposit_app",
+    "select min(id) into :bnd_deposit_app.next_id from bnd_dis_period",
+    "select nvl(close_flag,'N') into :next_flag from bnd_dis_period",
+    "select nvl(close_flag,'N') into :bnd_deposit_app.close_flag from bnd_dis_period",
+    "SELECT ID FROM BND_DIS_PERIOD",
+    "SELECT ''Y'' FROM BND_DEPOSIT_APP",
+    "SELECT MIN(ID) FROM BND_DIS_PERIOD",
+    "SELECT NVL(CLOSE_FLAG,''N'') FROM BND_DIS_PERIOD",
+    "SELECT NVL(CLOSE_FLAG,''N'') FROM BND_DIS_PERIOD",
+    "select count(1) into v_cnt from bnd_deposit",
+    "SELECT COUNT(1) FROM BND_DEPOSIT",
+    "select Year,Period into :year,:period from bnd_dis_period",
+    "SELECT YEAR,PERIOD FROM BND_DIS_PERIOD",
+    "SELECT V_PROG_NAME||' '||FUNID_NAME INTO V_HELP_NAME FROM CT_FUNS",
+    "select Segment1||Segment2||ver_type||Fun_Name into a_function from Sc_Funs_version",
+    "SELECT SEGMENT1 || SEGMENT2 || VER_TYPE || FUN_NAME FROM SC_FUNS_VERSION",
+    "SELECT SEGMENT1 || SEGMENT2 || VER_TYPE || FUN_NAME FROM SC_FUNS_VERSION",
+    "select Priv_I,Priv_U,Priv_D,Priv_Q from Sc_User_Funs",
+    "SELECT PRIV_I,PRIV_U,PRIV_D,PRIV_Q FROM SC_USER_FUNS",
+    "select Year,Period into :year,:period from bnd_dis_period",
+    "SELECT YEAR,PERIOD FROM BND_DIS_PERIOD",
+    "select prt_no,prt_edesc from bnd_prtmst",
+    "select code,desc_chi from t_dept",
+    "select code,curr_desc from currency",
+    "select CUST_CODE code,name from bnd_custs_M",
+    "select * from fun_col_position",
+    "select * from fun_col_position_d",
+    "SELECT * FROM FUN_COL_POSITION",
+    "SELECT * FROM FUN_COL_POSITION_D"
+  ],
+  "sql_inserts": [
+    "INSERT INTO TXN_MAPPING",
+    "insert into bnd_deposit",
+    "INSERT INTO BND_DEPOSIT"
+  ],
+  "sql_updates": [
+    "update bnd_deposit",
+    "update bnd_deposit",
+    "UPDATE BND_DEPOSIT",
+    "UPDATE BND_DEPOSIT"
+  ],
+  "sql_deletes": [],
+  "triggers": [
+    "KEY-CLRFRM",
+    "KEY-DELREC",
+    "KEY-ENTQRY",
+    "KEY-EXEQRY",
+    "KEY-EXIT",
+    "ON-ERROR",
+    "ON-MESSAGE",
+    "POST-QUERY",
+    "PRE-FORM",
+    "PRE-QUERY",
+    "WHEN-BUTTON",
+    "WHEN-CHECKBOX",
+    "WHEN-MOUSE",
+    "WHEN-NEW",
+    "WHEN-TAB",
+    "WHEN-VALIDATE",
+    "WHEN-WINDOW"
+  ],
+  "procedures": [
+    "ALERT_MESSAGE",
+    "ALERT_NOTE",
+    "CALL_CALENDAR",
+    "EXP_EXCEL",
+    "LOGIN_FORM",
+    "PRE_Q",
+    "SET_BLOCK_PRIV",
+    "SET_COL_POSITION",
+    "SET_FUNC_PRIV"
+  ],
+  "functions": [
+    "FRM_FILE",
+    "FROM",
+    "GET_CURRENT_FORM_PATH",
+    "GET_DIRECTORY_SEPARATOR",
+    "GET_FUNCTION_VERSION",
+    "SC_FUNS_VERSION",
+    "WRITE_HTML"
+  ],
+  "parameters": [
+    "APP_AMT",
+    "BLOCK$",
+    "D$",
+    "DATEITEM$",
+    "FUNCTION_MODE$",
+    "FUNID$",
+    "I$",
+    "P_ID",
+    "Q$",
+    "U$"
+  ],
+  "globals": [
+    "DATETYPE",
+    "FUNID",
+    "P_DATE",
+    "USER"
+  ],
+  "block_relations": [
+    "BND_DEPOSIT",
+    "BND_DEPOSIT_APP"
+  ],
+  "menu_items": [
+    "EDIT.EDIT",
+    "EDIT.PASTE",
+    "QUERY.ENTER_QUERY",
+    "QUERY.EXECUTE_QUERY",
+    "RECORD.DELETE_RECORD",
+    "RECORD.DUPLICATE_RECORD",
+    "RECORD.INSERT_RECORD",
+    "STD_PRO_MENU.ENTER_QUERY"
+  ],
+  "canvas_names": [],
+  "lov_references": 63,
+  "estimated_complexity": "very_complex"
+}
