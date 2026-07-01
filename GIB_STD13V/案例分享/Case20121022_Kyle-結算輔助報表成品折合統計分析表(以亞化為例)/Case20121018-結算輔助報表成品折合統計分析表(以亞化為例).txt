@@ -1,0 +1,26 @@
+FUNCTION Cf_Titleformula RETURN VARCHAR2 IS
+  v_Title VARCHAR2(100) ; 
+  v_Kind  VARCHAR2(50); --Add By Kyle 20121018
+BEGIN
+  --Begin Add By Kyle 20121022
+  begin
+	  v_title := Sc_Lookup.Get_Fun_Desc('GIB_CBI_TTLA');
+  exception when others then
+	  v_title := '成品折合原料(分析/統計)表'; -- Add By Kyle 20121018
+  end;
+  --End Add By Kyle 20121022
+  IF :Kind = 'SF' THEN
+    v_Kind := '外銷出口'; --'成品折合原料分析清表'; --Remark By Kyle 20121018
+  ELSIF :Kind = 'SI' THEN
+    v_Kind := '內銷出口'; --'成品折合原料分析清表'; --Remark By Kyle 20121018
+  ELSIF :Kind = 'RF' THEN
+    v_Kind := '復運進口(外銷(含視同)出口)'; --'成品折合原料分析清表'; --Remark By Kyle 20121018
+  ELSIF :Kind = 'RI' THEN
+    v_Kind := '復運進口(課稅內銷)'; --'成品折合原料分析清表'; --Remark By Kyle 20121018
+  ELSIF :Kind = 'SC' THEN
+    v_Kind := '報廢';
+  END IF;
+  v_Title := To_Char(:No) || '年度' -- ||v_Title; --Remark By Kyle 20121018
+  || v_Kind || v_Title; --Add By Kyle 20121018
+  RETURN v_Title;
+END;

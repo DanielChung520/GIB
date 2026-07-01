@@ -1,0 +1,377 @@
+
+Connected to: Oracle Database 11g Express Edition Release 11.2.0.2.0 - Production
+
+Export file created by EXPORT:V09.02.00 via conventional path
+import done in ZHT16MSWIN950 character set and AL16UTF16 NCHAR character set
+import server uses ZHT16BIG5 character set (possible charset conversion)
+. importing MANAGER_STD11V's objects into MANAGER_STD11V
+. . importing table                   "BND_ACTION"         48 rows imported
+. . importing table                     "BND_ALL1"         32 rows imported
+. . importing table              "BND_APP_MAPPING"          1 rows imported
+. . importing table                 "BND_APP_TYPE"         33 rows imported
+. . importing table                  "BND_BOM_APP"         19 rows imported
+. . importing table              "BND_BOM_APP_REL"         20 rows imported
+. . importing table       "BND_BOM_APP_TEMP_DLIST"          0 rows imported
+. . importing table        "BND_BOM_APP_TEMP_LIST"          0 rows imported
+. . importing table       "BND_BOM_APP_TEMP_MLIST"          0 rows imported
+. . importing table         "BND_BOM_APP_TEMP_REL"          0 rows imported
+. . importing table                    "BND_BOM_D"         27 rows imported
+. . importing table                "BND_BOM_DLIST"          6 rows imported
+. . importing table              "BND_BOM_D_QUERY"          1 rows imported
+. . importing table                 "BND_BOM_ITFC"          0 rows imported
+. . importing table                 "BND_BOM_LIST"         12 rows imported
+. . importing table                    "BND_BOM_M"          9 rows imported
+. . importing table                "BND_BOM_MLIST"         10 rows imported
+. . importing table                    "BND_CUSTS"          2 rows imported
+. . importing table                  "BND_CUSTS_M"          3 rows imported
+. . importing table                  "BND_DECIMAL"          6 rows imported
+. . importing table                  "BND_DEPOSIT"          0 rows imported
+. . importing table              "BND_DEPOSIT_APP"          0 rows imported
+. . importing table                   "BND_DEVICE"          0 rows imported
+. . importing table              "BND_DEVICE_LOTS"          0 rows imported
+. . importing table                 "BND_DIS_FLOW"          0 rows imported
+. . importing table                 "BND_DIS_ITFC"          0 rows imported
+. . importing table               "BND_DIS_PERIOD"          0 rows imported
+. . importing table               "BND_DIS_TRANSE"          0 rows imported
+. . importing table                 "BND_DOMESTIC"         13 rows imported
+. . importing table              "BND_DOM_DEPOSIT"          1 rows imported
+. . importing table             "BND_ELASTIC_TEMP"          0 rows imported
+. . importing table             "BND_ENTRUST_DOCU"          0 rows imported
+. . importing table             "BND_ENTRUST_FLOW"          0 rows imported
+. . importing table              "BND_ENTRUST_TXN"          0 rows imported
+. . importing table                    "BND_FGC_D"          0 rows imported
+. . importing table                    "BND_FGC_M"          0 rows imported
+. . importing table                 "BND_FGC_TEMP"          8 rows imported
+. . importing table                 "BND_FGC_TSFR"          0 rows imported
+. . importing table                    "BND_GROUP"          6 rows imported
+. . importing table                "BND_GROUP_BEG"          3 rows imported
+. . importing table               "BND_GROUP_RATE"          0 rows imported
+. . importing table                  "BND_GUI_TAX"          4 rows imported
+. . importing table               "BND_IMPORT_LOG"          3 rows imported
+. . importing table                  "BND_INV_TXN"
+Note: table contains ROWID column, values may be obsolete          0 rows imported
+. . importing table                   "BND_ITFC_D"          0 rows imported
+. . importing table                   "BND_ITFC_M"          0 rows imported
+. . importing table                "BND_JOB_EVENT"          7 rows imported
+. . importing table                  "BND_JOB_LOG"          0 rows imported
+. . importing table            "BND_MACH_ANALYSIS"          0 rows imported
+. . importing table                 "BND_MACH_BEG"         58 rows imported
+. . importing table                "BND_MACH_ITFC"          0 rows imported
+. . importing table                 "BND_MACH_PHY"         30 rows imported
+. . importing table                 "BND_MACH_SCR"          4 rows imported
+. . importing table                "BND_MACH_SCRM"          1 rows imported
+. . importing table                "BND_MACH_SLIP"          4 rows imported
+. . importing table           "BND_MESSAGE_DETAIL"         11 rows imported
+. . importing table             "BND_MESSAGE_NOTE"         23 rows imported
+. . importing table                "BND_PARAMETER"         62 rows imported
+. . importing table                   "BND_PERIOD"         47 rows imported
+. . importing table                      "BND_PHY"          1 rows imported
+. . importing table             "BND_PHY_ANALYSIS"          0 rows imported
+. . importing table        "BND_PHY_ANALYSIS_TEMP"          0 rows imported
+. . importing table                  "BND_PHY_PRT"          0 rows imported
+. . importing table                    "BND_PLANT"          0 rows imported
+. . importing table                   "BND_PRTMST"         45 rows imported
+. . importing table               "BND_PRTMST_BEG"         26 rows imported
+. . importing table              "BND_PRTMST_FLOW"         28 rows imported
+. . importing table               "BND_PRTMST_LOG"         33 rows imported
+. . importing table          "BND_QUERY_PARAMETER"          0 rows imported
+. . importing table                  "BND_RCV_TXN"
+Note: table contains ROWID column, values may be obsolete          0 rows imported
+. . importing table                   "BND_REASON"         28 rows imported
+. . importing table                      "BND_RLS"          7 rows imported
+. . importing table                    "BND_RLS_D"          7 rows imported
+. . importing table                    "BND_SCR_D"          4 rows imported
+. . importing table                    "BND_SCR_M"          3 rows imported
+. . importing table                "BND_SCR_PRICE"          0 rows imported
+. . importing table                 "BND_SHIP_TXN"          0 rows imported
+. . importing table                "BND_SLIP_TYPE"          3 rows imported
+. . importing table                    "BND_STOCK"          4 rows imported
+. . importing table                "BND_STOCK_FGC"          0 rows imported
+. . importing table                "BND_STOCK_SUM"          0 rows imported
+. . importing table                     "BND_TEMP"          0 rows imported
+. . importing table                     "BND_TEST"          1 rows imported
+. . importing table                 "BND_TEST_APP"          3 rows imported
+. . importing table               "BND_TEST_APP_D"          1 rows imported
+. . importing table              "BND_TEST_REASON"          5 rows imported
+. . importing table                    "BND_TRANS"         12 rows imported
+. . importing table            "BND_TRANS_END_LOG"          6 rows imported
+. . importing table                "BND_TRANS_TXN"          0 rows imported
+. . importing table                "BND_TRAN_TEMP"          0 rows imported
+. . importing table                "BND_TRAN_TYPE"         31 rows imported
+. . importing table                    "BND_TSFER"          0 rows imported
+. . importing table                   "BND_VENDOR"       1027 rows imported
+. . importing table                 "BND_VENDOR_D"          2 rows imported
+. . importing table                 "BND_WAR_TYPE"          4 rows imported
+. . importing table                       "BND_WO"          0 rows imported
+. . importing table                "BND_WOIO_TEMP"          0 rows imported
+. . importing table              "BND_WOIO_TEMP_X"          0 rows imported
+. . importing table                     "BND_WO_D"          0 rows imported
+. . importing table              "BND_WO_DOCU_BOM"          0 rows imported
+. . importing table                "BND_WO_DOCU_D"          0 rows imported
+. . importing table                "BND_WO_DOCU_M"          0 rows imported
+. . importing table                  "BND_WO_TRAN"          0 rows imported
+. . importing table                 "BND_YEAR_SUM"      27283 rows imported
+. . importing table                      "BOM_TAB"          0 rows imported
+. . importing table                     "COMPANYS"          1 rows imported
+. . importing table                      "COUNTRY"          7 rows imported
+. . importing table                     "CURRENCY"          7 rows imported
+. . importing table                        "CUSTS"          0 rows imported
+. . importing table                   "DATE_PARAM"          1 rows imported
+. . importing table                     "DOM_TEMP"          1 rows imported
+. . importing table                     "ERP_ITFC"          0 rows imported
+. . importing table                       "ERRORS"          3 rows imported
+. . importing table             "FUN_COL_POSITION"          0 rows imported
+. . importing table           "FUN_COL_POSITION_D"          0 rows imported
+. . importing table                 "GIB_BEG_ITFC"          0 rows imported
+. . importing table                 "GIB_BOM_TEMP"          1 rows imported
+. . importing table                      "H_BOM_D"          0 rows imported
+. . importing table                      "H_BOM_M"          0 rows imported
+. . importing table                      "H_FGC_D"          0 rows imported
+. . importing table                      "H_FGC_M"          0 rows imported
+. . importing table                        "H_PHY"          0 rows imported
+. . importing table               "H_PHY_ANALYSIS"          0 rows imported
+. . importing table                "H_PRTMST_FLOW"          0 rows imported
+. . importing table                       "H_SLIP"          0 rows imported
+. . importing table                      "H_STOCK"          0 rows imported
+. . importing table                  "H_STOCK_FGC"          0 rows imported
+. . importing table                  "H_STOCK_SUM"          0 rows imported
+. . importing table                      "H_TRANS"          0 rows imported
+. . importing table                  "H_TRANS_FGC"          0 rows imported
+. . importing table                 "INV_BEG_ITFC"          0 rows imported
+. . importing table                    "ITEM_ITFC"          1 rows imported
+. . importing table                    "ITEM_TEMP"          0 rows imported
+. . importing table                "ITFC_BOM_TEMP"          0 rows imported
+. . importing table                       "ITFC_D"        113 rows imported
+. . importing table               "ITFC_ITEM_TEMP"          3 rows imported
+. . importing table                "ITFC_PHY_TEMP"          0 rows imported
+. . importing table                "ITFC_SCR_TEMP"          0 rows imported
+. . importing table                "ITFC_TXT_FILE"         14 rows imported
+. . importing table                     "MSG_DATA"          0 rows imported
+. . importing table                      "MSG_LOG"        880 rows imported
+. . importing table                       "PARA_Q"          2 rows imported
+. . importing table               "PRINTER_CENTER"          0 rows imported
+. . importing table                   "PROG_QUERY"          2 rows imported
+. . importing table                     "PUB_Q_01"         30 rows imported
+. . importing table                     "PUB_Q_02"         49 rows imported
+. . importing table                "PUB_VIEW_NAME"         30 rows imported
+. . importing table                       "SC_ALL"        180 rows imported
+. . importing table                 "SC_COPY_PROD"          1 rows imported
+. . importing table                  "SC_COPY_SQL"          0 rows imported
+. . importing table                      "SC_DEPT"          0 rows imported
+. . importing table               "SC_ELASTIC_CAD"         40 rows imported
+. . importing table           "SC_ELASTIC_COLUMNS"          5 rows imported
+. . importing table                      "SC_FUNS"        178 rows imported
+. . importing table                 "SC_FUNS_TEMP"          0 rows imported
+. . importing table              "SC_FUNS_VERSION"        212 rows imported
+. . importing table                   "SC_GROUP_M"         34 rows imported
+. . importing table                       "SC_LOV"         64 rows imported
+. . importing table              "SC_ORGANIZATION"          1 rows imported
+. . importing table                 "SC_PARAMETER"        235 rows imported
+. . importing table                    "SC_ROLE_M"        424 rows imported
+. . importing table                "SC_SCHEMA_PWD"          4 rows imported
+. . importing table                       "SC_SYS"          2 rows imported
+. . importing table                     "SC_USERS"          4 rows imported
+. . importing table             "SC_USER_FUNC_CNT"        160 rows imported
+. . importing table                 "SC_USER_FUNS"        389 rows imported
+. . importing table                       "SEQ_ID"          0 rows imported
+. . importing table                    "SEQ_PARAM"        434 rows imported
+. . importing table                     "SLIP_CTL"          6 rows imported
+. . importing table                    "SLIP_RULE"          8 rows imported
+. . importing table                        "STD_Q"         12 rows imported
+. . importing table                  "STD_Q_GROUP"          1 rows imported
+. . importing table                     "SYS_PARA"          0 rows imported
+. . importing table                  "TXN_MAPPING"          0 rows imported
+. . importing table                    "TXN_TRACE"          0 rows imported
+. . importing table                       "T_DEPT"         45 rows imported
+. . importing table                  "T_DEPT_ITFC"         45 rows imported
+IMP-00041: Warning: object created with compilation warnings
+ "CREATE FORCE VIEW "MANAGER_STD11V"."BND_SI_TAX_VIEW"                  ("PRT"
+ "_NO","PERIOD_ID","TRAN_ID","EST_TAX") AS "
+ "SELECT prt_no, period_id, ID, bnd_lookup.est_tax (prt_no, ID)"
+ "     FROM bnd_trans"
+ "    WHERE tran_code = 'SI' "
+IMP-00041: Warning: object created with compilation warnings
+ "CREATE FORCE VIEW "MANAGER_STD11V"."RLS_RLAQ_VIEW"                  ("REFER"
+ "ENCE_NO","APPLICATION_DATE_CHI","USER_NAME","BND_FLAG_D","RLS_TYPE_D","SHIP"
+ "MENT_DATE_CHI","STATUS_D","RLS_NO","BND_FLAG","RLS_TYPE","ID","RLS_PERIOD","
+ ""STATUS","NUM_SUM","APPLICATNT","RETURN_DATE","RETURN_DATE_CHI","SHIPMENT_D"
+ "ATE","APPLICATION_DATE","RLS_DATE","RLS_DATE_CHI") AS "
+ "SELECT Reference_No --申請單號"
+ "      ,Bnd_Proc.Eng_To_Chi(Application_Date) Application_Date_Chi --申請日期"
+ "      ,Sc_Lookup.Get_Username(Applicatnt) User_Name --申請人"
+ "      ,Decode(Bnd_Flag, '1', '保稅', '3', '非保稅', '免稅') Bnd_Flag_d --保"
+ "稅型態"
+ "      ,Decode(Rls_Type"
+ "             ,'1','一般物品'"
+ "             ,'2','機器設備'"
+ "             ,'3','出貨'"
+ "             ,'4','委外') Rls_Type_d --出區物品屬"
+ "      ,Bnd_Proc.Eng_To_Chi(Shipment_Date) Shipment_Date_Chi  --預計出區日期"
+ "      ,Decode(Status"
+ "             ,'O','開立'"
+ "             ,'S','送出'"
+ "             ,'C','放行'"
+ "             ,'X','作廢'"
+ "             ,'W','待核銷'"
+ "             ,'E','展延中'"
+ "             ,'P','已核銷') Status_d --狀態"
+ "      ,Rls_No --放行單號"
+ "      ,Bnd_Flag"
+ "      ,Rls_Type"
+ "      ,Id"
+ "      ,Rls_Period"
+ "      ,Status"
+ "      ,Num_Sum"
+ "      ,Applicatnt"
+ "      ,Return_Date"
+ "      ,Bnd_Proc.Eng_To_Chi(Return_Date) Return_Date_Chi"
+ "      ,Shipment_Date"
+ "      ,Application_Date"
+ "      ,r.rls_date"
+ "      ,Bnd_Proc.Eng_To_Chi(rls_date) rls_date_chi --放行日期"
+ "  FROM Bnd_Rls r"
+IMP-00041: Warning: object created with compilation warnings
+ "CREATE FORCE VIEW "MANAGER_STD11V"."GIB_RLS_TEMP"                  ("PRT",""
+ "PRT_UOM","SHIP_QTY","AMT","ID","PACKING_NO","PACKING_LINE","INV_NO","WO_NO""
+ ","PRT_NO","UNIT_PRICE","EXCH_RATE","CURR_VAL","SHIPMENT_DATE","CUST_NO","SH"
+ "IPTO_CUSTOMER_ID","LINE_SHIP_TO","LOCATION","PASS_RLS","APP_NO","RLS_TYPE")"
+ " AS "
+ "SELECT b.prt_no || ' : ' || b.prt_edesc prt,"
+ "          b.prt_uom,"
+ "          a.tran_qty ship_qty,"
+ "          ROUND ("
+ "               NVL (a.original_price, 0)"
+ "             * NVL (a.tran_qty, 0)"
+ "             * NVL (curr_rate, 1))"
+ "             amt,"
+ "          a.txn_id ID,"
+ "          '' packing_no,"
+ "          TO_NUMBER (0) packing_line,"
+ "          '' inv_no,"
+ "          ' ' wo_no,"
+ "          b.prt_no,"
+ "          a.original_price unit_price,    -- NVL (a.unit_price, 0) unit_pri"
+ "ce,"
+ "          a.curr_rate exch_rate,       --NVL (a.conversion_rate, 1) exch_ra"
+ "te,"
+ "          a.currency curr_val,"
+ "          a.tran_date shipment_date,"
+ "          a.cust_code cust_no,"
+ "          '' shipto_customer_id,"
+ "          '' line_ship_to,"
+ "          '' LOCATION,"
+ "          a.pass_rls,"
+ "          a.app_no,"
+ "          '3' rls_type"
+ "     FROM itfc_txn_v a, bnd_prtmst b"
+ "    WHERE a.prt_no = b.prt_no AND a.pass_rls = 'N' AND source_type = 'SHP'"
+IMP-00041: Warning: object created with compilation warnings
+ "CREATE FORCE VIEW "MANAGER_STD11V"."BND_RLS_TEMP"                  ("PRT",""
+ "PRT_UOM","SHIP_QTY","AMT","ID","PACKING_NO","PACKING_LINE","INV_NO","WO_NO""
+ ","PRT_NO","UNIT_PRICE","EXCH_RATE","CURR_VAL","SHIPMENT_DATE","CUST_NO","SH"
+ "IPTO_CUSTOMER_ID","LINE_SHIP_TO","LOCATION","PASS_RLS","APP_NO","NET_WEIGHT"
+ "","GRS_WEIGHT","YEAR","RLS_TYPE") AS "
+ "SELECT prt,"
+ "          prt_uom,"
+ "          ship_qty,"
+ "          amt,"
+ "          ID,"
+ "          packing_no,"
+ "          packing_line,"
+ "          inv_no,"
+ "          wo_no,"
+ "          prt_no,"
+ "          unit_price,"
+ "          exch_rate,"
+ "          curr_val,"
+ "          shipment_date,"
+ "          cust_no,"
+ "          shipto_customer_id,"
+ "          line_ship_to,"
+ "          LOCATION,"
+ "          pass_rls,"
+ "          app_no,"
+ "          TO_NUMBER (0) net_weight,"
+ "          TO_NUMBER (0) grs_weight,"
+ "          TO_NUMBER (NULL) YEAR,"
+ "          rls_type"
+ "     FROM gib_rls_temp"
+ "   UNION ALL"
+ "   SELECT a.mach_no || ':' || a.mach_desc,"
+ "          a.mach_uom,"
+ "          a.tran_qty,"
+ "          NVL (a.mach_amt, 0),"
+ "          TO_CHAR (a.ID),"
+ "          a.mach_no,"
+ "          a.mach_line,"
+ "          ' ' inv_no,"
+ "          app_no wo_no,"
+ "          a.mach_no,"
+ "          a.nt_price,"
+ "          a.mach_rate,"
+ "          a.curr_uom,"
+ "          a.rls_date,"
+ "          a.vendor_code,"
+ "          a.vendor_code,"
+ "          a.vendor_code,"
+ "          a.LOCATION,"
+ "          'N' pass_rls,"
+ "          a.app_no,"
+ "          TO_NUMBER (NULL),"
+ "          TO_NUMBER (NULL),"
+ "          TO_NUMBER (TO_CHAR (a.slip_date, 'YYYY')) YEAR,"
+ "          '2'"
+ "     FROM bnd_mach_slip a, bnd_tran_type b"
+ "    WHERE     a.status <> 'C'"
+ "          AND a.mtran_type = b.code"
+ "          AND b.a_or_d > 0"
+ "          AND NVL (b.flag, 'N') = 'Y'"
+IMP-00017: following statement failed with ORACLE error 942:
+ "CREATE TRIGGER "MANAGER_STD11V"."BND_PRTMST_TRIGS" BEFORE INSERT OR UPDATE "
+ "OF PRT_NO, BND_CTRL ON MANAGER_STD10V.BND_PRTMST REFERENCING NEW AS NEW OLD"
+ " AS OLD FOR EACH ROW"
+ "declare"
+ "Begin"
+ "  IF :NEW.YEAR_DISPLAY = 'N' THEN"
+ "       :NEW.CLV_FLAG := 'Y';"
+ "  ELSE"
+ "       :NEW.CLV_FLAG := 'N';"
+ "  END IF;"
+ "  If Updating Then"
+ "  --      A : 修改帳冊型態, B: 非保稅 => 保稅 , C :  保稅 => 非保稅, D: 修改"
+ "保稅生效日期"
+ "   --  E :無生效日 =>有生效日"
+ "     if :new.prt_type <> :old.prt_type then"
+ "	    insert into bnd_prtmst_log(maint_user,maint_date,prt_no,status,org_dat"
+ "e,new_date,type,cur_bnd_ctrl)"
+ "		          values(userenv('CLIENT_INFO'),sysdate,:new.prt_no,:old.prt_type"
+ "||'=>'||:new.prt_type,:old.beg_date,:new.beg_date,'A',:old.bnd_ctrl);"
+ "	 end if;"
+ "     if :new.bnd_ctrl ='Y' and :old.bnd_ctrl='N' then"
+ "	     insert into bnd_prtmst_log(maint_user,maint_date,prt_no,status,org_da"
+ "te,new_date,type,cur_bnd_ctrl)"
+ "    		        values(userenv('CLIENT_INFO'),sysdate,:new.prt_no,:old.bnd_ct"
+ "rl||'=>'||:new.bnd_ctrl,:old.beg_date,:new.beg_date,'B',:old.bnd_ctrl);"
+ "	 elsif :new.bnd_ctrl ='N'  and :old.bnd_ctrl='Y' then"
+ "	      insert into bnd_prtmst_log(maint_user,maint_date,prt_no,status,org_d"
+ "ate,new_date,type,cur_bnd_ctrl)"
+ "    		        values(userenv('CLIENT_INFO'),sysdate,:new.prt_no,:old.bnd_ct"
+ "rl||'=>'||:new.bnd_ctrl,:old.beg_date,:new.beg_date,'C',:old.bnd_ctrl);"
+ "	 end if;"
+ "	 if  :new.beg_date <> :old.beg_date then"
+ "	     insert into bnd_prtmst_log(maint_user,maint_date,prt_no,status,org_da"
+ "te,new_date,type,cur_bnd_ctrl)"
+ "		            values(userenv('CLIENT_INFO'),sysdate,:new.prt_no,'ORG_DATE=>"
+ "NEW_DATE',:old.beg_date,:new.beg_date,'D',:old.bnd_ctrl);"
+ "	 else"
+ "	    insert into bnd_prtmst_log(maint_user,maint_date,prt_no,status,org_dat"
+ "e,new_date,type,cur_bnd_ctrl)"
+ "		            values(userenv('CLIENT_INFO'),sysdate,:new.prt_no,'   =>NEW_D"
+ "ATE',:old.beg_date,:new.beg_date,'E',:old.bnd_ctrl);"
+ "	 end if;"
+ "  End if;"
+ "End;"
+IMP-00003: ORACLE error 942 encountered
+ORA-00942: table or view does not exist
+About to enable constraints...
+Import terminated successfully with warnings.

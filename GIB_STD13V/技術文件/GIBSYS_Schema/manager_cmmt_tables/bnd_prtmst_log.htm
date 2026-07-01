@@ -1,0 +1,88 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html">
+<META NAME="Generator" CONTENT="TOAD">
+<LINK REL="stylesheet" TYPE="text/css" HREF="../manager_cmmt.css">
+<TITLE>Table BND_PRTMST_LOG in MANAGER_CMMT@GIB11G</TITLE>
+</HEAD>
+<BODY>
+<A HREF="../manager_cmmt.htm">Schema Index</A>
+<A NAME="Top"></A>
+<P>&nbsp;</P>
+<CENTER>
+<H1>Table BND_PRTMST_LOG in MANAGER_CMMT@GIB11G</H1>
+</CENTER>
+<A HREF="../manager_cmmt_tables1.htm">Tables</A>
+<CENTER>
+<TABLE BORDER CELLSPACING=1 CELLPADDING=2>
+<CAPTION><i>料號修改LOG 檔</i></CAPTION>
+<TR>
+        <TH>Col #</TH>
+        <TH>Column Name</TH>
+        <TH>Data Type</TH>
+        <TH>Not Null?</TH>
+        <TH>Comments</TH>
+</TR>
+<TR>
+<TD class="rt">1</TD>
+<TD>MAINT_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>修改日期</TD>
+</TR>
+<TR>
+<TD class="rt">2</TD>
+<TD>MAINT_USER</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>修改人員</TD>
+</TR>
+<TR>
+<TD class="rt">3</TD>
+<TD>STATUS</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>A:修改帳冊型態,B:非保稅=>保稅,C:保稅=>非保稅,D:修改保稅生效日期</TD>
+</TR>
+<TR>
+<TD class="rt">4</TD>
+<TD>PRT_NO</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>被修改之料號</TD>
+</TR>
+<TR>
+<TD class="rt">5</TD>
+<TD>ORG_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>保稅料號原生效日期</TD>
+</TR>
+<TR>
+<TD class="rt">6</TD>
+<TD>NEW_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>保稅料號新生效日期</TD>
+</TR>
+<TR>
+<TD class="rt">7</TD>
+<TD>TYPE</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>變更原因</TD>
+</TR>
+<TR>
+<TD class="rt">8</TD>
+<TD>CUR_BND_CTRL</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>update 時 是否為保稅狀態</TD>
+</TR>
+</TABLE>
+</CENTER>
+
+<p align="center"><i>--------- BND_PRTMST_LOG is not partitioned. ---------</i></p>
+</BODY>
+</HTML>

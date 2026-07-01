@@ -1,0 +1,137 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html">
+<META NAME="Generator" CONTENT="TOAD">
+<LINK REL="stylesheet" TYPE="text/css" HREF="../manager_cmmt.css">
+<TITLE>Table ITFC_PHY_TEMP in MANAGER_CMMT@GIB11G</TITLE>
+</HEAD>
+<BODY>
+<A HREF="../manager_cmmt.htm">Schema Index</A>
+<A NAME="Top"></A>
+<P>&nbsp;</P>
+<CENTER>
+<H1>Table ITFC_PHY_TEMP in MANAGER_CMMT@GIB11G</H1>
+</CENTER>
+<A HREF="../manager_cmmt_tables2.htm">Tables</A>
+<CENTER>
+<TABLE BORDER CELLSPACING=1 CELLPADDING=2>
+<CAPTION><i>盤點介面暫存檔[BND_PHY][BND_STOCK]</i></CAPTION>
+<TR>
+        <TH>Col #</TH>
+        <TH>Column Name</TH>
+        <TH>Data Type</TH>
+        <TH>Not Null?</TH>
+        <TH>Comments</TH>
+</TR>
+<TR>
+<TD class="rtr">1</TD>
+<TD><B>ORG_ID</B><SUB>1</SUB></TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>Y</TD>
+<TD>監管編號</TD>
+</TR>
+<TR>
+<TD class="rtb">2</TD>
+<TD><B>PI_NO</B><SUB>2</SUB></TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>Y</TD>
+<TD>盤點參數[PHY_NO](代碼)</TD>
+</TR>
+<TR>
+<TD class="rt">3</TD>
+<TD>PHY_DATE</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>Y</TD>
+<TD>盤點日期[PHY_DATE]</TD>
+</TR>
+<TR>
+<TD class="rt">4</TD>
+<TD>PRT</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>Y</TD>
+<TD>料號[PRT_NO]</TD>
+</TR>
+<TR>
+<TD class="rtb">5</TD>
+<TD><B>CARD_NO</B><SUB>3</SUB></TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>Y</TD>
+<TD>盤點卡號[STK_NO]</TD>
+</TR>
+<TR>
+<TD class="rt">6</TD>
+<TD>PHY_QTY</TD>
+<TD nowrap>NUMBER</TD>
+<TD>Y</TD>
+<TD>盤點數量[STK_QTY]</TD>
+</TR>
+<TR>
+<TD class="rt">7</TD>
+<TD>WAR_TYPE</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>Y</TD>
+<TD>倉庫型態[STK_TYPE](WAR:倉庫,WIP:生產線,RCW:待驗區,SCR:廢品倉,OTR:外包廠商)</TD>
+</TR>
+<TR>
+<TD class="rt">8</TD>
+<TD>P_STU</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>貨品狀況[STK_STATUS](-1:良品,2:不良品,3:廢品,4:待驗品)</TD>
+</TR>
+<TR>
+<TD class="rt">9</TD>
+<TD>LOCATION</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>位置[LOCATION]</TD>
+</TR>
+<TR>
+<TD class="rt">10</TD>
+<TD>DEPT</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>部門[STK_DEPT]</TD>
+</TR>
+<TR>
+<TD class="rt">11</TD>
+<TD>REMARK</TD>
+<TD nowrap>VARCHAR2(255 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>備註[REMARK]</TD>
+</TR>
+<TR>
+<TD class="rt">12</TD>
+<TD>FAC_CODE</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>倉庫代碼[FAC_CODE](工廠代碼)</TD>
+</TR>
+<TR>
+<TD class="rt">13</TD>
+<TD>WAR_CODE</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>儲位[WAR_CODE] </TD>
+</TR>
+<TR>
+<TD class="rt">14</TD>
+<TD>WAR_DESC</TD>
+<TD nowrap>VARCHAR2(255 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>儲位說明[WAR_DESC]</TD>
+</TR>
+<TR>
+<TD class="rt">15</TD>
+<TD>CREATE_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>&nbsp;</TD>
+</TR>
+</TABLE>
+</CENTER>
+
+<p align="center"><i>--------- ITFC_PHY_TEMP is not partitioned. ---------</i></p>
+</BODY>
+</HTML>

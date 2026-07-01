@@ -1,0 +1,341 @@
+
+連線至: Oracle9i Enterprise Edition Release 9.2.0.1.0 - Production
+With the Partitioning, OLAP and Oracle Data Mining options
+JServer Release 9.2.0.1.0 - Production
+
+經由傳統路徑, 由 EXPORT:V09.02.00 建立的匯出檔
+已在 ZHT16MSWIN950 字元集與 AL16UTF16 NCHAR 字元集中完成了匯入
+. 正在將 MANAGER_STD11V 的物件匯入 MANAGER_STD13V 中
+. . 正在匯入表格                    "BND_ACTION"匯入了          48 列
+. . 正在匯入表格                      "BND_ALL1"匯入了          32 列
+. . 正在匯入表格               "BND_APP_MAPPING"匯入了           1 列
+. . 正在匯入表格                  "BND_APP_TYPE"匯入了          33 列
+. . 正在匯入表格                   "BND_BOM_APP"匯入了          19 列
+. . 正在匯入表格               "BND_BOM_APP_REL"匯入了          20 列
+. . 正在匯入表格        "BND_BOM_APP_TEMP_DLIST"匯入了           0 列
+. . 正在匯入表格         "BND_BOM_APP_TEMP_LIST"匯入了           0 列
+. . 正在匯入表格        "BND_BOM_APP_TEMP_MLIST"匯入了           0 列
+. . 正在匯入表格          "BND_BOM_APP_TEMP_REL"匯入了           0 列
+. . 正在匯入表格                     "BND_BOM_D"匯入了          27 列
+. . 正在匯入表格                 "BND_BOM_DLIST"匯入了           6 列
+. . 正在匯入表格               "BND_BOM_D_QUERY"匯入了           1 列
+. . 正在匯入表格                  "BND_BOM_ITFC"匯入了           0 列
+. . 正在匯入表格                  "BND_BOM_LIST"匯入了          12 列
+. . 正在匯入表格                     "BND_BOM_M"匯入了           9 列
+. . 正在匯入表格                 "BND_BOM_MLIST"匯入了          10 列
+. . 正在匯入表格                     "BND_CUSTS"匯入了           2 列
+. . 正在匯入表格                   "BND_CUSTS_M"匯入了           3 列
+. . 正在匯入表格                   "BND_DECIMAL"匯入了           6 列
+. . 正在匯入表格                   "BND_DEPOSIT"匯入了           0 列
+. . 正在匯入表格               "BND_DEPOSIT_APP"匯入了           0 列
+. . 正在匯入表格                    "BND_DEVICE"匯入了           0 列
+. . 正在匯入表格               "BND_DEVICE_LOTS"匯入了           0 列
+. . 正在匯入表格                  "BND_DIS_FLOW"匯入了           0 列
+. . 正在匯入表格                  "BND_DIS_ITFC"匯入了           0 列
+. . 正在匯入表格                "BND_DIS_PERIOD"匯入了           0 列
+. . 正在匯入表格                "BND_DIS_TRANSE"匯入了           0 列
+. . 正在匯入表格                  "BND_DOMESTIC"匯入了          13 列
+. . 正在匯入表格               "BND_DOM_DEPOSIT"匯入了           1 列
+. . 正在匯入表格              "BND_ELASTIC_TEMP"匯入了           0 列
+. . 正在匯入表格              "BND_ENTRUST_DOCU"匯入了           0 列
+. . 正在匯入表格              "BND_ENTRUST_FLOW"匯入了           0 列
+. . 正在匯入表格               "BND_ENTRUST_TXN"匯入了           0 列
+. . 正在匯入表格                     "BND_FGC_D"匯入了           0 列
+. . 正在匯入表格                     "BND_FGC_M"匯入了           0 列
+. . 正在匯入表格                  "BND_FGC_TEMP"匯入了           8 列
+. . 正在匯入表格                  "BND_FGC_TSFR"匯入了           0 列
+. . 正在匯入表格                     "BND_GROUP"匯入了           6 列
+. . 正在匯入表格                 "BND_GROUP_BEG"匯入了           3 列
+. . 正在匯入表格                "BND_GROUP_RATE"匯入了           0 列
+. . 正在匯入表格                   "BND_GUI_TAX"匯入了           4 列
+. . 正在匯入表格                "BND_IMPORT_LOG"匯入了           3 列
+. . 正在匯入表格                   "BND_INV_TXN"
+注意: 表格含有 ROWID 資料欄, 其值可能已過時匯入了           0 列
+. . 正在匯入表格                    "BND_ITFC_D"匯入了           0 列
+. . 正在匯入表格                    "BND_ITFC_M"匯入了           0 列
+. . 正在匯入表格                 "BND_JOB_EVENT"匯入了           7 列
+. . 正在匯入表格                   "BND_JOB_LOG"匯入了           0 列
+. . 正在匯入表格             "BND_MACH_ANALYSIS"匯入了           0 列
+. . 正在匯入表格                  "BND_MACH_BEG"匯入了          58 列
+. . 正在匯入表格                 "BND_MACH_ITFC"匯入了           0 列
+. . 正在匯入表格                  "BND_MACH_PHY"匯入了          30 列
+. . 正在匯入表格                  "BND_MACH_SCR"匯入了           4 列
+. . 正在匯入表格                 "BND_MACH_SCRM"匯入了           1 列
+. . 正在匯入表格                 "BND_MACH_SLIP"匯入了           4 列
+. . 正在匯入表格            "BND_MESSAGE_DETAIL"匯入了          11 列
+. . 正在匯入表格              "BND_MESSAGE_NOTE"匯入了          23 列
+. . 正在匯入表格                 "BND_PARAMETER"匯入了          63 列
+. . 正在匯入表格                    "BND_PERIOD"匯入了          47 列
+. . 正在匯入表格                       "BND_PHY"匯入了           1 列
+. . 正在匯入表格              "BND_PHY_ANALYSIS"匯入了           0 列
+. . 正在匯入表格         "BND_PHY_ANALYSIS_TEMP"匯入了           0 列
+. . 正在匯入表格                   "BND_PHY_LOG"匯入了           0 列
+. . 正在匯入表格                   "BND_PHY_PRT"匯入了           0 列
+. . 正在匯入表格                     "BND_PLANT"匯入了           0 列
+. . 正在匯入表格                    "BND_PRTMST"匯入了          45 列
+. . 正在匯入表格                "BND_PRTMST_BEG"匯入了          26 列
+. . 正在匯入表格               "BND_PRTMST_FLOW"匯入了          28 列
+. . 正在匯入表格                "BND_PRTMST_LOG"匯入了          33 列
+. . 正在匯入表格           "BND_QUERY_PARAMETER"匯入了           0 列
+. . 正在匯入表格                   "BND_RCV_TXN"
+注意: 表格含有 ROWID 資料欄, 其值可能已過時匯入了           0 列
+. . 正在匯入表格                    "BND_REASON"匯入了          28 列
+. . 正在匯入表格                       "BND_RLS"匯入了           7 列
+. . 正在匯入表格                     "BND_RLS_D"匯入了           7 列
+. . 正在匯入表格                     "BND_SCR_D"匯入了           4 列
+. . 正在匯入表格                     "BND_SCR_M"匯入了           3 列
+. . 正在匯入表格                 "BND_SCR_PRICE"匯入了           0 列
+. . 正在匯入表格                  "BND_SHIP_TXN"匯入了           0 列
+. . 正在匯入表格                 "BND_SLIP_TYPE"匯入了           3 列
+. . 正在匯入表格                     "BND_STOCK"匯入了           4 列
+. . 正在匯入表格                 "BND_STOCK_FGC"匯入了           0 列
+. . 正在匯入表格                 "BND_STOCK_SUM"匯入了           0 列
+. . 正在匯入表格                      "BND_TEMP"匯入了           0 列
+. . 正在匯入表格                      "BND_TEST"匯入了           1 列
+. . 正在匯入表格                  "BND_TEST_APP"匯入了           3 列
+. . 正在匯入表格                "BND_TEST_APP_D"匯入了           1 列
+. . 正在匯入表格               "BND_TEST_REASON"匯入了           5 列
+. . 正在匯入表格                     "BND_TRANS"匯入了          12 列
+. . 正在匯入表格             "BND_TRANS_END_LOG"匯入了           6 列
+. . 正在匯入表格                 "BND_TRANS_TXN"匯入了           0 列
+. . 正在匯入表格                 "BND_TRAN_TEMP"匯入了           0 列
+. . 正在匯入表格                 "BND_TRAN_TYPE"匯入了          31 列
+. . 正在匯入表格                     "BND_TSFER"匯入了           0 列
+. . 正在匯入表格                    "BND_VENDOR"匯入了        1027 列
+. . 正在匯入表格                  "BND_VENDOR_D"匯入了           2 列
+. . 正在匯入表格                  "BND_WAR_TYPE"匯入了           4 列
+. . 正在匯入表格                        "BND_WO"匯入了           0 列
+. . 正在匯入表格                 "BND_WOIO_TEMP"匯入了           0 列
+. . 正在匯入表格               "BND_WOIO_TEMP_X"匯入了           0 列
+. . 正在匯入表格                      "BND_WO_D"匯入了           0 列
+. . 正在匯入表格               "BND_WO_DOCU_BOM"匯入了           0 列
+. . 正在匯入表格                 "BND_WO_DOCU_D"匯入了           0 列
+. . 正在匯入表格                 "BND_WO_DOCU_M"匯入了           0 列
+. . 正在匯入表格                   "BND_WO_TRAN"匯入了           0 列
+. . 正在匯入表格                  "BND_YEAR_SUM"匯入了       27283 列
+. . 正在匯入表格                       "BOM_TAB"匯入了           0 列
+. . 正在匯入表格                      "COMPANYS"匯入了           1 列
+. . 正在匯入表格                       "COUNTRY"匯入了           7 列
+. . 正在匯入表格                      "CURRENCY"匯入了           7 列
+. . 正在匯入表格                         "CUSTS"匯入了           0 列
+. . 正在匯入表格                    "DATE_PARAM"匯入了           1 列
+. . 正在匯入表格                      "DOM_TEMP"匯入了           1 列
+. . 正在匯入表格                      "ERP_ITFC"匯入了           0 列
+. . 正在匯入表格                        "ERRORS"匯入了           3 列
+. . 正在匯入表格              "FUN_COL_POSITION"匯入了           0 列
+. . 正在匯入表格            "FUN_COL_POSITION_D"匯入了           0 列
+. . 正在匯入表格                  "GIB_BEG_ITFC"匯入了           0 列
+. . 正在匯入表格                  "GIB_BOM_TEMP"匯入了           1 列
+. . 正在匯入表格                       "H_BOM_D"匯入了           0 列
+. . 正在匯入表格                       "H_BOM_M"匯入了           0 列
+. . 正在匯入表格                       "H_FGC_D"匯入了           0 列
+. . 正在匯入表格                       "H_FGC_M"匯入了           0 列
+. . 正在匯入表格                         "H_PHY"匯入了           0 列
+. . 正在匯入表格                "H_PHY_ANALYSIS"匯入了           0 列
+. . 正在匯入表格                 "H_PRTMST_FLOW"匯入了           0 列
+. . 正在匯入表格                        "H_SLIP"匯入了           0 列
+. . 正在匯入表格                       "H_STOCK"匯入了           0 列
+. . 正在匯入表格                   "H_STOCK_FGC"匯入了           0 列
+. . 正在匯入表格                   "H_STOCK_SUM"匯入了           0 列
+. . 正在匯入表格                       "H_TRANS"匯入了           0 列
+. . 正在匯入表格                   "H_TRANS_FGC"匯入了           0 列
+. . 正在匯入表格                  "INV_BEG_ITFC"匯入了           0 列
+. . 正在匯入表格                     "ITEM_ITFC"匯入了           1 列
+. . 正在匯入表格                     "ITEM_TEMP"匯入了           0 列
+. . 正在匯入表格                 "ITFC_BOM_TEMP"匯入了           0 列
+. . 正在匯入表格                        "ITFC_D"匯入了         113 列
+. . 正在匯入表格                "ITFC_ITEM_TEMP"匯入了           3 列
+. . 正在匯入表格                 "ITFC_PHY_TEMP"匯入了           0 列
+. . 正在匯入表格                 "ITFC_SCR_TEMP"匯入了           0 列
+. . 正在匯入表格                 "ITFC_TXT_FILE"匯入了          14 列
+. . 正在匯入表格                      "MSG_DATA"匯入了           0 列
+. . 正在匯入表格                       "MSG_LOG"匯入了         880 列
+. . 正在匯入表格                        "PARA_Q"匯入了           2 列
+. . 正在匯入表格                "PRINTER_CENTER"匯入了           0 列
+. . 正在匯入表格                    "PROG_QUERY"匯入了           2 列
+. . 正在匯入表格                      "PUB_Q_01"匯入了          30 列
+. . 正在匯入表格                      "PUB_Q_02"匯入了          49 列
+. . 正在匯入表格                 "PUB_VIEW_NAME"匯入了          30 列
+. . 正在匯入表格                        "SC_ALL"匯入了         180 列
+. . 正在匯入表格                  "SC_COPY_PROD"匯入了           1 列
+. . 正在匯入表格                   "SC_COPY_SQL"匯入了           0 列
+. . 正在匯入表格                       "SC_DEPT"匯入了           0 列
+. . 正在匯入表格                "SC_ELASTIC_CAD"匯入了          40 列
+. . 正在匯入表格            "SC_ELASTIC_COLUMNS"匯入了           5 列
+. . 正在匯入表格                       "SC_FUNS"匯入了         178 列
+. . 正在匯入表格                  "SC_FUNS_TEMP"匯入了           0 列
+. . 正在匯入表格               "SC_FUNS_VERSION"匯入了         212 列
+. . 正在匯入表格                    "SC_GROUP_M"匯入了          34 列
+. . 正在匯入表格                        "SC_LOV"匯入了          64 列
+. . 正在匯入表格               "SC_ORGANIZATION"匯入了           1 列
+. . 正在匯入表格                  "SC_PARAMETER"匯入了         235 列
+. . 正在匯入表格                     "SC_ROLE_M"匯入了         424 列
+. . 正在匯入表格                 "SC_SCHEMA_PWD"匯入了           4 列
+. . 正在匯入表格                        "SC_SYS"匯入了           2 列
+. . 正在匯入表格                      "SC_USERS"匯入了           4 列
+. . 正在匯入表格              "SC_USER_FUNC_CNT"匯入了         160 列
+. . 正在匯入表格                  "SC_USER_FUNS"匯入了         389 列
+. . 正在匯入表格                        "SEQ_ID"匯入了           2 列
+. . 正在匯入表格                     "SEQ_PARAM"匯入了         441 列
+. . 正在匯入表格                      "SLIP_CTL"匯入了           6 列
+. . 正在匯入表格                     "SLIP_RULE"匯入了           8 列
+. . 正在匯入表格                         "STD_Q"匯入了          12 列
+. . 正在匯入表格                   "STD_Q_GROUP"匯入了           1 列
+. . 正在匯入表格                      "SYS_PARA"匯入了           0 列
+. . 正在匯入表格                   "TXN_MAPPING"匯入了           0 列
+. . 正在匯入表格                     "TXN_TRACE"匯入了           0 列
+. . 正在匯入表格                        "T_DEPT"匯入了          45 列
+. . 正在匯入表格                   "T_DEPT_ITFC"匯入了          45 列
+IMP-00041: 警告: 完成物件的建立, 但編譯結果含有警告
+ "CREATE FORCE VIEW "MANAGER_STD13V"."BND_SI_TAX_VIEW"                  ("PRT"
+ "_NO","PERIOD_ID","TRAN_ID","EST_TAX") AS "
+ "SELECT prt_no, period_id, ID, bnd_lookup.est_tax (prt_no, ID)"
+ "     FROM bnd_trans"
+ "    WHERE tran_code = 'SI' "
+IMP-00041: 警告: 完成物件的建立, 但編譯結果含有警告
+ "CREATE FORCE VIEW "MANAGER_STD13V"."RLS_RLAQ_VIEW"                  ("REFER"
+ "ENCE_NO","APPLICATION_DATE_CHI","USER_NAME","BND_FLAG_D","RLS_TYPE_D","SHIP"
+ "MENT_DATE_CHI","STATUS_D","RLS_NO","BND_FLAG","RLS_TYPE","ID","RLS_PERIOD","
+ ""STATUS","NUM_SUM","APPLICATNT","RETURN_DATE","RETURN_DATE_CHI","SHIPMENT_D"
+ "ATE","APPLICATION_DATE","RLS_DATE","RLS_DATE_CHI") AS "
+ "SELECT Reference_No --申請單號"
+ "      ,Bnd_Proc.Eng_To_Chi(Application_Date) Application_Date_Chi --申請日期"
+ "      ,Sc_Lookup.Get_Username(Applicatnt) User_Name --申請人"
+ "      ,Decode(Bnd_Flag, '1', '保稅', '3', '非保稅', '免稅') Bnd_Flag_d --保"
+ "稅型態"
+ "      ,Decode(Rls_Type"
+ "             ,'1','一般物品'"
+ "             ,'2','機器設備'"
+ "             ,'3','出貨'"
+ "             ,'4','委外') Rls_Type_d --出區物品屬"
+ "      ,Bnd_Proc.Eng_To_Chi(Shipment_Date) Shipment_Date_Chi  --預計出區日期"
+ "      ,Decode(Status"
+ "             ,'O','開立'"
+ "             ,'S','送出'"
+ "             ,'C','放行'"
+ "             ,'X','作廢'"
+ "             ,'W','待核銷'"
+ "             ,'E','展延中'"
+ "             ,'P','已核銷') Status_d --狀態"
+ "      ,Rls_No --放行單號"
+ "      ,Bnd_Flag"
+ "      ,Rls_Type"
+ "      ,Id"
+ "      ,Rls_Period"
+ "      ,Status"
+ "      ,Num_Sum"
+ "      ,Applicatnt"
+ "      ,Return_Date"
+ "      ,Bnd_Proc.Eng_To_Chi(Return_Date) Return_Date_Chi"
+ "      ,Shipment_Date"
+ "      ,Application_Date"
+ "      ,r.rls_date"
+ "      ,Bnd_Proc.Eng_To_Chi(rls_date) rls_date_chi --放行日期"
+ "  FROM Bnd_Rls r"
+IMP-00041: 警告: 完成物件的建立, 但編譯結果含有警告
+ "CREATE FORCE VIEW "MANAGER_STD13V"."GIB_RLS_TEMP"                  ("PRT",""
+ "PRT_UOM","SHIP_QTY","AMT","ID","PACKING_NO","PACKING_LINE","INV_NO","WO_NO""
+ ","PRT_NO","UNIT_PRICE","EXCH_RATE","CURR_VAL","SHIPMENT_DATE","CUST_NO","SH"
+ "IPTO_CUSTOMER_ID","LINE_SHIP_TO","LOCATION","PASS_RLS","APP_NO","RLS_TYPE")"
+ " AS "
+ "SELECT b.prt_no || ' : ' || b.prt_edesc prt,"
+ "          b.prt_uom,"
+ "          a.tran_qty ship_qty,"
+ "          ROUND ("
+ "               NVL (a.original_price, 0)"
+ "             * NVL (a.tran_qty, 0)"
+ "             * NVL (curr_rate, 1))"
+ "             amt,"
+ "          a.txn_id ID,"
+ "          '' packing_no,"
+ "          TO_NUMBER (0) packing_line,"
+ "          '' inv_no,"
+ "          ' ' wo_no,"
+ "          b.prt_no,"
+ "          a.original_price unit_price,    -- NVL (a.unit_price, 0) unit_pri"
+ "ce,"
+ "          a.curr_rate exch_rate,       --NVL (a.conversion_rate, 1) exch_ra"
+ "te,"
+ "          a.currency curr_val,"
+ "          a.tran_date shipment_date,"
+ "          a.cust_code cust_no,"
+ "          '' shipto_customer_id,"
+ "          '' line_ship_to,"
+ "          '' LOCATION,"
+ "          a.pass_rls,"
+ "          a.app_no,"
+ "          '3' rls_type"
+ "     FROM itfc_txn_v a, bnd_prtmst b"
+ "    WHERE a.prt_no = b.prt_no AND a.pass_rls = 'N' AND source_type = 'SHP'"
+IMP-00041: 警告: 完成物件的建立, 但編譯結果含有警告
+ "CREATE FORCE VIEW "MANAGER_STD13V"."BND_RLS_TEMP"                  ("PRT",""
+ "PRT_UOM","SHIP_QTY","AMT","ID","PACKING_NO","PACKING_LINE","INV_NO","WO_NO""
+ ","PRT_NO","UNIT_PRICE","EXCH_RATE","CURR_VAL","SHIPMENT_DATE","CUST_NO","SH"
+ "IPTO_CUSTOMER_ID","LINE_SHIP_TO","LOCATION","PASS_RLS","APP_NO","NET_WEIGHT"
+ "","GRS_WEIGHT","YEAR","RLS_TYPE") AS "
+ "SELECT prt,"
+ "          prt_uom,"
+ "          ship_qty,"
+ "          amt,"
+ "          ID,"
+ "          packing_no,"
+ "          packing_line,"
+ "          inv_no,"
+ "          wo_no,"
+ "          prt_no,"
+ "          unit_price,"
+ "          exch_rate,"
+ "          curr_val,"
+ "          shipment_date,"
+ "          cust_no,"
+ "          shipto_customer_id,"
+ "          line_ship_to,"
+ "          LOCATION,"
+ "          pass_rls,"
+ "          app_no,"
+ "          TO_NUMBER (0) net_weight,"
+ "          TO_NUMBER (0) grs_weight,"
+ "          TO_NUMBER (NULL) YEAR,"
+ "          rls_type"
+ "     FROM gib_rls_temp"
+ "   UNION ALL"
+ "   SELECT a.mach_no || ':' || a.mach_desc,"
+ "          a.mach_uom,"
+ "          a.tran_qty,"
+ "          NVL (a.mach_amt, 0),"
+ "          TO_CHAR (a.ID),"
+ "          a.mach_no,"
+ "          a.mach_line,"
+ "          ' ' inv_no,"
+ "          app_no wo_no,"
+ "          a.mach_no,"
+ "          a.nt_price,"
+ "          a.mach_rate,"
+ "          a.curr_uom,"
+ "          a.rls_date,"
+ "          a.vendor_code,"
+ "          a.vendor_code,"
+ "          a.vendor_code,"
+ "          a.LOCATION,"
+ "          'N' pass_rls,"
+ "          a.app_no,"
+ "          TO_NUMBER (NULL),"
+ "          TO_NUMBER (NULL),"
+ "          TO_NUMBER (TO_CHAR (a.slip_date, 'YYYY')) YEAR,"
+ "          '2'"
+ "     FROM bnd_mach_slip a, bnd_tran_type b"
+ "    WHERE     a.status <> 'C'"
+ "          AND a.mtran_type = b.code"
+ "          AND b.a_or_d > 0"
+ "          AND NVL (b.flag, 'N') = 'Y'"
+IMP-00017: 下面這個敘述句因發生 ORACLE 錯誤 1 而執行失敗: 
+ "BEGIN   DBMS_JOB.ISUBMIT(JOB=>2861,WHAT=>'JOB_PROCEDRE.GIB_LOG;',NEXT_DATE="
+ ">TO_DATE('2013-10-10:14:27:58','YYYY-MM-DD:HH24:MI:SS'),INTERVAL=>'TO_DATE("
+ "TO_CHAR(SYSDATE,''YYYYMMDD'')||''14:27:58'',''YYYYMMDDHH24:MI:SS'')+1',NO_P"
+ "ARSE=>TRUE); END;"
+IMP-00003: ORACLE 錯誤 1 發生
+ORA-00001: 違反必須為唯一的限制條件 (SYS.I_JOB_JOB)
+ORA-06512: 在 "SYS.DBMS_JOB", line 97
+ORA-06512: 在 line 1
+將要啟用限制...
+匯入作業順利終止, 但含有警告

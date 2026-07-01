@@ -1,0 +1,316 @@
+
+連線至: Oracle9i Enterprise Edition Release 9.2.0.1.0 - Production
+With the Partitioning, OLAP and Oracle Data Mining options
+JServer Release 9.2.0.1.0 - Production
+已匯出 ZHT16MSWIN950 字元集和 AL16UTF16 NCHAR 字元集
+
+即將匯出設定的使用者 ...
+. 正在匯出預先綱要程序物件與動作
+. 正在匯出使用者 MANAGER_STD13V外來功能程式庫名稱
+. 正在匯出使用者 ORAUSER_STD13V外來功能程式庫名稱
+. 正在匯出使用者 GIBUSER_STD13V外來功能程式庫名稱
+. 正在匯出 PUBLIC 類型同義字
+. 正在匯出專用類型同義字
+. 正在匯出 PUBLIC 類型同義字
+. 正在匯出專用類型同義字
+. 正在匯出 PUBLIC 類型同義字
+. 正在匯出專用類型同義字
+. 正在匯出使用者 MANAGER_STD13V 物件類型的定義
+. 正在匯出使用者 ORAUSER_STD13V 物件類型的定義
+. 正在匯出使用者 GIBUSER_STD13V 物件類型的定義
+即將匯出 MANAGER_STD13V 的物件 ...
+. 正在匯出資料庫連結
+. 正在匯出順序號碼
+. 正在匯出叢集定義
+. 即將匯出 MANAGER_STD13V 的表格 經由一般路徑 ...
+. . 正在匯出表格                      BND_ACTION匯出了          48 列
+. . 正在匯出表格                        BND_ALL1匯出了          36 列
+. . 正在匯出表格                 BND_APP_MAPPING匯出了           1 列
+. . 正在匯出表格                    BND_APP_TYPE匯出了          33 列
+. . 正在匯出表格                     BND_BOM_APP匯出了          19 列
+. . 正在匯出表格                 BND_BOM_APP_REL匯出了          20 列
+. . 正在匯出表格          BND_BOM_APP_TEMP_DLIST匯出了           0 列
+. . 正在匯出表格           BND_BOM_APP_TEMP_LIST匯出了           0 列
+. . 正在匯出表格          BND_BOM_APP_TEMP_MLIST匯出了           0 列
+. . 正在匯出表格            BND_BOM_APP_TEMP_REL匯出了           0 列
+. . 正在匯出表格            BND_BOM_COMPARE_TEMP匯出了           0 列
+. . 正在匯出表格          BND_BOM_COMPARE_TEMP_D匯出了           0 列
+. . 正在匯出表格          BND_BOM_COMPARE_TEMP_M匯出了           0 列
+. . 正在匯出表格                       BND_BOM_D匯出了          27 列
+. . 正在匯出表格                   BND_BOM_DLIST匯出了           6 列
+. . 正在匯出表格               BND_BOM_D_HISTORY匯出了           0 列
+. . 正在匯出表格                 BND_BOM_D_QUERY匯出了           1 列
+. . 正在匯出表格                    BND_BOM_ITFC匯出了           0 列
+. . 正在匯出表格                    BND_BOM_LIST匯出了          12 列
+. . 正在匯出表格                       BND_BOM_M匯出了           9 列
+. . 正在匯出表格                   BND_BOM_MLIST匯出了          10 列
+. . 正在匯出表格                  BND_BOM_OPTION匯出了           0 列
+. . 正在匯出表格                       BND_CUSTS匯出了           2 列
+. . 正在匯出表格                     BND_CUSTS_M匯出了           3 列
+. . 正在匯出表格                     BND_DECIMAL匯出了           6 列
+. . 正在匯出表格                     BND_DEPOSIT匯出了           0 列
+. . 正在匯出表格                 BND_DEPOSIT_APP匯出了           0 列
+. . 正在匯出表格                      BND_DEVICE匯出了           0 列
+. . 正在匯出表格                 BND_DEVICE_LOTS匯出了           0 列
+. . 正在匯出表格                    BND_DIS_FLOW匯出了           0 列
+. . 正在匯出表格                    BND_DIS_ITFC匯出了           0 列
+. . 正在匯出表格                  BND_DIS_PERIOD匯出了           0 列
+. . 正在匯出表格                  BND_DIS_TRANSE匯出了           0 列
+. . 正在匯出表格                    BND_DOMESTIC匯出了          13 列
+. . 正在匯出表格                 BND_DOM_DEPOSIT匯出了           1 列
+. . 正在匯出表格                BND_ELASTIC_TEMP匯出了           0 列
+. . 正在匯出表格                BND_ENTRUST_DOCU匯出了           0 列
+. . 正在匯出表格                BND_ENTRUST_FLOW匯出了           0 列
+. . 正在匯出表格                 BND_ENTRUST_TXN匯出了           0 列
+. . 正在匯出表格                       BND_FGC_D匯出了           0 列
+. . 正在匯出表格                       BND_FGC_M匯出了           0 列
+. . 正在匯出表格                    BND_FGC_TEMP匯出了           8 列
+. . 正在匯出表格                  BND_FGC_TEMP03匯出了           0 列
+. . 正在匯出表格                    BND_FGC_TSFR匯出了           0 列
+. . 正在匯出表格                       BND_GROUP匯出了           6 列
+. . 正在匯出表格                   BND_GROUP_BEG匯出了           3 列
+. . 正在匯出表格                  BND_GROUP_RATE匯出了           0 列
+. . 正在匯出表格                     BND_GUI_TAX匯出了           2 列
+. . 正在匯出表格                  BND_IMPORT_LOG匯出了           3 列
+. . 正在匯出表格                     BND_INV_TXN匯出了           0 列
+. . 正在匯出表格                      BND_ITFC_D匯出了           0 列
+. . 正在匯出表格                      BND_ITFC_M匯出了           0 列
+. . 正在匯出表格                   BND_JOB_EVENT匯出了           7 列
+. . 正在匯出表格                     BND_JOB_LOG匯出了           0 列
+. . 正在匯出表格               BND_MACH_ANALYSIS匯出了           0 列
+. . 正在匯出表格                    BND_MACH_BEG匯出了          58 列
+. . 正在匯出表格                   BND_MACH_ITFC匯出了           0 列
+. . 正在匯出表格                    BND_MACH_PHY匯出了          30 列
+. . 正在匯出表格                    BND_MACH_SCR匯出了           4 列
+. . 正在匯出表格                   BND_MACH_SCRM匯出了           1 列
+. . 正在匯出表格                 BND_MACH_SLIP_D匯出了           0 列
+. . 正在匯出表格                 BND_MACH_SLIP_M匯出了           0 列
+. . 正在匯出表格              BND_MESSAGE_DETAIL匯出了          11 列
+. . 正在匯出表格                BND_MESSAGE_NOTE匯出了          23 列
+. . 正在匯出表格                   BND_PARAMETER匯出了          63 列
+. . 正在匯出表格                      BND_PERIOD匯出了          47 列
+. . 正在匯出表格                         BND_PHY匯出了           1 列
+. . 正在匯出表格                BND_PHY_ANALYSIS匯出了           0 列
+. . 正在匯出表格           BND_PHY_ANALYSIS_TEMP匯出了           0 列
+. . 正在匯出表格                     BND_PHY_LOG匯出了           0 列
+. . 正在匯出表格                     BND_PHY_PRT匯出了           0 列
+. . 正在匯出表格                     BND_PHY_TAX匯出了           0 列
+. . 正在匯出表格                       BND_PLANT匯出了           0 列
+. . 正在匯出表格                      BND_PRTMST匯出了          45 列
+. . 正在匯出表格                  BND_PRTMST_BEG匯出了          26 列
+. . 正在匯出表格                 BND_PRTMST_FLOW匯出了          28 列
+. . 正在匯出表格                  BND_PRTMST_LOG匯出了          33 列
+. . 正在匯出表格             BND_QUERY_PARAMETER匯出了           0 列
+. . 正在匯出表格                     BND_RCV_TXN匯出了           0 列
+. . 正在匯出表格                      BND_REASON匯出了          28 列
+. . 正在匯出表格                         BND_RLS匯出了           7 列
+. . 正在匯出表格                       BND_RLS_D匯出了           7 列
+. . 正在匯出表格                       BND_SCR_D匯出了           4 列
+. . 正在匯出表格                       BND_SCR_M匯出了           3 列
+. . 正在匯出表格                   BND_SCR_PRICE匯出了           0 列
+. . 正在匯出表格                    BND_SHIP_TXN匯出了           0 列
+. . 正在匯出表格                   BND_SLIP_TYPE匯出了           3 列
+. . 正在匯出表格                       BND_STOCK匯出了           4 列
+. . 正在匯出表格                   BND_STOCK_FGC匯出了           0 列
+. . 正在匯出表格                   BND_STOCK_SUM匯出了           0 列
+. . 正在匯出表格                        BND_TEMP匯出了           0 列
+. . 正在匯出表格                        BND_TEST匯出了           1 列
+. . 正在匯出表格                    BND_TEST_APP匯出了           3 列
+. . 正在匯出表格                  BND_TEST_APP_D匯出了           1 列
+. . 正在匯出表格                 BND_TEST_REASON匯出了           5 列
+. . 正在匯出表格                       BND_TRANS匯出了          12 列
+. . 正在匯出表格               BND_TRANS_END_LOG匯出了           6 列
+. . 正在匯出表格                   BND_TRANS_TXN匯出了           0 列
+. . 正在匯出表格                   BND_TRAN_TEMP匯出了           0 列
+. . 正在匯出表格                   BND_TRAN_TYPE匯出了          31 列
+. . 正在匯出表格                       BND_TSFER匯出了           0 列
+. . 正在匯出表格                      BND_VENDOR匯出了        1027 列
+. . 正在匯出表格                    BND_VENDOR_D匯出了           2 列
+. . 正在匯出表格                    BND_WAR_TYPE匯出了           4 列
+. . 正在匯出表格                          BND_WO匯出了           0 列
+. . 正在匯出表格                   BND_WOIO_TEMP匯出了           0 列
+. . 正在匯出表格                 BND_WOIO_TEMP_X匯出了           0 列
+. . 正在匯出表格                        BND_WO_D匯出了           0 列
+. . 正在匯出表格                 BND_WO_DOCU_BOM匯出了           0 列
+. . 正在匯出表格                   BND_WO_DOCU_D匯出了           0 列
+. . 正在匯出表格                   BND_WO_DOCU_M匯出了           0 列
+. . 正在匯出表格                     BND_WO_TRAN匯出了           0 列
+. . 正在匯出表格                    BND_YEAR_SUM匯出了       27283 列
+. . 正在匯出表格                         BOM_TAB匯出了           0 列
+. . 正在匯出表格                        COMPANYS匯出了           1 列
+. . 正在匯出表格                         COUNTRY匯出了           7 列
+. . 正在匯出表格                        CURRENCY匯出了           7 列
+. . 正在匯出表格                           CUSTS匯出了           0 列
+. . 正在匯出表格                      DATE_PARAM匯出了           1 列
+. . 正在匯出表格                        DOM_TEMP匯出了           1 列
+. . 正在匯出表格                        ERP_ITFC匯出了           0 列
+. . 正在匯出表格                          ERRORS匯出了           3 列
+. . 正在匯出表格                FUN_COL_POSITION匯出了           0 列
+. . 正在匯出表格              FUN_COL_POSITION_D匯出了           0 列
+. . 正在匯出表格                    GIB_BEG_ITFC匯出了           0 列
+. . 正在匯出表格                    GIB_BOM_TEMP匯出了           1 列
+. . 正在匯出表格                    GIB_BOM_VIEW匯出了           0 列
+. . 正在匯出表格                         H_BOM_D匯出了           0 列
+. . 正在匯出表格                         H_BOM_M匯出了           0 列
+. . 正在匯出表格                         H_FGC_D匯出了           0 列
+. . 正在匯出表格                         H_FGC_M匯出了           0 列
+. . 正在匯出表格                           H_PHY匯出了           0 列
+. . 正在匯出表格                  H_PHY_ANALYSIS匯出了           0 列
+. . 正在匯出表格                   H_PRTMST_FLOW匯出了           0 列
+. . 正在匯出表格                          H_SLIP匯出了           0 列
+. . 正在匯出表格                         H_STOCK匯出了           0 列
+. . 正在匯出表格                     H_STOCK_FGC匯出了           0 列
+. . 正在匯出表格                     H_STOCK_SUM匯出了           0 列
+. . 正在匯出表格                         H_TRANS匯出了           0 列
+. . 正在匯出表格                     H_TRANS_FGC匯出了           0 列
+. . 正在匯出表格                    INV_BEG_ITFC匯出了           0 列
+. . 正在匯出表格                       ITEM_ITFC匯出了           1 列
+. . 正在匯出表格                       ITEM_TEMP匯出了           0 列
+. . 正在匯出表格                   ITFC_BOM_TEMP匯出了           0 列
+. . 正在匯出表格                          ITFC_D匯出了         113 列
+. . 正在匯出表格                  ITFC_ITEM_TEMP匯出了           3 列
+. . 正在匯出表格                   ITFC_PHY_TEMP匯出了           0 列
+. . 正在匯出表格                   ITFC_SCR_TEMP匯出了           0 列
+. . 正在匯出表格                   ITFC_TXT_FILE匯出了          14 列
+. . 正在匯出表格                        MSG_DATA匯出了           0 列
+. . 正在匯出表格                         MSG_LOG匯出了         897 列
+. . 正在匯出表格                          PARA_Q匯出了           2 列
+. . 正在匯出表格                  PRINTER_CENTER匯出了           0 列
+. . 正在匯出表格                      PROG_QUERY匯出了           2 列
+. . 正在匯出表格                        PUB_Q_01匯出了          30 列
+. . 正在匯出表格                        PUB_Q_02匯出了          49 列
+. . 正在匯出表格                   PUB_VIEW_NAME匯出了          30 列
+. . 正在匯出表格              QUEST_TEMP_EXPLAIN
+. . 正在匯出表格                          SC_ALL匯出了         184 列
+. . 正在匯出表格                    SC_COPY_PROD匯出了           1 列
+. . 正在匯出表格                     SC_COPY_SQL匯出了           0 列
+. . 正在匯出表格                         SC_DEPT匯出了           0 列
+. . 正在匯出表格                  SC_ELASTIC_CAD匯出了          40 列
+. . 正在匯出表格              SC_ELASTIC_COLUMNS匯出了           5 列
+. . 正在匯出表格                         SC_FUNS匯出了         182 列
+. . 正在匯出表格                    SC_FUNS_TEMP匯出了           0 列
+. . 正在匯出表格                 SC_FUNS_VERSION匯出了         226 列
+. . 正在匯出表格                      SC_GROUP_M匯出了          34 列
+. . 正在匯出表格                          SC_LOV匯出了          64 列
+. . 正在匯出表格                 SC_ORGANIZATION匯出了           1 列
+. . 正在匯出表格                    SC_PARAMETER匯出了         229 列
+. . 正在匯出表格                       SC_ROLE_M匯出了         432 列
+. . 正在匯出表格                   SC_SCHEMA_PWD匯出了           4 列
+. . 正在匯出表格                          SC_SYS匯出了           2 列
+. . 正在匯出表格                        SC_USERS匯出了           4 列
+. . 正在匯出表格                SC_USER_FUNC_CNT匯出了         165 列
+. . 正在匯出表格                    SC_USER_FUNS匯出了         397 列
+. . 正在匯出表格                          SEQ_ID匯出了           0 列
+. . 正在匯出表格                       SEQ_PARAM匯出了         476 列
+. . 正在匯出表格                        SLIP_CTL匯出了           6 列
+. . 正在匯出表格                       SLIP_RULE匯出了           8 列
+. . 正在匯出表格                           STD_Q匯出了          12 列
+. . 正在匯出表格                     STD_Q_GROUP匯出了           1 列
+. . 正在匯出表格                        SYS_PARA匯出了           0 列
+. . 正在匯出表格                     TXN_MAPPING匯出了           0 列
+. . 正在匯出表格                       TXN_TRACE匯出了           0 列
+. . 正在匯出表格                          T_DEPT匯出了          45 列
+. . 正在匯出表格                     T_DEPT_ITFC匯出了          45 列
+. 正在匯出同義字
+. 正在匯出視觀表
+. 正在匯出預存程序
+. 正在匯出運算子
+即將匯出 ORAUSER_STD13V 的物件 ...
+. 正在匯出資料庫連結
+. 正在匯出順序號碼
+. 正在匯出叢集定義
+. 即將匯出 ORAUSER_STD13V 的表格 經由一般路徑 ...
+. . 正在匯出表格                   CUST_PRT_NO_V匯出了           0 列
+. . 正在匯出表格                  GIB_CUSTOMER_V匯出了           0 列
+. . 正在匯出表格                 GIB_CUSTOMER_V1匯出了           0 列
+. . 正在匯出表格              GIB_CUSTOMER_V_ERP匯出了           0 列
+. . 正在匯出表格             GIB_CUSTOMER_V_ITFC匯出了           0 列
+. . 正在匯出表格               GIB_EXCHANGE_RATE匯出了           0 列
+. . 正在匯出表格                      GIB_ITEM_V匯出了           0 列
+. . 正在匯出表格   GIB_MTL_MATERIAL_TRANSACTIONS匯出了           0 列
+. . 正在匯出表格            GIB_OUT_TRANSACTIONS匯出了           0 列
+. . 正在匯出表格            GIB_RCV_TRANSACTIONS匯出了           0 列
+. . 正在匯出表格         GIB_RCV_TXN_V_INTERFACE匯出了           0 列
+. . 正在匯出表格                 GIB_SHIPMENT1_V匯出了           0 列
+. . 正在匯出表格        GIB_SHIPMENT_V_INTERFACE匯出了           0 列
+. . 正在匯出表格    GIB_SO_PICKING_LINE_DETAILS1匯出了           0 列
+. . 正在匯出表格    GIB_SO_PICKING_LINE_DETAILS2匯出了           0 列
+. . 正在匯出表格    GIB_SO_PICKING_LINE_DETAILS3匯出了           0 列
+. . 正在匯出表格     GIB_TRANSACTION_V_INTERFACE匯出了           0 列
+. . 正在匯出表格                     GIB_TRANS_V匯出了           0 列
+. . 正在匯出表格                    GIB_VENDOR_V匯出了           0 列
+. . 正在匯出表格                GIB_VENDOR_V_ERP匯出了           0 列
+. . 正在匯出表格       KSCST_SUBINV_PERIOD_VALUE匯出了           0 列
+. . 正在匯出表格                     KSGIB_BOM_V匯出了           0 列
+. . 正在匯出表格              KSWSH_PACKING_LIST匯出了           0 列
+. . 正在匯出表格       MTL_MATERIAL_TRANSACTIONS匯出了           0 列
+. . 正在匯出表格       MTL_SECONDARY_INVENTORIES匯出了           0 列
+. . 正在匯出表格              MTL_SYSTEM_ITEMS_B匯出了           0 列
+. . 正在匯出表格      MTL_TRANSACTIONS_INTERFACE匯出了           0 列
+. . 正在匯出表格  MTL_TRANSACTION_LOTS_INTERFACE匯出了           0 列
+. . 正在匯出表格           MTL_TRANSACTION_TYPES匯出了           0 列
+. . 正在匯出表格            OE_ORDER_HEADERS_ALL匯出了           0 列
+. . 正在匯出表格              OE_ORDER_LINES_ALL匯出了           0 列
+. . 正在匯出表格                    ORA_BOM_ITFC匯出了           0 列
+. . 正在匯出表格               ORA_CUSTOMER_ITFC匯出了           0 列
+. . 正在匯出表格                   ORA_ITEM_ITFC匯出了           0 列
+. . 正在匯出表格                   ORA_MACH_ITFC匯出了           0 列
+. . 正在匯出表格           ORA_MACH_ITFC_HISTORY匯出了           0 列
+. . 正在匯出表格                    ORA_PHY_ITFC匯出了           0 列
+. . 正在匯出表格                    ORA_SCR_ITFC匯出了           0 列
+. . 正在匯出表格                    ORA_TXN_ITFC匯出了           0 列
+. . 正在匯出表格                 ORA_VENDOR_ITFC匯出了           0 列
+. . 正在匯出表格                      PACK_TON_V匯出了           0 列
+. . 正在匯出表格                        PHY_TEMP匯出了           0 列
+. . 正在匯出表格                      QOH_FLOW_M匯出了           0 列
+. . 正在匯出表格                RCV_TRANSACTIONS匯出了           0 列
+. . 正在匯出表格                     UP_BOM_ITFC匯出了           0 列
+. . 正在匯出表格        WSH_DELIVERY_ASSIGNMENTS匯出了           0 列
+. . 正在匯出表格            WSH_DELIVERY_DETAILS匯出了           0 列
+. . 正在匯出表格              WSH_NEW_DELIVERIES匯出了           0 列
+. 正在匯出同義字
+. 正在匯出視觀表
+. 正在匯出預存程序
+. 正在匯出運算子
+即將匯出 GIBUSER_STD13V 的物件 ...
+. 正在匯出資料庫連結
+. 正在匯出順序號碼
+. 正在匯出叢集定義
+. 即將匯出 GIBUSER_STD13V 的表格 經由一般路徑 ...
+. 正在匯出同義字
+. 正在匯出視觀表
+. 正在匯出預存程序
+. 正在匯出運算子
+. 正在匯出引用整合性限制條件
+. 正在匯出觸發程式
+. 正在匯出索引類型
+. 正在匯出點陣圖, 函數與可擴充索引
+. 正在匯出後期表格行動
+. 匯出具體視觀表
+. 正在匯出瞬間拷貝日誌
+. 正在匯出工作佇列
+. 正在匯出復新群組和子項
+. 正在匯出維度
+. 正在匯出引用整合性限制條件
+. 正在匯出觸發程式
+. 正在匯出索引類型
+. 正在匯出點陣圖, 函數與可擴充索引
+. 正在匯出後期表格行動
+. 匯出具體視觀表
+. 正在匯出瞬間拷貝日誌
+. 正在匯出工作佇列
+. 正在匯出復新群組和子項
+. 正在匯出維度
+. 正在匯出引用整合性限制條件
+. 正在匯出觸發程式
+. 正在匯出索引類型
+. 正在匯出點陣圖, 函數與可擴充索引
+. 正在匯出後期表格行動
+. 匯出具體視觀表
+. 正在匯出瞬間拷貝日誌
+. 正在匯出工作佇列
+. 正在匯出復新群組和子項
+. 正在匯出維度
+. 正在匯出後綱要程序物件與動作
+. 正在匯出統計資料
+匯出作業已在沒有警告的情況下順利終止.

@@ -1,0 +1,165 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html">
+<META NAME="Generator" CONTENT="TOAD">
+<LINK REL="stylesheet" TYPE="text/css" HREF="../manager_cmmt.css">
+<TITLE>Table BND_WOIO_TEMP in MANAGER_CMMT@GIB11G</TITLE>
+</HEAD>
+<BODY>
+<A HREF="../manager_cmmt.htm">Schema Index</A>
+<A NAME="Top"></A>
+<P>&nbsp;</P>
+<CENTER>
+<H1>Table BND_WOIO_TEMP in MANAGER_CMMT@GIB11G</H1>
+</CENTER>
+<A HREF="../manager_cmmt_tables1.htm">Tables</A>
+<CENTER>
+<TABLE BORDER CELLSPACING=1 CELLPADDING=2>
+<CAPTION><i>委外介面檔</i></CAPTION>
+<TR>
+        <TH>Col #</TH>
+        <TH>Column Name</TH>
+        <TH>Data Type</TH>
+        <TH>Not Null?</TH>
+        <TH>Comments</TH>
+</TR>
+<TR>
+<TD class="rt">1</TD>
+<TD>TXN_ID</TD>
+<TD nowrap>VARCHAR2(110 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>Y 前端UNIQUE KEY</TD>
+</TR>
+<TR>
+<TD class="rt">2</TD>
+<TD>WO_NO</TD>
+<TD nowrap>VARCHAR2(70 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>Y 生產計劃編號</TD>
+</TR>
+<TR>
+<TD class="rt">3</TD>
+<TD>WO_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>Y 生產計劃日</TD>
+</TR>
+<TR>
+<TD class="rt">4</TD>
+<TD>VENDOR_CODE</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>Y 廠商代碼</TD>
+</TR>
+<TR>
+<TD class="rt">5</TD>
+<TD>FG_PRT_NO</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>Y 加工成品料號</TD>
+</TR>
+<TR>
+<TD class="rt">6</TD>
+<TD>PLAN_QTY</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>Y 加工成品預計生產數量</TD>
+</TR>
+<TR>
+<TD class="rt">7</TD>
+<TD>TRAN_TYPE</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>Y 交易型態 I:進廠 O:出廠</TD>
+</TR>
+<TR>
+<TD class="rt">8</TD>
+<TD>PRT_NO</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>Y 進/出廠料號</TD>
+</TR>
+<TR>
+<TD class="rt">9</TD>
+<TD>TRAN_QTY</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>成品進廠/原料出廠數量</TD>
+</TR>
+<TR>
+<TD class="rt">10</TD>
+<TD>QTY_LOSS</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>原料回廠耗損數量</TD>
+</TR>
+<TR>
+<TD class="rt">11</TD>
+<TD>UNDO_SF</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>原料回廠退料量</TD>
+</TR>
+<TR>
+<TD class="rt">12</TD>
+<TD>QTY_SC</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>原料回廠下腳/報廢數量</TD>
+</TR>
+<TR>
+<TD class="rt">13</TD>
+<TD>TRAN_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>Y 交易日</TD>
+</TR>
+<TR>
+<TD class="rt">14</TD>
+<TD>SLIP_NO</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>進出倉單證號碼</TD>
+</TR>
+<TR>
+<TD class="rt">15</TD>
+<TD>SLIP_LINE</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>進出倉單證號碼項次</TD>
+</TR>
+<TR>
+<TD class="rt">16</TD>
+<TD>APP_NO</TD>
+<TD nowrap>VARCHAR2(150 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>核准文號</TD>
+</TR>
+<TR>
+<TD class="rt">17</TD>
+<TD>REMARK</TD>
+<TD nowrap>VARCHAR2(255 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>備註</TD>
+</TR>
+<TR>
+<TD class="rt">18</TD>
+<TD>PASS_FLAG</TD>
+<TD nowrap>VARCHAR2(2 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>&nbsp;</TD>
+</TR>
+<TR>
+<TD class="rt">19</TD>
+<TD>RLS_NO</TD>
+<TD nowrap>VARCHAR2(40 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>&nbsp;</TD>
+</TR>
+</TABLE>
+</CENTER>
+
+<p align="center"><i>--------- BND_WOIO_TEMP is not partitioned. ---------</i></p>
+</BODY>
+</HTML>

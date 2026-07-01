@@ -1,0 +1,47 @@
+--推貿費使用bnd_parameter id=17  
+--沒問題不須修改
+
+  /* 內銷預估稅額*/
+  FUNCTION Est_Tax(p_Prt IN VARCHAR2, p_Id IN NUMBER) RETURN NUMBER IS
+    v_Tax_Rate NUMBER(30
+                     ,10); --關稅率
+    v_Nt_Amt   NUMBER(30
+                     ,10); --內銷金額
+    v_Gui_Tax  NUMBER(30
+                     ,10); --營業稅率
+    v_Para_Tax NUMBER(30
+                     ,10); --貿推稅率
+    v_Est_Tax  NUMBER(30
+                     ,10);
+  BEGIN
+    BEGIN
+      SELECT Nvl(Tax_Rate
+                ,0)
+            ,Nvl(Nt_Amt
+                ,0)
+        INTO v_Tax_Rate, v_Nt_Amt
+        FROM Bnd_Trans
+       WHERE Id = p_Id
+         AND Prt_No = p_Prt;
+    EXCEPTION
+      WHEN OTHERS THEN
+        v_Tax_Rate := 0;
+        v_Nt_Amt   := 0;
+    END;
+    BEGIN
+      SELECT VALUE INTO v_Para_Tax FROM Bnd_Parameter WHERE Id = 17;
+    EXCEPTION
+      WHEN OTHERS THEN
+        RETURN NULL;
+    END;
+    v_Gui_Tax := Gui_Tax(p_Prt);
+    -- 預估稅額= 關稅 + 營業稅
+    --         = 內銷金額*(貿推稅率+關稅率) + 內銷金額*(貿推稅率+關稅率)*營業稅率
+    v_Est_Tax := (v_Nt_Amt * (v_Para_Tax + v_Tax_Rate)) *
+                 (1 + Nvl(v_Gui_Tax
+                         ,0));
+    RETURN v_Est_Tax;
+  EXCEPTION
+    WHEN OTHERS THEN
+      RETURN NULL;
+  END Est_Tax;

@@ -1,0 +1,54 @@
+
+連線至: Oracle9i Enterprise Edition Release 9.2.0.1.0 - Production
+With the Partitioning, OLAP and Oracle Data Mining options
+JServer Release 9.2.0.1.0 - Production
+
+經由傳統路徑, 由 EXPORT:V09.02.00 建立的匯出檔
+已在 ZHT16MSWIN950 字元集與 AL16UTF16 NCHAR 字元集中完成了匯入
+. 正在將 ORAUSER_STD11V 的物件匯入 ORAUSER_STD13V 中
+. . 正在匯入表格                 "CUST_PRT_NO_V"匯入了           0 列
+. . 正在匯入表格                "GIB_CUSTOMER_V"匯入了           0 列
+. . 正在匯入表格               "GIB_CUSTOMER_V1"匯入了           0 列
+. . 正在匯入表格            "GIB_CUSTOMER_V_ERP"匯入了           0 列
+. . 正在匯入表格           "GIB_CUSTOMER_V_ITFC"匯入了           0 列
+. . 正在匯入表格             "GIB_EXCHANGE_RATE"匯入了           0 列
+. . 正在匯入表格                    "GIB_ITEM_V"匯入了           0 列
+. . 正在匯入表格  "GIB_MTL_MATERIAL_TRANSACTIONS"匯入了           0 列
+. . 正在匯入表格          "GIB_OUT_TRANSACTIONS"匯入了           0 列
+. . 正在匯入表格          "GIB_RCV_TRANSACTIONS"匯入了           0 列
+. . 正在匯入表格       "GIB_RCV_TXN_V_INTERFACE"匯入了           0 列
+. . 正在匯入表格               "GIB_SHIPMENT1_V"匯入了           0 列
+. . 正在匯入表格      "GIB_SHIPMENT_V_INTERFACE"匯入了           0 列
+. . 正在匯入表格  "GIB_SO_PICKING_LINE_DETAILS1"匯入了           0 列
+. . 正在匯入表格  "GIB_SO_PICKING_LINE_DETAILS2"匯入了           0 列
+. . 正在匯入表格  "GIB_SO_PICKING_LINE_DETAILS3"匯入了           0 列
+. . 正在匯入表格   "GIB_TRANSACTION_V_INTERFACE"匯入了           0 列
+. . 正在匯入表格                   "GIB_TRANS_V"匯入了           0 列
+. . 正在匯入表格                  "GIB_VENDOR_V"匯入了           0 列
+. . 正在匯入表格              "GIB_VENDOR_V_ERP"匯入了           0 列
+. . 正在匯入表格     "KSCST_SUBINV_PERIOD_VALUE"匯入了           0 列
+. . 正在匯入表格                   "KSGIB_BOM_V"匯入了           0 列
+. . 正在匯入表格            "KSWSH_PACKING_LIST"匯入了           0 列
+. . 正在匯入表格     "MTL_MATERIAL_TRANSACTIONS"匯入了           0 列
+. . 正在匯入表格     "MTL_SECONDARY_INVENTORIES"匯入了           0 列
+. . 正在匯入表格            "MTL_SYSTEM_ITEMS_B"匯入了           0 列
+. . 正在匯入表格    "MTL_TRANSACTIONS_INTERFACE"匯入了           0 列
+. . 正在匯入表格  "MTL_TRANSACTION_LOTS_INTERFACE"匯入了           0 列
+. . 正在匯入表格         "MTL_TRANSACTION_TYPES"匯入了           0 列
+. . 正在匯入表格          "OE_ORDER_HEADERS_ALL"匯入了           0 列
+. . 正在匯入表格            "OE_ORDER_LINES_ALL"匯入了           0 列
+. . 正在匯入表格                  "ORA_BOM_ITFC"匯入了           0 列
+. . 正在匯入表格             "ORA_CUSTOMER_ITFC"匯入了           0 列
+. . 正在匯入表格                 "ORA_ITEM_ITFC"匯入了           0 列
+. . 正在匯入表格                  "ORA_PHY_ITFC"匯入了           0 列
+. . 正在匯入表格                  "ORA_SCR_ITFC"匯入了           0 列
+. . 正在匯入表格                  "ORA_TXN_ITFC"匯入了           0 列
+. . 正在匯入表格               "ORA_VENDOR_ITFC"匯入了           0 列
+. . 正在匯入表格                    "PACK_TON_V"匯入了           0 列
+. . 正在匯入表格                      "PHY_TEMP"匯入了           0 列
+. . 正在匯入表格                    "QOH_FLOW_M"匯入了           0 列
+. . 正在匯入表格              "RCV_TRANSACTIONS"匯入了           0 列
+. . 正在匯入表格      "WSH_DELIVERY_ASSIGNMENTS"匯入了           0 列
+. . 正在匯入表格          "WSH_DELIVERY_DETAILS"匯入了           0 列
+. . 正在匯入表格            "WSH_NEW_DELIVERIES"匯入了           0 列
+匯入作業在不含任何警告的情況下順利終止

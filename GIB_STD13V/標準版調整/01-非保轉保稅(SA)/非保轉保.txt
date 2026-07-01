@@ -1,0 +1,67 @@
+非保料轉保稅料 : 
+非保料轉保稅群組料 : 
+
+料號基本資料 1. pre insert&pre update--> 保稅料 ==> 拋到table 做保稅料or 保稅群組料生效/開帳作業(New FORM)
+             2. 新增group_beg_Date(哪一天歸入群組)
+             
+群組基本資料--> 1. 保稅群組料 ==> 拋到table 做保稅料or 保稅群組料生效/開帳作業(New FORM)
+                2. update group_beg_date
+
+介面 : 
+
+1. BOM表 : 全部BOM detail料號都進來
+           1. 若原本為非保變成保稅群組料 ==> 拋到table 做保稅料or 保稅群組料生效/開帳作業(New FORM)
+           2. update group_beg_date
+2. 交易 : 只有保稅與保稅群組料進來
+          1.保稅料 ==>  大於等於保稅生效日的才進來
+          2.非保之保稅群組料 ==>  大於等於群組生效日的才進來(群組基本資料&料號匯入介面&BOM匯入介面需寫入此欄位)
+3. 料號 : 全部進來(成品&半成品是否可以只要保稅的進來?) 
+          1. 成品&半成品需定義清楚是否為保稅料
+          2. 若原本為非保變成保稅料 ==> 拋到table 做保稅料or 保稅群組料生效/開帳作業(New FORM)
+          3. 若原本為非保變成保稅群組料 ==> 拋到table 做保稅料or 保稅群組料生效/開帳作業(New FORM)
+          4. 新增之料號(保稅料 or 保稅群組料) ==> 拋到table 做保稅料or 保稅群組料生效/開帳作業(New FORM)
+          5. update group_beg_date
+4. 盤點 : 全部進來
+5. 報廢 : 只有保稅與保稅群組料進來 or 全部進來(視user需求)
+
+期初開帳 :
+1.結算 : 所有料都開帳
+2.盤點 : 所有料都開帳
+
+結算 : 
+1. 結算 : 全部料號都計算--> 非保&非保稅群組料只需計算盤點數 : 盤點數都轉下年度非保期初數
+2. 折合 : 所有料都折(維持現狀)
+3. 結算相關報表要改只呈現保稅料與保稅群組料(以盤點參數之end_id找bnd_prtmst_period該期之料號即為需控管料號)
+   (結算報表一定要改)
+4. bnd_phy_analysis 可加flag 判斷為需控管料號 or 改之前的bnd_analysis_prt_v
+
+
+保稅料or 保稅群組料生效/開帳作業(New FORM) :
+1. 帶出料號年度期初數(bnd_prtmst_beg)，沒有表示此年度新增料，期初為0
+2. user 輸入哪一天保稅生效(1. default 帶出bnd_prtmst.beg_Date 
+                           2. key的日期要>上一年度結算之end_date(提示))
+3. user 輸入哪一天轉入保稅群組(1. default 帶出bnd_prtmst.group_beg_Date 
+                               2. key的日期要>上一次結算之end_date(提示))
+4. user 輸入保稅生效前之非保進口總數-->insert into bnd_trans 'NI'交易
+5. user 輸入保稅生效前一天之庫存數-->insert into bnd_trans 'MI'交易(期初+NI數-庫存數)
+                                          
+Action : 1. 回押bnd_prtmst料號基本資料之保稅生效日&群組生效日
+            (料號基本資料之保稅生效日&群組生效日鎖住，不允許修改)
+         2. 產生NI & MI transaction
+         3. 寫入bnd_prtmst_period(>=該年保稅生效期別&有月結的都要insert)
+
+bnd_prtmst_period
+(1. 於第一次月結時寫入(check bnd_prtmst_period是否有資料)，並開畫面給user維護
+ 2. 結算時以盤點參數之end_id找到該期之需結算料號
+ 3. 月報顯示與否以此table為主)
+  欄位 : 
+    1. 料號
+    2. 期別
+    3. 保稅/非保
+    4. 群組----如結算時需移動群組，可用此動手腳
+    5. 月報顯示與否
+
+月結:
+1. check 是否還有未開帳之料號
+2. 於第一次月結時寫入bnd_prtmst_period(check bnd_prtmst_period是否有資料)
+3. 月報顯示與否欄位 : 同一年度只要上一期有顯示，下一期就要顯示(除非user手動改)

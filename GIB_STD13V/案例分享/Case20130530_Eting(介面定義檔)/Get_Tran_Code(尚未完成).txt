@@ -1,0 +1,18 @@
+CREATE OR REPLACE Function Get_Tran_Code(v_MovenType in number,v_Txn in varchar2) return varchar2 is
+  cursor c select ID,CODE,ACTION_DESC,USER_DESC,TRAN_CODE,TRAN_GUP1,TRAN_GUP2,TRAN_GUP3,
+                  TRAN_GUP4,PRT_TYPE_CHG,CHG_CODE,SPECIAL_CHECK
+             from bnd_action
+            where code = v_MovenType;
+  v_Tran_Code varchar2(10);
+  
+BEGIN
+  v_Tran_Code := null;
+  
+  for c1 in c loop
+    --v_moventype = 101 
+    --是否為集團交易
+    --是否有保稅報單
+    
+
+  end loop;
+END;

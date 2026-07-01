@@ -1,0 +1,9 @@
+
+連線至: Oracle9i Enterprise Edition Release 9.2.0.1.0 - Production
+With the Partitioning, OLAP and Oracle Data Mining options
+JServer Release 9.2.0.1.0 - Production
+
+經由傳統路徑, 由 EXPORT:V09.02.00 建立的匯出檔
+已在 ZHT16MSWIN950 字元集與 AL16UTF16 NCHAR 字元集中完成了匯入
+. 正在將 GIBUSER_STD11V 的物件匯入 GIBUSER_STD13V 中
+匯入作業在不含任何警告的情況下順利終止

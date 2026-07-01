@@ -1,0 +1,8 @@
+-- Add/modify columns 
+alter table BND_TRAN_TYPE modify CODE VARCHAR2(5);
+
+insert into bnd_tran_type (code,tran_desc,a_or_d,user_code,flag) values(
+'WIRM','委外回倉(原帳)','1','委外回倉(原帳)','Y');
+insert into bnd_tran_type (code,tran_desc,a_or_d,user_code,flag) values(
+'WIRM-','委外回倉(原帳)調整','-1','委外回倉(原帳)調整','Y');
+COMMIT;

@@ -1,0 +1,49 @@
+UPDATE BND_MESSAGE_NOTE
+   SET MES_N01 =
+       (SELECT COUNT(DISTINCT PRT_nO)
+          FROM BND_TRANS
+         WHERE PRT_TYPE = 'FG'
+           AND PRT_NO NOT IN (SELECT PRT_NO FROM BND_BOM_LIST)
+),
+       MES_C01 = '    四.目前有 ',
+       MES_C02 = ' 筆交易資料,其有交易資料但BOM表尚未申請(請至用料清表申請作業查詢明細資料).'
+ WHERE MES_ID = 1005
+=================================
+SELECT 1005,PRT_NO,PRT_EDESC,NULL,NULL,NULL,NULL  
+  FROM (SELECT DISTINCT A.PRT_NO,B.PRT_EDESC
+          FROM BND_TRANS A,BND_PRTMST B
+         WHERE A.PRT_NO = B.PRT_NO(+)
+           AND A.PRT_TYPE = 'FG'
+           AND A.PRT_NO NOT IN (SELECT PRT_NO FROM BND_BOM_LIST))
+=================================
+-- Create/Recreate indexes 
+create index BND_FGC_D_PK1 on BND_FGC_D (bfgm_id, prt_no);
+-- Create/Recreate indexes 
+create index BND_TRANS_OPK on BND_TRANS (PRT_nO);
+create index BND_TRANS_SPK on BND_TRANS (STATUS);
+=================================
+SELECT 3002
+        ,TO_CHAR(PERIOD_ID)
+        ,PRT_NO
+        ,TO_CHAR(BND_PROC.ENG_TO_CHI(TRAN_DATE))
+        ,TO_CHAR(TRAN_QTY)
+        ,TRAN_CODE
+        ,SLIP_NO
+  FROM (SELECT DISTINCT PERIOD_ID,PRT_NO,TRAN_DATE,TRAN_QTY,TRAN_CODE,SLIP_NO
+         FROM BND_TRANS
+         WHERE TRAN_CODE IN ('SF','SI','RF','RI','RS')
+           AND DECODE(PRT_TYPE,'SF','SF',PRT_TYPE) = 'FG'
+           AND APP_ID IS NULL
+           AND TRAN_DATE <= SYSDATE)
+=================================
+UPDATE BND_MESSAGE_NOTE SET
+  MES_C01 = '    一.截至今日，帳冊尚有 ',
+  MES_N01 = (SELECT COUNT(1) FROM (SELECT DISTINCT PERIOD_ID,PRT_NO,TRAN_DATE,TRAN_QTY,TRAN_CODE,SLIP_NO
+         FROM BND_TRANS
+         WHERE TRAN_CODE IN ('SF','SI','RF','RI','RS')
+           AND DECODE(PRT_TYPE,'SF','SF',PRT_TYPE) = 'FG'
+           AND APP_ID IS NULL
+           AND TRAN_DATE <= SYSDATE)),
+  MES_C02 = ' 筆交易交易資料,未指定用料請表資料請檢查(未指定年度結算將不會計算).'
+ WHERE MES_ID = 3002
+=================================

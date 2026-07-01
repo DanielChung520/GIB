@@ -1,0 +1,78 @@
+-- Create table
+create table BND_PHY_PRT
+(
+  PHY_NO       VARCHAR2(50) not null,
+  PRT_NO       VARCHAR2(50) not null,
+  BG_GROUP_PRT VARCHAR2(50),
+  PRT_EDESC    VARCHAR2(200),
+  PRT_CDESC    VARCHAR2(200),
+  PRT_UOM      VARCHAR2(10),
+  PRT_TYPE     VARCHAR2(2),
+  BND_CTRL     VARCHAR2(1),
+  PRIORITY     VARCHAR2(10),
+  CAL_FLAG     VARCHAR2(1),
+  PI_ALW       NUMBER,
+  CREATE_USER  VARCHAR2(50),
+  CREATE_DATE  DATE,
+  MAINT_USER   VARCHAR2(50),
+  MAINT_DATE   DATE,
+  CLV_FLAG     VARCHAR2(1)
+)
+tablespace USERS
+  pctfree 10
+  initrans 1
+  maxtrans 255
+  storage
+  (
+    initial 960K
+    minextents 1
+    maxextents unlimited
+  );
+-- Add comments to the table 
+comment on table BND_PHY_PRT
+  is '保稅結算基本料號檔';
+-- Add comments to the columns 
+comment on column BND_PHY_PRT.PHY_NO
+  is '料號';
+comment on column BND_PHY_PRT.PRT_NO
+  is '料號';
+comment on column BND_PHY_PRT.BG_GROUP_PRT
+  is '群組料號';
+comment on column BND_PHY_PRT.PRT_EDESC
+  is '料號名稱規格';
+comment on column BND_PHY_PRT.PRT_CDESC
+  is '中文說明';
+comment on column BND_PHY_PRT.PRT_UOM
+  is '料號單位';
+comment on column BND_PHY_PRT.PRT_TYPE
+  is '料號帳別';
+comment on column BND_PHY_PRT.BND_CTRL
+  is '保稅旗標';
+comment on column BND_PHY_PRT.PRIORITY
+  is '擇一順序';
+comment on column BND_PHY_PRT.CAL_FLAG
+  is '憑領用數除帳旗標';
+comment on column BND_PHY_PRT.PI_ALW
+  is '盤差容許率';
+comment on column BND_PHY_PRT.CREATE_USER
+  is 'CREATE_USER';
+comment on column BND_PHY_PRT.CREATE_DATE
+  is 'CREATE_DATE';
+comment on column BND_PHY_PRT.MAINT_USER
+  is 'MAINT_USER';
+comment on column BND_PHY_PRT.MAINT_DATE
+  is 'MAINT_DATE';
+-- Create/Recreate primary, unique and foreign key constraints 
+alter table BND_PHY_PRT
+  add constraint BND_PHY_PRT_PK primary key (PHY_NO, PRT_NO)
+  using index 
+  tablespace USERS
+  pctfree 10
+  initrans 2
+  maxtrans 255
+  storage
+  (
+    initial 256K
+    minextents 1
+    maxextents unlimited
+  );

@@ -1,0 +1,438 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html">
+<META NAME="Generator" CONTENT="TOAD">
+<LINK REL="stylesheet" TYPE="text/css" HREF="../manager_cmmt.css">
+<TITLE>Table BND_MACH_SLIP in MANAGER_CMMT@GIB11G</TITLE>
+</HEAD>
+<BODY>
+<A HREF="../manager_cmmt.htm">Schema Index</A>
+<A NAME="Top"></A>
+<P>&nbsp;</P>
+<CENTER>
+<H1>Table BND_MACH_SLIP in MANAGER_CMMT@GIB11G</H1>
+</CENTER>
+<A HREF="../manager_cmmt_tables1.htm">Tables</A>
+<CENTER>
+<TABLE BORDER CELLSPACING=1 CELLPADDING=2>
+<CAPTION><i>機器設備介面檔</i></CAPTION>
+<TR>
+        <TH>Col #</TH>
+        <TH>Column Name</TH>
+        <TH>Data Type</TH>
+        <TH>Not Null?</TH>
+        <TH>Comments</TH>
+</TR>
+<TR>
+<TD class="rtr">1</TD>
+<TD><B>ID</B></TD>
+<TD nowrap>NUMBER</TD>
+<TD>Y</TD>
+<TD>序號(Sequence)</TD>
+</TR>
+<TR>
+<TD class="rt">2</TD>
+<TD>APP_NO</TD>
+<TD nowrap>VARCHAR2(25 BYTE)</TD>
+<TD>Y</TD>
+<TD>報單號碼</TD>
+</TR>
+<TR>
+<TD class="rt">3</TD>
+<TD>APP_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>報單日期</TD>
+</TR>
+<TR>
+<TD class="rt">4</TD>
+<TD>APP_CODE</TD>
+<TD nowrap>VARCHAR2(2 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>報單型態</TD>
+</TR>
+<TR>
+<TD class="rt">5</TD>
+<TD>MTRAN_TYPE</TD>
+<TD nowrap>VARCHAR2(3 BYTE)</TD>
+<TD>Y</TD>
+<TD>交易代碼：(IN、OT、RI、RS、RF)</TD>
+</TR>
+<TR>
+<TD class="rt">6</TD>
+<TD>RLS_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>放行日期</TD>
+</TR>
+<TR>
+<TD class="rt">7</TD>
+<TD>ENDBOOK_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>記帳到期日</TD>
+</TR>
+<TR>
+<TD class="rt">8</TD>
+<TD>REF_APP_NO</TD>
+<TD nowrap>VARCHAR2(25 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>原報單號碼</TD>
+</TR>
+<TR>
+<TD class="rt">9</TD>
+<TD>MACH_NO</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>Y</TD>
+<TD>機器編號</TD>
+</TR>
+<TR>
+<TD class="rt">10</TD>
+<TD>MACH_DESC</TD>
+<TD nowrap>VARCHAR2(200 BYTE)</TD>
+<TD>Y</TD>
+<TD>機器名稱</TD>
+</TR>
+<TR>
+<TD class="rt">11</TD>
+<TD>MACH_TYPE</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>機器型態</TD>
+</TR>
+<TR>
+<TD class="rt">12</TD>
+<TD>MACH_LINE</TD>
+<TD nowrap>NUMBER</TD>
+<TD>Y</TD>
+<TD>機器項次</TD>
+</TR>
+<TR>
+<TD class="rt">13</TD>
+<TD>TRAN_QTY</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>交易數量</TD>
+</TR>
+<TR>
+<TD class="rt">14</TD>
+<TD>MACH_UOM</TD>
+<TD nowrap>VARCHAR2(6 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>機器單位</TD>
+</TR>
+<TR>
+<TD class="rt">15</TD>
+<TD>MACH_AMT</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>記帳金額</TD>
+</TR>
+<TR>
+<TD class="rt">16</TD>
+<TD>MACH_RATE</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>稅率</TD>
+</TR>
+<TR>
+<TD class="rt">17</TD>
+<TD>NT_PRICE</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>台幣金額</TD>
+</TR>
+<TR>
+<TD class="rt">18</TD>
+<TD>CURR_TYPE</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>原幣別</TD>
+</TR>
+<TR>
+<TD class="rt">19</TD>
+<TD>CURR_UOM</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>原幣單位</TD>
+</TR>
+<TR>
+<TD class="rt">20</TD>
+<TD>CURR_PRICE</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>原幣單價</TD>
+</TR>
+<TR>
+<TD class="rt">21</TD>
+<TD>SLIP_NO</TD>
+<TD nowrap>VARCHAR2(15 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>單據號碼</TD>
+</TR>
+<TR>
+<TD class="rt">22</TD>
+<TD>SLIP_LINE</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>單據項次</TD>
+</TR>
+<TR>
+<TD class="rt">23</TD>
+<TD>SLIP_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>交易日期</TD>
+</TR>
+<TR>
+<TD class="rt">24</TD>
+<TD>DEPT_CODE</TD>
+<TD nowrap>VARCHAR2(15 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>所屬部門</TD>
+</TR>
+<TR>
+<TD class="rt">25</TD>
+<TD>LOCATION</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>放置位置</TD>
+</TR>
+<TR>
+<TD class="rt">26</TD>
+<TD>KEEP_USER</TD>
+<TD nowrap>VARCHAR2(30 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>保管人</TD>
+</TR>
+<TR>
+<TD class="rt">27</TD>
+<TD>PO_NO</TD>
+<TD nowrap>VARCHAR2(15 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>採購單號</TD>
+</TR>
+<TR>
+<TD class="rt">28</TD>
+<TD>PO_LINE</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>採購項次</TD>
+</TR>
+<TR>
+<TD class="rt">29</TD>
+<TD>PO_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>採購日期</TD>
+</TR>
+<TR>
+<TD class="rt">30</TD>
+<TD>REF_NO</TD>
+<TD nowrap>VARCHAR2(25 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>原單據號碼</TD>
+</TR>
+<TR>
+<TD class="rt">31</TD>
+<TD>REMARK</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>備註</TD>
+</TR>
+<TR>
+<TD class="rt">32</TD>
+<TD>STATUS</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>狀態</TD>
+</TR>
+<TR>
+<TD class="rt">33</TD>
+<TD>BL_NO</TD>
+<TD nowrap>VARCHAR2(25 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>大提單編號</TD>
+</TR>
+<TR>
+<TD class="rt">34</TD>
+<TD>LL_NO</TD>
+<TD nowrap>VARCHAR2(25 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>小提單編號</TD>
+</TR>
+<TR>
+<TD class="rt">35</TD>
+<TD>SERIAL_NO</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>SERIAL_NO</TD>
+</TR>
+<TR>
+<TD class="rt">36</TD>
+<TD>SEGMENT1</TD>
+<TD nowrap>VARCHAR2(30 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>備用欄位1</TD>
+</TR>
+<TR>
+<TD class="rt">37</TD>
+<TD>SEGMENT2</TD>
+<TD nowrap>VARCHAR2(30 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>備用欄位2</TD>
+</TR>
+<TR>
+<TD class="rt">38</TD>
+<TD>SEGMENT3</TD>
+<TD nowrap>VARCHAR2(30 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>備用欄位3</TD>
+</TR>
+<TR>
+<TD class="rt">39</TD>
+<TD>SEGMENT4</TD>
+<TD nowrap>VARCHAR2(30 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>備用欄位4</TD>
+</TR>
+<TR>
+<TD class="rt">40</TD>
+<TD>SEGMENT5</TD>
+<TD nowrap>VARCHAR2(30 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>備用欄位5</TD>
+</TR>
+<TR>
+<TD class="rt">41</TD>
+<TD>SEGMENT6</TD>
+<TD nowrap>VARCHAR2(30 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>備用欄位6</TD>
+</TR>
+<TR>
+<TD class="rt">42</TD>
+<TD>SEGMENT7</TD>
+<TD nowrap>VARCHAR2(30 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>備用欄位7</TD>
+</TR>
+<TR>
+<TD class="rt">43</TD>
+<TD>MAINT_USER</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>維護人員</TD>
+</TR>
+<TR>
+<TD class="rt">44</TD>
+<TD>MAINT_DATE</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>維護日期</TD>
+</TR>
+<TR>
+<TD class="rt">45</TD>
+<TD>FA_NO</TD>
+<TD nowrap>VARCHAR2(25 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>財產編號</TD>
+</TR>
+<TR>
+<TD class="rt">46</TD>
+<TD>SC_ID</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>報廢鍵值</TD>
+</TR>
+<TR>
+<TD class="rt">47</TD>
+<TD>SC_NO</TD>
+<TD nowrap>VARCHAR2(15 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>報廢單號</TD>
+</TR>
+<TR>
+<TD class="rt">48</TD>
+<TD>CANCEL_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>取消日期</TD>
+</TR>
+<TR>
+<TD class="rt">49</TD>
+<TD>CAL_APP_NO</TD>
+<TD nowrap>VARCHAR2(30 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>原報單號碼</TD>
+</TR>
+<TR>
+<TD class="rt">50</TD>
+<TD>CAL_QTY</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>剩餘數量</TD>
+</TR>
+<TR>
+<TD class="rt">51</TD>
+<TD>VENDOR_CODE</TD>
+<TD nowrap>VARCHAR2(15 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>部門代碼</TD>
+</TR>
+<TR>
+<TD class="rt">52</TD>
+<TD>TECH_NO</TD>
+<TD nowrap>VARCHAR2(30 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>文件單號</TD>
+</TR>
+<TR>
+<TD class="rt">53</TD>
+<TD>CHILD_ID</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>沖銷鍵值</TD>
+</TR>
+<TR>
+<TD class="rt">54</TD>
+<TD>PRIMARY_ID</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>父件鍵值</TD>
+</TR>
+<TR>
+<TD class="rt">55</TD>
+<TD>CREATE_USER</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>&nbsp;</TD>
+</TR>
+<TR>
+<TD class="rt">56</TD>
+<TD>CREATE_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>&nbsp;</TD>
+</TR>
+<TR>
+<TD class="rt">57</TD>
+<TD>ACOUNT_AMT</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>記帳金額</TD>
+</TR>
+<TR>
+<TD class="rt">58</TD>
+<TD>LOCATION_1</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>存貨區域</TD>
+</TR>
+</TABLE>
+</CENTER>
+
+<p align="center"><i>--------- BND_MACH_SLIP is not partitioned. ---------</i></p>
+</BODY>
+</HTML>

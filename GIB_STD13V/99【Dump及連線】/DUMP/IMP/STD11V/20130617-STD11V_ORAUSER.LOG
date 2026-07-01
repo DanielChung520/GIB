@@ -1,0 +1,97 @@
+
+Connected to: Oracle Database 11g Express Edition Release 11.2.0.2.0 - Production
+
+Export file created by EXPORT:V09.02.00 via conventional path
+import done in ZHT16MSWIN950 character set and AL16UTF16 NCHAR character set
+import server uses ZHT16BIG5 character set (possible charset conversion)
+. importing ORAUSER_STD11V's objects into ORAUSER_STD11V
+. . importing table                "CUST_PRT_NO_V"          0 rows imported
+. . importing table               "GIB_CUSTOMER_V"          0 rows imported
+. . importing table              "GIB_CUSTOMER_V1"          0 rows imported
+. . importing table           "GIB_CUSTOMER_V_ERP"          0 rows imported
+. . importing table          "GIB_CUSTOMER_V_ITFC"          0 rows imported
+. . importing table            "GIB_EXCHANGE_RATE"          0 rows imported
+. . importing table                   "GIB_ITEM_V"          0 rows imported
+. . importing table "GIB_MTL_MATERIAL_TRANSACTIONS"          0 rows imported
+. . importing table         "GIB_OUT_TRANSACTIONS"          0 rows imported
+. . importing table         "GIB_RCV_TRANSACTIONS"          0 rows imported
+. . importing table      "GIB_RCV_TXN_V_INTERFACE"          0 rows imported
+. . importing table              "GIB_SHIPMENT1_V"          0 rows imported
+. . importing table     "GIB_SHIPMENT_V_INTERFACE"          0 rows imported
+. . importing table "GIB_SO_PICKING_LINE_DETAILS1"          0 rows imported
+. . importing table "GIB_SO_PICKING_LINE_DETAILS2"          0 rows imported
+. . importing table "GIB_SO_PICKING_LINE_DETAILS3"          0 rows imported
+. . importing table  "GIB_TRANSACTION_V_INTERFACE"          0 rows imported
+. . importing table                  "GIB_TRANS_V"          0 rows imported
+. . importing table                 "GIB_VENDOR_V"          0 rows imported
+. . importing table             "GIB_VENDOR_V_ERP"          0 rows imported
+. . importing table    "KSCST_SUBINV_PERIOD_VALUE"          0 rows imported
+. . importing table                  "KSGIB_BOM_V"          0 rows imported
+. . importing table           "KSWSH_PACKING_LIST"          0 rows imported
+. . importing table    "MTL_MATERIAL_TRANSACTIONS"          0 rows imported
+. . importing table    "MTL_SECONDARY_INVENTORIES"          0 rows imported
+. . importing table           "MTL_SYSTEM_ITEMS_B"          0 rows imported
+. . importing table   "MTL_TRANSACTIONS_INTERFACE"          0 rows imported
+. . importing table "MTL_TRANSACTION_LOTS_INTERFACE"          0 rows imported
+. . importing table        "MTL_TRANSACTION_TYPES"          0 rows imported
+. . importing table         "OE_ORDER_HEADERS_ALL"          0 rows imported
+. . importing table           "OE_ORDER_LINES_ALL"          0 rows imported
+. . importing table                 "ORA_BOM_ITFC"          0 rows imported
+. . importing table            "ORA_CUSTOMER_ITFC"          0 rows imported
+. . importing table                "ORA_ITEM_ITFC"          0 rows imported
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT DELETE ON "ORA_ITEM_ITFC" TO "MANAGER_STD10V""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_STD10V' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT INSERT ON "ORA_ITEM_ITFC" TO "MANAGER_STD10V""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_STD10V' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT SELECT ON "ORA_ITEM_ITFC" TO "MANAGER_STD10V""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_STD10V' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT UPDATE ON "ORA_ITEM_ITFC" TO "MANAGER_STD10V""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_STD10V' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT ALTER ON "ORA_ITEM_ITFC" TO "MANAGER_STD10V""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_STD10V' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT INDEX ON "ORA_ITEM_ITFC" TO "MANAGER_STD10V""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_STD10V' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT REFERENCES ON "ORA_ITEM_ITFC" TO "MANAGER_STD10V""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_STD10V' does not exist
+. . importing table                 "ORA_PHY_ITFC"          0 rows imported
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT DELETE ON "ORA_PHY_ITFC" TO "MANAGER_STD10V""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_STD10V' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT INSERT ON "ORA_PHY_ITFC" TO "MANAGER_STD10V""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_STD10V' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT SELECT ON "ORA_PHY_ITFC" TO "MANAGER_STD10V""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_STD10V' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT UPDATE ON "ORA_PHY_ITFC" TO "MANAGER_STD10V""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_STD10V' does not exist
+. . importing table                 "ORA_SCR_ITFC"          0 rows imported
+. . importing table                 "ORA_TXN_ITFC"          0 rows imported
+. . importing table              "ORA_VENDOR_ITFC"          0 rows imported
+. . importing table                   "PACK_TON_V"          0 rows imported
+. . importing table                     "PHY_TEMP"          0 rows imported
+. . importing table                   "QOH_FLOW_M"          0 rows imported
+. . importing table             "RCV_TRANSACTIONS"          0 rows imported
+. . importing table     "WSH_DELIVERY_ASSIGNMENTS"          0 rows imported
+. . importing table         "WSH_DELIVERY_DETAILS"          0 rows imported
+. . importing table           "WSH_NEW_DELIVERIES"          0 rows imported
+Import terminated successfully with warnings.

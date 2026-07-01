@@ -1,0 +1,68 @@
+-- Create table
+create table BND_PHY_TAX
+(
+  PHY_NO         VARCHAR2(50) not null,
+  YEAR           NUMBER not null,
+  LINE_NO        NUMBER,
+  BG_GROUP_PRT   VARCHAR2(50),
+  PRT_NO         VARCHAR2(50) not null,
+  B_BEG_QTY      NUMBER,
+  B_TTL_IN       NUMBER,
+  TO_TAX_QTY     NUMBER,
+  TAX_QTY        NUMBER,
+  TAX_APP_NO     VARCHAR2(50),
+  TAX_UNIT_PRICE NUMBER,
+  TAX_AMOUNT     NUMBER,
+  REMARK         VARCHAR2(250),
+  CREATE_USER    VARCHAR2(50),
+  CREATE_DATE    DATE,
+  MAINT_USER     VARCHAR2(50),
+  MAINT_DATE     DATE,
+  LINE_SEQ       NUMBER not null,
+  TAX_RULE       VARCHAR2(50),
+  TAX_RATE       NUMBER
+);
+-- Add comments to the table 
+comment on table BND_PHY_TAX
+  is '盤虧補稅明細';
+-- Add comments to the columns 
+comment on column BND_PHY_TAX.PHY_NO
+  is '參數編號';
+comment on column BND_PHY_TAX.YEAR
+  is '年度';
+comment on column BND_PHY_TAX.LINE_NO
+  is '項次';
+comment on column BND_PHY_TAX.BG_GROUP_PRT
+  is '合併群組';
+comment on column BND_PHY_TAX.PRT_NO
+  is '料號';
+comment on column BND_PHY_TAX.B_BEG_QTY
+  is '保稅上年度結轉數量';
+comment on column BND_PHY_TAX.B_TTL_IN
+  is '保稅年度進口數量';
+comment on column BND_PHY_TAX.TO_TAX_QTY
+  is '盤虧應補稅數量';
+comment on column BND_PHY_TAX.TAX_QTY
+  is '補稅核銷數量';
+comment on column BND_PHY_TAX.TAX_APP_NO
+  is '補稅核銷報單號碼';
+comment on column BND_PHY_TAX.TAX_UNIT_PRICE
+  is '補稅核銷台幣單價';
+comment on column BND_PHY_TAX.TAX_AMOUNT
+  is '補稅核銷金額';
+comment on column BND_PHY_TAX.REMARK
+  is '備註';
+comment on column BND_PHY_TAX.CREATE_USER
+  is 'CREATE_USER';
+comment on column BND_PHY_TAX.CREATE_DATE
+  is 'CREATE_DATE';
+comment on column BND_PHY_TAX.MAINT_USER
+  is 'MAINT_USER';
+comment on column BND_PHY_TAX.MAINT_DATE
+  is 'MAINT_DATE';
+comment on column BND_PHY_TAX.LINE_SEQ
+  is '系統流水號';
+comment on column BND_PHY_TAX.TAX_RULE
+  is '補稅稅則';
+comment on column BND_PHY_TAX.TAX_RATE
+  is '補稅稅率';

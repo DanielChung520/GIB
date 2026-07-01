@@ -1,0 +1,200 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html">
+<META NAME="Generator" CONTENT="TOAD">
+<LINK REL="stylesheet" TYPE="text/css" HREF="../manager_cmmt.css">
+<TITLE>Table BND_DOMESTIC in MANAGER_CMMT@GIB11G</TITLE>
+</HEAD>
+<BODY>
+<A HREF="../manager_cmmt.htm">Schema Index</A>
+<A NAME="Top"></A>
+<P>&nbsp;</P>
+<CENTER>
+<H1>Table BND_DOMESTIC in MANAGER_CMMT@GIB11G</H1>
+</CENTER>
+<A HREF="../manager_cmmt_tables1.htm">Tables</A>
+<CENTER>
+<TABLE BORDER CELLSPACING=1 CELLPADDING=2>
+<CAPTION><i>內銷登記簿記錄檔</i></CAPTION>
+<TR>
+        <TH>Col #</TH>
+        <TH>Column Name</TH>
+        <TH>Data Type</TH>
+        <TH>Not Null?</TH>
+        <TH>Comments</TH>
+</TR>
+<TR>
+<TD class="rtr">1</TD>
+<TD><B>ID</B></TD>
+<TD nowrap>NUMBER</TD>
+<TD>Y</TD>
+<TD>內銷登記簿記錄檔id</TD>
+</TR>
+<TR>
+<TD class="rt">2</TD>
+<TD>PERIOD_ID</TD>
+<TD nowrap>NUMBER</TD>
+<TD>Y</TD>
+<TD>期別</TD>
+</TR>
+<TR>
+<TD class="rt">3</TD>
+<TD>SALES_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>調整日期</TD>
+</TR>
+<TR>
+<TD class="rt">4</TD>
+<TD>RLS_NO</TD>
+<TD nowrap>VARCHAR2(15 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>放行單號</TD>
+</TR>
+<TR>
+<TD class="rt">5</TD>
+<TD>PRT_NO</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>產品型號</TD>
+</TR>
+<TR>
+<TD class="rt">6</TD>
+<TD>SALES_QTY</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>出貨數量</TD>
+</TR>
+<TR>
+<TD class="rt">7</TD>
+<TD>CUSTS</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>客戶代碼</TD>
+</TR>
+<TR>
+<TD class="rt">8</TD>
+<TD>SALES_AMT</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>銷售金額（台幣）</TD>
+</TR>
+<TR>
+<TD class="rt">9</TD>
+<TD>ESTIMATE_TAX</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>估計稅額</TD>
+</TR>
+<TR>
+<TD class="rt">10</TD>
+<TD>DISPORT_BAL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>保證金餘額</TD>
+</TR>
+<TR>
+<TD class="rt">11</TD>
+<TD>TXN_ID</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>保稅交易id</TD>
+</TR>
+<TR>
+<TD class="rt">12</TD>
+<TD>TRANS_ID</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>交易單據檔ID</TD>
+</TR>
+<TR>
+<TD class="rt">13</TD>
+<TD>TRANS_LINE</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>交易項次</TD>
+</TR>
+<TR>
+<TD class="rt">14</TD>
+<TD>REMARK</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>備註</TD>
+</TR>
+<TR>
+<TD class="rt">15</TD>
+<TD>INV_NUM</TD>
+<TD nowrap>VARCHAR2(15 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>發票號碼</TD>
+</TR>
+<TR>
+<TD class="rt">16</TD>
+<TD>AGAINST_PERIOD</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>補稅沖銷期別</TD>
+</TR>
+<TR>
+<TD class="rt">17</TD>
+<TD>TAX_BILL_NO</TD>
+<TD nowrap>VARCHAR2(15 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>補稅稅單號碼</TD>
+</TR>
+<TR>
+<TD class="rt">18</TD>
+<TD>OVERDUE_TAX</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>補稅金額</TD>
+</TR>
+<TR>
+<TD class="rt">19</TD>
+<TD>EST_TAX_AMT</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>沖銷期別預估稅額</TD>
+</TR>
+<TR>
+<TD class="rt">20</TD>
+<TD>ADJUST_DISPORT</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>內銷保證金調整金額</TD>
+</TR>
+<TR>
+<TD class="rt">21</TD>
+<TD>BND_RATE</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>稅率</TD>
+</TR>
+<TR>
+<TD class="rt">22</TD>
+<TD>ADJUST_NO</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>調整單號</TD>
+</TR>
+<TR>
+<TD class="rt">23</TD>
+<TD>ADJUCT_NO</TD>
+<TD nowrap>VARCHAR2(30 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>調整單號</TD>
+</TR>
+<TR>
+<TD class="rt">24</TD>
+<TD>ADJ_TYPE</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>A 申請/B 調整/ C 補稅</TD>
+</TR>
+</TABLE>
+</CENTER>
+
+<p align="center"><i>--------- BND_DOMESTIC is not partitioned. ---------</i></p>
+</BODY>
+</HTML>

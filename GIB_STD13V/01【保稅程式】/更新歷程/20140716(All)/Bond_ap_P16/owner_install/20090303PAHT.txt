@@ -1,0 +1,2 @@
+--Jacky 20090303
+alter table bnd_ship_txn modify(id varchar2(50));

@@ -1,0 +1,3 @@
+delete from BND_gui_tax where gui_type IN ('3','4');
+
+commit;

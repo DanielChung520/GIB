@@ -1,0 +1,82 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html">
+<META NAME="Generator" CONTENT="TOAD">
+<LINK REL="stylesheet" TYPE="text/css" HREF="manager_cmmt.css">
+<TITLE>MaterializedViews in MANAGER_CMMT@GIB11G</TITLE>
+</HEAD>
+<BODY>
+<A HREF="./manager_cmmt.htm">Schema Index</A>
+<A NAME="Top"></A>
+<P>&nbsp;</P>
+<CENTER>
+<H1>MaterializedViews in MANAGER_CMMT@GIB11G</H1>
+</CENTER>
+<TABLE BORDER CELLSPACING=1 CELLPADDING=2>
+<TR>
+        <TH>Materialized View Name</TH>
+        <TH>Table Name</TH>
+        <TH># of Cols</TH>
+        <TH># of Indexes</TH>
+        <TH>Size</TH>
+        <TH>Tablespace</TH>
+        <TH>Updatable</TH>
+        <TH>Refresh Mode</TH>
+        <TH>Next Refresh</TH>
+        <TH>Query</TH>
+</TR>
+<TR>
+<TD><A NAME="SNPBND_ALL1">BND_ALL1</A></TD>
+<TD><A name="TBLSUMBND_ALL1" HREF="./manager_cmmt_tables/bnd_all1.htm">BND_ALL1</A></TD>
+<TD class="rt">4</TD>
+<TD class="rt">0</TD>
+<TD>&nbsp;</TD>
+<TD>USERS</TD>
+<TD>NO</TD>
+<TD>DEMAND</TD>
+<TD>&nbsp;</TD>
+<TD>SELECT DISTINCT bg_prt_no, prt_no, beg_date, end_date
+           FROM bnd_bom_d
+UNION ALL
+SELECT   NULL bg_prt_no, a.prt_no, MIN (b.beg_date), SYSDATE + 365
+    FROM bnd_bom_m a, bnd_bom_d b
+   WHERE a.prt_no = b.bg_prt_no
+GROUP BY a.prt_no 
+
+</TD>
+</TR>
+<TR>
+<TD><A NAME="SNPSC_ALL">SC_ALL</A></TD>
+<TD><A name="TBLSUMSC_ALL" HREF="./manager_cmmt_tables/sc_all.htm">SC_ALL</A></TD>
+<TD class="rt">8</TD>
+<TD class="rt">0</TD>
+<TD>&nbsp;</TD>
+<TD>USERS</TD>
+<TD>NO</TD>
+<TD>DEMAND</TD>
+<TD>&nbsp;</TD>
+<TD>SELECT FUNID,
+       FUN_NAME,
+       FUN_TYPE,
+       MEUN_TYPE,
+       FUN_PARENT,
+       DESCRIPTION,
+       SYSID,
+       REMARKS
+  FROM SC_FUNS
+UNION ALL
+SELECT SYSID,
+       TO_CHAR (SYSID),
+       NULL,
+       'M',
+       0,
+       DESCRIPTION,
+       0,
+       DESCRIPTION
+  FROM SC_SYS
+</TD>
+</TR>
+</TABLE>
+</BODY>
+</HTML>

@@ -1,0 +1,12 @@
+  Procedure UP_BND_STOCK_FG_APP_ID(S_NO IN VARCHAR2)
+  IS
+      cursor c is select b.id,stk_no,b.prt_no,stk_qty,stk_type,b.prt_type,seq,e.bg_group_prt,a.end_date
+                from bnd_phy a,bnd_stock b,bnd_prtmst e
+               where a.no = S_NO
+                 and a.no = b.phy_no
+                 and b.prt_type in ('SF','FG')
+                 and 
+                 ( --Add By Kyle 2012.12.11
+                 b.app_id is null or (b.app_id,b.prt_no) not in (select app_id,prt_no from bnd_bom_list)
+                 ) --Add By Kyle 2012.12.11
+                 and b.prt_no = e.prt_no;

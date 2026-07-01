@@ -1,0 +1,1022 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html">
+<META NAME="Generator" CONTENT="TOAD">
+<LINK REL="stylesheet" TYPE="text/css" HREF="manager_cmmt.css">
+<TITLE>Indexes in MANAGER_CMMT@GIB11G</TITLE>
+</HEAD>
+<BODY>
+<A HREF="./manager_cmmt.htm">Schema Index</A>
+<A NAME="Top"></A>
+<P>&nbsp;</P>
+<CENTER>
+<H1>Indexes in MANAGER_CMMT@GIB11G</H1>
+</CENTER>
+<P>&nbsp;</P>
+<TABLE BORDER CELLSPACING=1 CELLPADDING=2>
+<TR>
+        <TH>Index Name</TH>
+        <TH>Index Type</TH>
+        <TH>Unique?</TH>
+        <TH>Table Owner</TH>
+        <TH>Table Name</TH>
+        <TH>Columns</TH>
+        <TH>Size (Mb)</TH>
+        <TH>Tablespace</TH>
+</TR>
+<TR>
+<TD><A NAME="IDX1ML_PK">ML_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/msg_log.htm">MSG_LOG</A></TD>
+<TD>LOG_ID</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1MD_PK">MD_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/msg_data.htm">MSG_DATA</A></TD>
+<TD>MSG_ID</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1ITF_PK">ITF_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/itfc_txt_file.htm">ITFC_TXT_FILE</A></TD>
+<TD>FILE_CODE</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1ITFC_PHY_TEMP$PK">ITFC_PHY_TEMP$PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/itfc_phy_temp.htm">ITFC_PHY_TEMP</A></TD>
+<TD>ORG_ID, PI_NO, CARD_NO</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1ITFC_ITEM_TEMP$PK">ITFC_ITEM_TEMP$PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/itfc_item_temp.htm">ITFC_ITEM_TEMP</A></TD>
+<TD>ORG_ID, PRT</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1ITFCD_PK">ITFCD_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/itfc_d.htm">ITFC_D</A></TD>
+<TD>ITFC_CODE, COL_NAME</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1CUST_ORG_FK_I">CUST_ORG_FK_I</A></TD>
+<TD>NORMAL</TD>
+<TD>NON-UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/custs.htm">CUSTS</A></TD>
+<TD>ORG_CODE</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1CUST_MH_FK_I">CUST_MH_FK_I</A></TD>
+<TD>NORMAL</TD>
+<TD>NON-UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/custs.htm">CUSTS</A></TD>
+<TD>MH_WAR_CODE</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1CUST_CURR_FK_I">CUST_CURR_FK_I</A></TD>
+<TD>NORMAL</TD>
+<TD>NON-UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/custs.htm">CUSTS</A></TD>
+<TD>CURR_CODE</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1CUST_PK">CUST_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/custs.htm">CUSTS</A></TD>
+<TD>ID</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1CUST_CHANNEL_CD_FK_I">CUST_CHANNEL_CD_FK_I</A></TD>
+<TD>NORMAL</TD>
+<TD>NON-UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/custs.htm">CUSTS</A></TD>
+<TD>CHANNEL_CD_CHAN_CD</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1CUST_SHPMTH_FK_I">CUST_SHPMTH_FK_I</A></TD>
+<TD>NORMAL</TD>
+<TD>NON-UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/custs.htm">CUSTS</A></TD>
+<TD>SHPMTH_CODE</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1CUST_REGION_CD_FK_I">CUST_REGION_CD_FK_I</A></TD>
+<TD>NORMAL</TD>
+<TD>NON-UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/custs.htm">CUSTS</A></TD>
+<TD>REGION_CD_REGION_NO</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1CUST_RCV_FK_I">CUST_RCV_FK_I</A></TD>
+<TD>NORMAL</TD>
+<TD>NON-UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/custs.htm">CUSTS</A></TD>
+<TD>RCV_CODE</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1CUST_PRCRUL_FK_I">CUST_PRCRUL_FK_I</A></TD>
+<TD>NORMAL</TD>
+<TD>NON-UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/custs.htm">CUSTS</A></TD>
+<TD>PRCRUL_CODE</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1CURR_PK">CURR_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/currency.htm">CURRENCY</A></TD>
+<TD>CODE</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1CNTRY_PK">CNTRY_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/country.htm">COUNTRY</A></TD>
+<TD>CODE</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1COMP_COMP2_UK">COMP_COMP2_UK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/companys.htm">COMPANYS</A></TD>
+<TD>COMPANY_NAME</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1COMP_CURR_FK_I">COMP_CURR_FK_I</A></TD>
+<TD>NORMAL</TD>
+<TD>NON-UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/companys.htm">COMPANYS</A></TD>
+<TD>CURR_CODE</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1COMP_PK">COMP_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/companys.htm">COMPANYS</A></TD>
+<TD>COMPANY_CODE</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BWT_PK">BWT_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_wo_tran.htm">BND_WO_TRAN</A></TD>
+<TD>BW_NO, LINE</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BND_WO_DOCU_M_UK1">BND_WO_DOCU_M_UK1</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_wo_docu_m.htm">BND_WO_DOCU_M</A></TD>
+<TD>DOCU_NO, VENDOR_CODE</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BND_WO_DOCU_M_PK">BND_WO_DOCU_M_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_wo_docu_m.htm">BND_WO_DOCU_M</A></TD>
+<TD>ID</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BND_WO_DOCU_D_UK1">BND_WO_DOCU_D_UK1</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_wo_docu_d.htm">BND_WO_DOCU_D</A></TD>
+<TD>ID, FG_PRT_NO</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BND_WO_DOCU_D_PK">BND_WO_DOCU_D_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_wo_docu_d.htm">BND_WO_DOCU_D</A></TD>
+<TD>ID_D</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BND_WO_DOCU_BOM_I1">BND_WO_DOCU_BOM_I1</A></TD>
+<TD>NORMAL</TD>
+<TD>NON-UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_wo_docu_bom.htm">BND_WO_DOCU_BOM</A></TD>
+<TD>ID_D</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BND_WO_D_PK">BND_WO_D_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_wo_d.htm">BND_WO_D</A></TD>
+<TD>BW_NO, PRT_NO</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BW_PK">BW_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_wo.htm">BND_WO</A></TD>
+<TD>BW_NO</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BND_VENDOR_D_PK">BND_VENDOR_D_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_vendor_d.htm">BND_VENDOR_D</A></TD>
+<TD>VENDOR_CODE</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BV_PK">BV_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_vendor.htm">BND_VENDOR</A></TD>
+<TD>CODE</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BTRAN_PK">BTRAN_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_tran_type.htm">BND_TRAN_TYPE</A></TD>
+<TD>CODE</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BND_TRANS_TXN_PK">BND_TRANS_TXN_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_trans_txn.htm">BND_TRANS_TXN</A></TD>
+<TD>TXN_ID</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BND_TRANS_PK">BND_TRANS_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_trans.htm">BND_TRANS</A></TD>
+<TD>ID</TD>
+<TD>2M</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BND_TRANS_OPK">BND_TRANS_OPK</A></TD>
+<TD>NORMAL</TD>
+<TD>NON-UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_trans.htm">BND_TRANS</A></TD>
+<TD>PRT_NO</TD>
+<TD>4M</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BND_TRANS_SPK">BND_TRANS_SPK</A></TD>
+<TD>NORMAL</TD>
+<TD>NON-UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_trans.htm">BND_TRANS</A></TD>
+<TD>STATUS</TD>
+<TD>2M</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BND_TRANS_N1">BND_TRANS_N1</A></TD>
+<TD>NORMAL</TD>
+<TD>NON-UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_trans.htm">BND_TRANS</A></TD>
+<TD>PERIOD_ID</TD>
+<TD>3M</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BND_TEST_APP_D_PK">BND_TEST_APP_D_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_test_app_d.htm">BND_TEST_APP_D</A></TD>
+<TD>TEST_D_ID</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BND_TEST_APP_PK">BND_TEST_APP_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_test_app.htm">BND_TEST_APP</A></TD>
+<TD>TEST_ID</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BND_STOCK$ID_PK">BND_STOCK$ID_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_stock.htm">BND_STOCK</A></TD>
+<TD>ID</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BPP_PK">BPP_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_scr_price.htm">BND_SCR_PRICE</A></TD>
+<TD>FINANCE_GROUP</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BSCRMPK">BSCRMPK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_scr_m.htm">BND_SCR_M</A></TD>
+<TD>NO</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BSCRD_BSCRM_FK_I">BSCRD_BSCRM_FK_I</A></TD>
+<TD>NORMAL</TD>
+<TD>NON-UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_scr_d.htm">BND_SCR_D</A></TD>
+<TD>BSCRM_NO</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BSCRD_PK">BSCRD_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_scr_d.htm">BND_SCR_D</A></TD>
+<TD>BSCRM_NO, LINE</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BRD_PK">BRD_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_rls_d.htm">BND_RLS_D</A></TD>
+<TD>RLS_ID, LINE_NO</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BR_PK">BR_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_rls.htm">BND_RLS</A></TD>
+<TD>ID</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BND_REASON_CODE_PK">BND_REASON_CODE_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_reason.htm">BND_REASON</A></TD>
+<TD>CODE</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BPF_PK">BPF_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_prtmst_flow.htm">BND_PRTMST_FLOW</A></TD>
+<TD>BP_PRT_NO, PERIOD_ID</TD>
+<TD>192K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BPF_BNP_FK_I">BPF_BNP_FK_I</A></TD>
+<TD>NORMAL</TD>
+<TD>NON-UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_prtmst_flow.htm">BND_PRTMST_FLOW</A></TD>
+<TD>PERIOD_ID</TD>
+<TD>128K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BPF_BP_FK_I">BPF_BP_FK_I</A></TD>
+<TD>NORMAL</TD>
+<TD>NON-UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_prtmst_flow.htm">BND_PRTMST_FLOW</A></TD>
+<TD>BP_PRT_NO</TD>
+<TD>192K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BND_PRTMST_BEG_PK">BND_PRTMST_BEG_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_prtmst_beg.htm">BND_PRTMST_BEG</A></TD>
+<TD>BP_PRT_NO, PERIOD_ID</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BND_PRTMST_PRT_NO_PK">BND_PRTMST_PRT_NO_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_prtmst.htm">BND_PRTMST</A></TD>
+<TD>PRT_NO</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BND_PHY$NO_PK">BND_PHY$NO_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_phy.htm">BND_PHY</A></TD>
+<TD>NO</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BND_PERIOD_ID_PK">BND_PERIOD_ID_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_period.htm">BND_PERIOD</A></TD>
+<TD>ID</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1PARA_PK">PARA_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_parameter.htm">BND_PARAMETER</A></TD>
+<TD>ID</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1SYS_C00100621">SYS_C00100621</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_message_note.htm">BND_MESSAGE_NOTE</A></TD>
+<TD>MES_ID</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BM_SLIP_PK">BM_SLIP_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_mach_slip.htm">BND_MACH_SLIP</A></TD>
+<TD>ID</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BMCS_PK">BMCS_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_mach_scrm.htm">BND_MACH_SCRM</A></TD>
+<TD>NO</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BM_PHY_PK">BM_PHY_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_mach_phy.htm">BND_MACH_PHY</A></TD>
+<TD>ID</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1ITFC_PK">ITFC_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_itfc_m.htm">BND_ITFC_M</A></TD>
+<TD>ID</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1ITFC_D_PK">ITFC_D_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_itfc_d.htm">BND_ITFC_D</A></TD>
+<TD>ITFC_ID, LINE</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BND_INV_TXN_IDEX">BND_INV_TXN_IDEX</A></TD>
+<TD>NORMAL</TD>
+<TD>NON-UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_inv_txn.htm">BND_INV_TXN</A></TD>
+<TD>TXN_ID</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BND_GROUP_BEG_PK">BND_GROUP_BEG_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_group_beg.htm">BND_GROUP_BEG</A></TD>
+<TD>BP_PRT_NO, YEAR</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BND_GROUP_GROUP_PRT_PK">BND_GROUP_GROUP_PRT_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_group.htm">BND_GROUP</A></TD>
+<TD>GROUP_PRT</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BFT_PK">BFT_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_fgc_tsfr.htm">BND_FGC_TSFR</A></TD>
+<TD>PHY_NO, PRT_NO, ORG_ID</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BND_FGC_D_PK1">BND_FGC_D_PK1</A></TD>
+<TD>NORMAL</TD>
+<TD>NON-UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_fgc_d.htm">BND_FGC_D</A></TD>
+<TD>BFGM_ID, PRT_NO</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BET_PK">BET_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_entrust_txn.htm">BND_ENTRUST_TXN</A></TD>
+<TD>ID</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BEF_PK">BEF_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_entrust_flow.htm">BND_ENTRUST_FLOW</A></TD>
+<TD>BED_ID, ID</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BED_PK">BED_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_entrust_docu.htm">BND_ENTRUST_DOCU</A></TD>
+<TD>ID</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BDD_PK">BDD_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_dom_deposit.htm">BND_DOM_DEPOSIT</A></TD>
+<TD>PERIOD_ID</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BDO_PK">BDO_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_domestic.htm">BND_DOMESTIC</A></TD>
+<TD>ID</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BND_DIS_TRANSE$ID_PK">BND_DIS_TRANSE$ID_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_dis_transe.htm">BND_DIS_TRANSE</A></TD>
+<TD>ID</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BND_DIS_PERIOD$ID_PK">BND_DIS_PERIOD$ID_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_dis_period.htm">BND_DIS_PERIOD</A></TD>
+<TD>ID</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BDL_PK">BDL_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_device_lots.htm">BND_DEVICE_LOTS</A></TD>
+<TD>BD_DEVICE_NO, DECLATION</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BD_PK">BD_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_device.htm">BND_DEVICE</A></TD>
+<TD>PERIOD_ID, DEVICE_NO</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BND_DECIMAL_PK">BND_DECIMAL_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_decimal.htm">BND_DECIMAL</A></TD>
+<TD>CODE</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BND_CUSTS_M">BND_CUSTS_M</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_custs_m.htm">BND_CUSTS_M</A></TD>
+<TD>CUST_CODE</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BND_CUSTS_PK">BND_CUSTS_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_custs.htm">BND_CUSTS</A></TD>
+<TD>CODE</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BND_BOM_M_PK">BND_BOM_M_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_bom_m.htm">BND_BOM_M</A></TD>
+<TD>PRT_NO</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BND_BOM_D_PK">BND_BOM_D_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_bom_d.htm">BND_BOM_D</A></TD>
+<TD>BG_PRT_NO, LINE</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BND_BOM_D_BGPRT">BND_BOM_D_BGPRT</A></TD>
+<TD>NORMAL</TD>
+<TD>NON-UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_bom_d.htm">BND_BOM_D</A></TD>
+<TD>PRT_NO, BG_PRT_NO</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1BND_BOM_D_PRT">BND_BOM_D_PRT</A></TD>
+<TD>NORMAL</TD>
+<TD>NON-UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/bnd_bom_d.htm">BND_BOM_D</A></TD>
+<TD>BG_PRT_NO, PRT_NO</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1DEPT_PK">DEPT_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/t_dept.htm">T_DEPT</A></TD>
+<TD>CODE</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1DEPT_AREA_FK_I">DEPT_AREA_FK_I</A></TD>
+<TD>NORMAL</TD>
+<TD>NON-UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/t_dept.htm">T_DEPT</A></TD>
+<TD>AREA_CODE</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1DEPT_JOB_FK_I">DEPT_JOB_FK_I</A></TD>
+<TD>NORMAL</TD>
+<TD>NON-UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/t_dept.htm">T_DEPT</A></TD>
+<TD>JOB_CODE</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1TXN_PK">TXN_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/txn_mapping.htm">TXN_MAPPING</A></TD>
+<TD>ID</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1SYP_PK">SYP_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/sys_para.htm">SYS_PARA</A></TD>
+<TD>ID</TD>
+<TD>unknown</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1SR_PK">SR_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/slip_rule.htm">SLIP_RULE</A></TD>
+<TD>ID</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1SLC_SR_FK_I">SLC_SR_FK_I</A></TD>
+<TD>NORMAL</TD>
+<TD>NON-UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/slip_ctl.htm">SLIP_CTL</A></TD>
+<TD>SR_ID</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1SLC_PK">SLC_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/slip_ctl.htm">SLIP_CTL</A></TD>
+<TD>DATE_CODE, SR_ID</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1SEQ_PARAM_PK">SEQ_PARAM_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/seq_param.htm">SEQ_PARAM</A></TD>
+<TD>SEQ_ID, LINE_NO</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1SEQ_ID_PK">SEQ_ID_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/seq_id.htm">SEQ_ID</A></TD>
+<TD>ID</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1SC_USER_FUNC_CNT_PK">SC_USER_FUNC_CNT_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/sc_user_func_cnt.htm">SC_USER_FUNC_CNT</A></TD>
+<TD>USERID, FUNID</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1SC_USERS_PK">SC_USERS_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/sc_users.htm">SC_USERS</A></TD>
+<TD>USERID</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1SC_SYS_SYSID_PK">SC_SYS_SYSID_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/sc_sys.htm">SC_SYS</A></TD>
+<TD>SYSID</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1SC_ROLE_M_ROLE_ID_PK">SC_ROLE_M_ROLE_ID_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/sc_role_m.htm">SC_ROLE_M</A></TD>
+<TD>ROLE_ID</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1SC_LOV_P_PARAMETER_PK">SC_LOV_P_PARAMETER_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/sc_lov.htm">SC_LOV</A></TD>
+<TD>P_PARAMETER</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1SC_GROUP_M_GROUP_ID_PK">SC_GROUP_M_GROUP_ID_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/sc_group_m.htm">SC_GROUP_M</A></TD>
+<TD>GROUP_ID</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1PK_SC_FUNS_VERSION">PK_SC_FUNS_VERSION</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/sc_funs_version.htm">SC_FUNS_VERSION</A></TD>
+<TD>VER_ID</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+<TR>
+<TD><A NAME="IDX1SC_FUNS_PK">SC_FUNS_PK</A></TD>
+<TD>NORMAL</TD>
+<TD>UNIQUE</TD>
+<TD>MANAGER_CMMT</TD>
+<TD><A HREF="./manager_cmmt_tables/sc_funs.htm">SC_FUNS</A></TD>
+<TD>FUNID</TD>
+<TD>64K</TD>
+<TD>USERS</TD>
+</TR>
+</TABLE>
+<BR>
+<A HREF="./manager_cmmt_indexes2.htm">More Indexes--&gt;</A>
+</BODY>
+</HTML>

@@ -1,0 +1,354 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html">
+<META NAME="Generator" CONTENT="TOAD">
+<LINK REL="stylesheet" TYPE="text/css" HREF="../manager_cmmt.css">
+<TITLE>Table BND_FGC_TEMP in MANAGER_CMMT@GIB11G</TITLE>
+</HEAD>
+<BODY>
+<A HREF="../manager_cmmt.htm">Schema Index</A>
+<A NAME="Top"></A>
+<P>&nbsp;</P>
+<CENTER>
+<H1>Table BND_FGC_TEMP in MANAGER_CMMT@GIB11G</H1>
+</CENTER>
+<A HREF="../manager_cmmt_tables1.htm">Tables</A>
+<CENTER>
+<TABLE BORDER CELLSPACING=1 CELLPADDING=2>
+<CAPTION><i>折合暫存檔</i></CAPTION>
+<TR>
+        <TH>Col #</TH>
+        <TH>Column Name</TH>
+        <TH>Data Type</TH>
+        <TH>Not Null?</TH>
+        <TH>Comments</TH>
+</TR>
+<TR>
+<TD class="rt">1</TD>
+<TD>LEV</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>BOM 層級</TD>
+</TR>
+<TR>
+<TD class="rt">2</TD>
+<TD>APP_ID</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>BOM 申請鍵值</TD>
+</TR>
+<TR>
+<TD class="rt">3</TD>
+<TD>LINE</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>BOM項次</TD>
+</TR>
+<TR>
+<TD class="rt">4</TD>
+<TD>APP_NO</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>報單號碼</TD>
+</TR>
+<TR>
+<TD class="rt">5</TD>
+<TD>BOM_NO</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>使用者自訂 BOM_NO</TD>
+</TR>
+<TR>
+<TD class="rt">6</TD>
+<TD>BEG_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>開始日期</TD>
+</TR>
+<TR>
+<TD class="rt">7</TD>
+<TD>SEQ</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>站別</TD>
+</TR>
+<TR>
+<TD class="rt">8</TD>
+<TD>BG_PRT_NO</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>父件料號</TD>
+</TR>
+<TR>
+<TD class="rt">9</TD>
+<TD>PRT_NO</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>料號</TD>
+</TR>
+<TR>
+<TD class="rt">10</TD>
+<TD>PRT_TYPE</TD>
+<TD nowrap>VARCHAR2(2 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>料號類別</TD>
+</TR>
+<TR>
+<TD class="rt">11</TD>
+<TD>BND_CTRL</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>保稅旗標</TD>
+</TR>
+<TR>
+<TD class="rt">12</TD>
+<TD>GROUP_PRT</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>替料料群組號碼</TD>
+</TR>
+<TR>
+<TD class="rt">13</TD>
+<TD>PRIORITY</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>替代料使用順序</TD>
+</TR>
+<TR>
+<TD class="rt">14</TD>
+<TD>TRAN_QTY</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>交易數量</TD>
+</TR>
+<TR>
+<TD class="rt">15</TD>
+<TD>PRE_QTY_PER</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>單位使用量</TD>
+</TR>
+<TR>
+<TD class="rt">16</TD>
+<TD>PRE_QTY_LOSS</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>單位損耗量</TD>
+</TR>
+<TR>
+<TD class="rt">17</TD>
+<TD>QTY_PER</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>實用數量</TD>
+</TR>
+<TR>
+<TD class="rt">18</TD>
+<TD>QTY_LOSS</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>損耗數量</TD>
+</TR>
+<TR>
+<TD class="rt">19</TD>
+<TD>EXP_QTY_PER</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>展開使用單位用量</TD>
+</TR>
+<TR>
+<TD class="rt">20</TD>
+<TD>EXP_QTY_LOSS</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>展開使用損耗量</TD>
+</TR>
+<TR>
+<TD class="rt">21</TD>
+<TD>EXP_QTY</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>展開使用實用數量</TD>
+</TR>
+<TR>
+<TD class="rt">22</TD>
+<TD>FGC_QTY</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>數量</TD>
+</TR>
+<TR>
+<TD class="rt">23</TD>
+<TD>QTY1</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>數量備用欄位QTY1</TD>
+</TR>
+<TR>
+<TD class="rt">24</TD>
+<TD>QTY2</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>數量備用欄位QTY2</TD>
+</TR>
+<TR>
+<TD class="rt">25</TD>
+<TD>QTY3</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>數量備用欄位QTY3</TD>
+</TR>
+<TR>
+<TD class="rt">26</TD>
+<TD>QTY4</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>數量備用欄位QTY4</TD>
+</TR>
+<TR>
+<TD class="rt">27</TD>
+<TD>QTY5</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>數量備用欄位QTY5</TD>
+</TR>
+<TR>
+<TD class="rt">28</TD>
+<TD>FLAG1</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>備用欄位FLAG1</TD>
+</TR>
+<TR>
+<TD class="rt">29</TD>
+<TD>FLAG2</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>備用欄位FLAG2</TD>
+</TR>
+<TR>
+<TD class="rt">30</TD>
+<TD>FLAG3</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>備用欄位FLAG3</TD>
+</TR>
+<TR>
+<TD class="rt">31</TD>
+<TD>FLAG4</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>備用欄位FLAG4</TD>
+</TR>
+<TR>
+<TD class="rt">32</TD>
+<TD>FLAG5</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>備用欄位FLAG5</TD>
+</TR>
+<TR>
+<TD class="rt">33</TD>
+<TD>NOTE1</TD>
+<TD nowrap>VARCHAR2(200 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>備用欄位NOTE1</TD>
+</TR>
+<TR>
+<TD class="rt">34</TD>
+<TD>NOTE2</TD>
+<TD nowrap>VARCHAR2(200 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>備用欄位NOTE2</TD>
+</TR>
+<TR>
+<TD class="rt">35</TD>
+<TD>NOTE3</TD>
+<TD nowrap>VARCHAR2(200 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>備用欄位NOTE3</TD>
+</TR>
+<TR>
+<TD class="rt">36</TD>
+<TD>NOTE4</TD>
+<TD nowrap>VARCHAR2(200 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>備用欄位NOTE4</TD>
+</TR>
+<TR>
+<TD class="rt">37</TD>
+<TD>NOTE5</TD>
+<TD nowrap>VARCHAR2(200 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>備用欄位NOTE5</TD>
+</TR>
+<TR>
+<TD class="rt">38</TD>
+<TD>CREATE_USER</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>資料建立者</TD>
+</TR>
+<TR>
+<TD class="rt">39</TD>
+<TD>CREATE_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>建立資料日期</TD>
+</TR>
+<TR>
+<TD class="rt">40</TD>
+<TD>MAINT_USER</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>維護使用者</TD>
+</TR>
+<TR>
+<TD class="rt">41</TD>
+<TD>MAINT_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>維護日期</TD>
+</TR>
+<TR>
+<TD class="rt">42</TD>
+<TD>FG_PRT_NO</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>最終成品料號</TD>
+</TR>
+<TR>
+<TD class="rt">43</TD>
+<TD>ID</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>鍵值</TD>
+</TR>
+<TR>
+<TD class="rt">44</TD>
+<TD>SFRM_FLAG</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>原料半成品替代呈現 Y 其他 N</TD>
+</TR>
+<TR>
+<TD class="rt">45</TD>
+<TD>OTRAN_QTY</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>&nbsp;</TD>
+</TR>
+<TR>
+<TD class="rt">46</TD>
+<TD>OPTION_FLAG</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>原料呈現R (擇一使用合併結算) 成半品呈現Y (擇一使用)</TD>
+</TR>
+</TABLE>
+</CENTER>
+
+<p align="center"><i>--------- BND_FGC_TEMP is not partitioned. ---------</i></p>
+</BODY>
+</HTML>

@@ -1,0 +1,2 @@
+--sqlplusw.exe MANAGER_3MY/MANAGER_3MY@GIB_Jacky @DEL_DATA_3MY.sql
+sqlplusw.exe SYSTEM/SYSTEM@NSP @GIB_SETUP.SQL

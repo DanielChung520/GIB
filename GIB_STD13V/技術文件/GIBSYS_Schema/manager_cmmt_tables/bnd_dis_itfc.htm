@@ -1,0 +1,291 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html">
+<META NAME="Generator" CONTENT="TOAD">
+<LINK REL="stylesheet" TYPE="text/css" HREF="../manager_cmmt.css">
+<TITLE>Table BND_DIS_ITFC in MANAGER_CMMT@GIB11G</TITLE>
+</HEAD>
+<BODY>
+<A HREF="../manager_cmmt.htm">Schema Index</A>
+<A NAME="Top"></A>
+<P>&nbsp;</P>
+<CENTER>
+<H1>Table BND_DIS_ITFC in MANAGER_CMMT@GIB11G</H1>
+</CENTER>
+<A HREF="../manager_cmmt_tables1.htm">Tables</A>
+<CENTER>
+<TABLE BORDER CELLSPACING=1 CELLPADDING=2>
+<CAPTION><i>發貨中心進出交易暫存檔</i></CAPTION>
+<TR>
+        <TH>Col #</TH>
+        <TH>Column Name</TH>
+        <TH>Data Type</TH>
+        <TH>Not Null?</TH>
+        <TH>Comments</TH>
+</TR>
+<TR>
+<TD class="rt">1</TD>
+<TD>ORG_ID</TD>
+<TD nowrap>VARCHAR2(100 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>前端資料廠別</TD>
+</TR>
+<TR>
+<TD class="rt">2</TD>
+<TD>SO_NO</TD>
+<TD nowrap>VARCHAR2(100 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>前單資料訂單號碼</TD>
+</TR>
+<TR>
+<TD class="rt">3</TD>
+<TD>SO_LINE</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>前單資料訂單項次</TD>
+</TR>
+<TR>
+<TD class="rt">4</TD>
+<TD>CUST_NO</TD>
+<TD nowrap>VARCHAR2(100 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>客戶代碼</TD>
+</TR>
+<TR>
+<TD class="rt">5</TD>
+<TD>SHIPMENT_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>出/退貨日期</TD>
+</TR>
+<TR>
+<TD class="rt">6</TD>
+<TD>SHIP_QTY</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>出/退貨數量</TD>
+</TR>
+<TR>
+<TD class="rt">7</TD>
+<TD>ORDER_ITEM</TD>
+<TD nowrap>VARCHAR2(100 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>料號</TD>
+</TR>
+<TR>
+<TD class="rt">8</TD>
+<TD>PROD_CODE</TD>
+<TD nowrap>VARCHAR2(100 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>成品料號</TD>
+</TR>
+<TR>
+<TD class="rt">9</TD>
+<TD>TRAN_CODE</TD>
+<TD nowrap>VARCHAR2(100 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>入(I)/出(O)發貨中心</TD>
+</TR>
+<TR>
+<TD class="rt">10</TD>
+<TD>PACKING_NO</TD>
+<TD nowrap>VARCHAR2(100 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>出貨單號</TD>
+</TR>
+<TR>
+<TD class="rt">11</TD>
+<TD>PACKING_LINE</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>出貨單號項次</TD>
+</TR>
+<TR>
+<TD class="rt">12</TD>
+<TD>SHIP_TXN_ID</TD>
+<TD nowrap>VARCHAR2(100 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>前單出貨交易鍵值</TD>
+</TR>
+<TR>
+<TD class="rt">13</TD>
+<TD>SHIP_TO</TD>
+<TD nowrap>VARCHAR2(100 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>出貨客戶</TD>
+</TR>
+<TR>
+<TD class="rt">14</TD>
+<TD>SELLING_FLAG</TD>
+<TD nowrap>VARCHAR2(100 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>SELLING_FLAG</TD>
+</TR>
+<TR>
+<TD class="rt">15</TD>
+<TD>UNIT_PRICE</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>台幣單價</TD>
+</TR>
+<TR>
+<TD class="rt">16</TD>
+<TD>APPLICATION_NO_TEMP</TD>
+<TD nowrap>VARCHAR2(100 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>入發貨中心臨時報單號碼</TD>
+</TR>
+<TR>
+<TD class="rt">17</TD>
+<TD>APPLICATION_NO_WH</TD>
+<TD nowrap>VARCHAR2(100 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>出發貨中心臨時報單號碼</TD>
+</TR>
+<TR>
+<TD class="rt">18</TD>
+<TD>SHIPPING_CENTER_CODE</TD>
+<TD nowrap>VARCHAR2(100 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>前單出貨中心代碼</TD>
+</TR>
+<TR>
+<TD class="rt">19</TD>
+<TD>NET_WEIGHT</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>淨重</TD>
+</TR>
+<TR>
+<TD class="rt">20</TD>
+<TD>GROSS_WEIGHT</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>毛重</TD>
+</TR>
+<TR>
+<TD class="rt">21</TD>
+<TD>CUST_GIB_CODE</TD>
+<TD nowrap>VARCHAR2(100 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>CUST_GIB_CODE</TD>
+</TR>
+<TR>
+<TD class="rt">22</TD>
+<TD>CUST_LOT</TD>
+<TD nowrap>VARCHAR2(100 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>前端客戶批號</TD>
+</TR>
+<TR>
+<TD class="rt">23</TD>
+<TD>MAINT_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>資料維護日期</TD>
+</TR>
+<TR>
+<TD class="rt">24</TD>
+<TD>MAINT_USER</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>資料維護使用者</TD>
+</TR>
+<TR>
+<TD class="rt">25</TD>
+<TD>CREATE_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>資料建立日期</TD>
+</TR>
+<TR>
+<TD class="rt">26</TD>
+<TD>CREATE_USER</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>資料建立使用者</TD>
+</TR>
+<TR>
+<TD class="rt">27</TD>
+<TD>RECORD_TYPE</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>資料產生型態(T:前端/U:使用者)</TD>
+</TR>
+<TR>
+<TD class="rt">28</TD>
+<TD>TRAN_FLAG</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>發貨中心立帳否</TD>
+</TR>
+<TR>
+<TD class="rt">29</TD>
+<TD>TXN_ID</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>交易鍵值</TD>
+</TR>
+<TR>
+<TD class="rt">30</TD>
+<TD>X_OUT</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>X_OUT</TD>
+</TR>
+<TR>
+<TD class="rt">31</TD>
+<TD>SHIP_TO_DESC</TD>
+<TD nowrap>VARCHAR2(100 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>出貨地址</TD>
+</TR>
+<TR>
+<TD class="rt">32</TD>
+<TD>DIS_AMT</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>台幣交易金額</TD>
+</TR>
+<TR>
+<TD class="rt">33</TD>
+<TD>CONVERSION_RATE</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>匯率</TD>
+</TR>
+<TR>
+<TD class="rt">34</TD>
+<TD>CURR_CODE</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>幣別</TD>
+</TR>
+<TR>
+<TD class="rt">35</TD>
+<TD>ORG_DIS_AMT</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>原幣金額</TD>
+</TR>
+<TR>
+<TD class="rt">36</TD>
+<TD>ORG_UNIT_PRICE</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>原幣單價</TD>
+</TR>
+<TR>
+<TD class="rt">37</TD>
+<TD>TRAN_TYPE</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>交易類別(出貨SF/退貨RM)</TD>
+</TR>
+</TABLE>
+</CENTER>
+
+<p align="center"><i>--------- BND_DIS_ITFC is not partitioned. ---------</i></p>
+</BODY>
+</HTML>

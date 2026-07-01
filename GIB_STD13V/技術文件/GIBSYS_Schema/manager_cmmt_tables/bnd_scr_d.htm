@@ -1,0 +1,305 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html">
+<META NAME="Generator" CONTENT="TOAD">
+<LINK REL="stylesheet" TYPE="text/css" HREF="../manager_cmmt.css">
+<TITLE>Table BND_SCR_D in MANAGER_CMMT@GIB11G</TITLE>
+</HEAD>
+<BODY>
+<A HREF="../manager_cmmt.htm">Schema Index</A>
+<A NAME="Top"></A>
+<P>&nbsp;</P>
+<CENTER>
+<H1>Table BND_SCR_D in MANAGER_CMMT@GIB11G</H1>
+</CENTER>
+<A HREF="../manager_cmmt_tables1.htm">Tables</A>
+<CENTER>
+<TABLE BORDER CELLSPACING=1 CELLPADDING=2>
+<CAPTION><i>報廢清冊明細檔</i></CAPTION>
+<TR>
+        <TH>Col #</TH>
+        <TH>Column Name</TH>
+        <TH>Data Type</TH>
+        <TH>Not Null?</TH>
+        <TH>Comments</TH>
+</TR>
+<TR>
+<TD class="rtr">1</TD>
+<TD><B>BSCRM_NO</B><SUB>1</SUB></TD>
+<TD nowrap>VARCHAR2(15 BYTE)</TD>
+<TD>Y</TD>
+<TD>報廢清冊編號</TD>
+</TR>
+<TR>
+<TD class="rtb">2</TD>
+<TD><B>LINE</B><SUB>2</SUB></TD>
+<TD nowrap>NUMBER</TD>
+<TD>Y</TD>
+<TD>項次</TD>
+</TR>
+<TR>
+<TD class="rt">3</TD>
+<TD>PRT_NO</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>料耗</TD>
+</TR>
+<TR>
+<TD class="rt">4</TD>
+<TD>SEQ</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>做業順序</TD>
+</TR>
+<TR>
+<TD class="rt">5</TD>
+<TD>BEG_QTY</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>起始編造數量</TD>
+</TR>
+<TR>
+<TD class="rt">6</TD>
+<TD>SC_QTY</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>實際除帳數</TD>
+</TR>
+<TR>
+<TD class="rt">7</TD>
+<TD>STATUS</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>狀態</TD>
+</TR>
+<TR>
+<TD class="rt">8</TD>
+<TD>MATERIAL</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>材質</TD>
+</TR>
+<TR>
+<TD class="rt">9</TD>
+<TD>CREATE_USER</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>建立者</TD>
+</TR>
+<TR>
+<TD class="rt">10</TD>
+<TD>CREATE_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>建立日期</TD>
+</TR>
+<TR>
+<TD class="rt">11</TD>
+<TD>MAINT_USER</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>維護者</TD>
+</TR>
+<TR>
+<TD class="rt">12</TD>
+<TD>MAINT_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>維護日期</TD>
+</TR>
+<TR>
+<TD class="rt">13</TD>
+<TD>CUMULATE_QTY</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>累積數量</TD>
+</TR>
+<TR>
+<TD class="rt">14</TD>
+<TD>TXN_ID</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>轉檔之交易對應ID</TD>
+</TR>
+<TR>
+<TD class="rt">15</TD>
+<TD>TXN_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>轉檔之交易對應日期</TD>
+</TR>
+<TR>
+<TD class="rt">16</TD>
+<TD>ORDER_LINE</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>項次</TD>
+</TR>
+<TR>
+<TD class="rt">17</TD>
+<TD>TRANS_ID</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>交易 ID</TD>
+</TR>
+<TR>
+<TD class="rt">18</TD>
+<TD>TRANS_LINE</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>交易項次</TD>
+</TR>
+<TR>
+<TD class="rt">19</TD>
+<TD>SC_REASON</TD>
+<TD nowrap>VARCHAR2(100 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>報廢原因</TD>
+</TR>
+<TR>
+<TD class="rt">20</TD>
+<TD>SF_PRT_NO</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>半成品料號</TD>
+</TR>
+<TR>
+<TD class="rt">21</TD>
+<TD>SF_QTY</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>半成品數量</TD>
+</TR>
+<TR>
+<TD class="rt">22</TD>
+<TD>FINAL_FG</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>最終成品</TD>
+</TR>
+<TR>
+<TD class="rt">23</TD>
+<TD>FGC_REV</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>折合用料清表版本</TD>
+</TR>
+<TR>
+<TD class="rt">24</TD>
+<TD>SC_FLAG</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>申請除帳旗標 Y/N</TD>
+</TR>
+<TR>
+<TD class="rt">25</TD>
+<TD>BND_AMT</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>價值</TD>
+</TR>
+<TR>
+<TD class="rt">26</TD>
+<TD>WAR_CODE</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>倉庫</TD>
+</TR>
+<TR>
+<TD class="rt">27</TD>
+<TD>SCR_AMT</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>價值</TD>
+</TR>
+<TR>
+<TD class="rt">28</TD>
+<TD>REVISION</TD>
+<TD nowrap>VARCHAR2(3 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>版本</TD>
+</TR>
+<TR>
+<TD class="rt">29</TD>
+<TD>APP_ID</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>BOM申請ID</TD>
+</TR>
+<TR>
+<TD class="rt">30</TD>
+<TD>SCR_ID</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>鍵值</TD>
+</TR>
+<TR>
+<TD class="rt">31</TD>
+<TD>LOC_CODE</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>儲位</TD>
+</TR>
+<TR>
+<TD class="rt">32</TD>
+<TD>BIN_CODE</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>儲區</TD>
+</TR>
+<TR>
+<TD class="rt">33</TD>
+<TD>LOT_NO</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>批號</TD>
+</TR>
+<TR>
+<TD class="rt">34</TD>
+<TD>UNIT_PRICE</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>單價</TD>
+</TR>
+<TR>
+<TD class="rt">35</TD>
+<TD>BOX_NO</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>箱號</TD>
+</TR>
+<TR>
+<TD class="rt">36</TD>
+<TD>UNIT_WT</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>單位重量</TD>
+</TR>
+<TR>
+<TD class="rt">37</TD>
+<TD>WT_AMT</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>重量</TD>
+</TR>
+<TR>
+<TD class="rt">38</TD>
+<TD>WT_UOM</TD>
+<TD nowrap>VARCHAR2(12 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>重量單位</TD>
+</TR>
+<TR>
+<TD class="rt">39</TD>
+<TD>GRO_WT</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>毛重</TD>
+</TR>
+</TABLE>
+</CENTER>
+
+<p align="center"><i>--------- BND_SCR_D is not partitioned. ---------</i></p>
+</BODY>
+</HTML>

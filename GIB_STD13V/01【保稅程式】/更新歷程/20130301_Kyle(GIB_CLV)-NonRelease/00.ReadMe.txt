@@ -1,0 +1,14 @@
+  --------------------------------
+  --20130301:Kyle:結算報廢折合時要記錄報廢清冊編號
+  --------------------------------
+1.BND_FGC_M 新增欄位 SCR_NO
+  file : 01.bnd_fgc_m.pdc
+2.BND_BOM.Bom_Fgc 新增 V_Scr_No參數
+  file : 02.Bnd_Bom.pck
+3.GIB_CLV 修改 YEAR_TRAN_FGC, YEAR_TRAN_FGC_RF
+  file : 1100?SGIB_CLV.fmb , 1100?SGIB_CLV.fmx
+
+ToDo:
+1.決定是否進版 11001 or 11002 or other?
+2.結算作業測試驗証
+3.結算報表測試驗証

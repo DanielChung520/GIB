@@ -1,0 +1,8 @@
+-- Add/modify columns 
+alter table BND_PRTMST_LOG modify STATUS VARCHAR2(50);
+alter table BND_PRTMST_LOG add GROUP_PRT varchar2(100);
+-- Add comments to the columns 
+comment on column BND_PRTMST_LOG.STATUS
+  is 'A:修改帳冊型態,B:非保稅=>保稅,C:保稅=>非保稅,D:修改保稅生效日期,E :無生效日 =>有生效日, F: 群組變更''';
+comment on column BND_PRTMST_LOG.GROUP_PRT
+  is '存放新舊群組';

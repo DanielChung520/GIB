@@ -1,0 +1,5 @@
+CREATE OR REPLACE PACKAGE Imp_Others IS
+  PROCEDURE Imp_Vendor(p_Imp_Num OUT NUMBER);
+  PROCEDURE Imp_Customer(p_Imp_Num OUT NUMBER);
+END;
+/

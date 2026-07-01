@@ -1,0 +1,3 @@
+call fmxall MANAGER_MERCK/MANAGER_MERCK@IEBDB
+
+

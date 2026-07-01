@@ -1,0 +1,28 @@
+-- Add/modify columns 
+alter table BND_ACTION add PRT_TYPE_CHG VARCHAR2(20);
+alter table BND_ACTION add CHG_CODE VARCHAR2(3);
+alter table BND_ACTION modify ACTION_DESC VARCHAR2(100);
+alter table BND_ACTION modify USER_DESC VARCHAR2(100);
+alter table BND_ACTION modify TRAN_CODE VARCHAR2(20);
+alter table BND_ACTION modify TRAN_GUP1 VARCHAR2(20);
+alter table BND_ACTION modify TRAN_GUP2 VARCHAR2(20);
+alter table BND_ACTION modify TRAN_GUP3 VARCHAR2(20);
+alter table BND_ACTION modify TRAN_GUP4 VARCHAR2(20);
+alter table BND_ACTION modify TRAN_CODE VARCHAR2(5);
+alter table BND_ACTION add SPECIAL_CHECK VARCHAR2(3);
+alter table BND_ACTION add SOURCE_TYPE VARCHAR2(20);
+-- Add comments to the columns 
+comment on column BND_ACTION.TRAN_GUP1
+  is '交易群組1(保稅報單(Y/N))';
+comment on column BND_ACTION.TRAN_GUP2
+  is '交易群組2(收領入出編號開頭碼)';
+comment on column BND_ACTION.TRAN_GUP3
+  is '交易群組3(料號類型)';
+comment on column BND_ACTION.TRAN_GUP4
+  is '交易群組4(需放行)';
+comment on column BND_ACTION.PRT_TYPE_CHG
+  is ' (僅限MR CODE 可設定)帳冊別對應影響數量正/負數  1: 乘負數 2.成品項乘負數 /原料項轉 MI CODE ';
+comment on column BND_ACTION.SPECIAL_CHECK
+  is '集團FLAG';
+comment on column BND_ACTION.SOURCE_TYPE
+  is '來源代碼';

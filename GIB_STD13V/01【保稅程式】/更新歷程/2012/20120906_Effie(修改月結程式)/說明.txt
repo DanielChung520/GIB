@@ -1,0 +1,3 @@
+pre_print_flag : 月報前一期需不需要印，
+                 當下一期要印時就會更新前一期的pre_print_flag，讓下一期月報可以印。
+print_flag : 當期有無需要印。

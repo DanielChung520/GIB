@@ -1,0 +1,137 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html">
+<META NAME="Generator" CONTENT="TOAD">
+<LINK REL="stylesheet" TYPE="text/css" HREF="../manager_cmmt.css">
+<TITLE>Table ITFC_ITEM_TEMP in MANAGER_CMMT@GIB11G</TITLE>
+</HEAD>
+<BODY>
+<A HREF="../manager_cmmt.htm">Schema Index</A>
+<A NAME="Top"></A>
+<P>&nbsp;</P>
+<CENTER>
+<H1>Table ITFC_ITEM_TEMP in MANAGER_CMMT@GIB11G</H1>
+</CENTER>
+<A HREF="../manager_cmmt_tables2.htm">Tables</A>
+<CENTER>
+<TABLE BORDER CELLSPACING=1 CELLPADDING=2>
+<CAPTION><i>料號介面暫存檔[BND_PRTMST]</i></CAPTION>
+<TR>
+        <TH>Col #</TH>
+        <TH>Column Name</TH>
+        <TH>Data Type</TH>
+        <TH>Not Null?</TH>
+        <TH>Comments</TH>
+</TR>
+<TR>
+<TD class="rtr">1</TD>
+<TD><B>ORG_ID</B><SUB>1</SUB></TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>Y</TD>
+<TD>廠別</TD>
+</TR>
+<TR>
+<TD class="rtb">2</TD>
+<TD><B>PRT</B><SUB>2</SUB></TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>Y</TD>
+<TD>料號[PRT_NO]</TD>
+</TR>
+<TR>
+<TD class="rt">3</TD>
+<TD>DESCRIPT</TD>
+<TD nowrap>VARCHAR2(255 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>品名規格[PRT_EDESC]</TD>
+</TR>
+<TR>
+<TD class="rt">4</TD>
+<TD>P_TYPE</TD>
+<TD nowrap>VARCHAR2(2 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>帳冊分類[PRT_TYPE](FG:成品,SF:半成品,RM:原料,MA:物料)</TD>
+</TR>
+<TR>
+<TD class="rt">5</TD>
+<TD>UOM</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>單位[PRT_UOM]</TD>
+</TR>
+<TR>
+<TD class="rt">6</TD>
+<TD>BND_FLAG</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>保稅旗標[BND_CTRL](Y:保稅,N:非保稅)</TD>
+</TR>
+<TR>
+<TD class="rt">7</TD>
+<TD>FAMILY</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>大分類[FAMILY_CODE]</TD>
+</TR>
+<TR>
+<TD class="rt">8</TD>
+<TD>P_SPEC</TD>
+<TD nowrap>VARCHAR2(255 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>中文說明[PRT_CDESC]</TD>
+</TR>
+<TR>
+<TD class="rt">9</TD>
+<TD>MTRL</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>材質[MTRL]</TD>
+</TR>
+<TR>
+<TD class="rt">10</TD>
+<TD>NET_WT</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>單位淨重[NET_WT]</TD>
+</TR>
+<TR>
+<TD class="rt">11</TD>
+<TD>PRT_EFFECTIVE_DATE</TD>
+<TD nowrap>VARCHAR2(8 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>料號有效日期[BEG_DATE](格式YYYYMMDD)</TD>
+</TR>
+<TR>
+<TD class="rt">12</TD>
+<TD>M_UOM</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>重量/淨重單位[M_UOM]</TD>
+</TR>
+<TR>
+<TD class="rt">13</TD>
+<TD>O_TYPE</TD>
+<TD nowrap>VARCHAR2(2 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>管制品旗標[O_TYPE](E:高科技管制,C:大陸管制,NULL:其餘非管制)</TD>
+</TR>
+<TR>
+<TD class="rt">14</TD>
+<TD>CREATE_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>Y</TD>
+<TD>&nbsp;</TD>
+</TR>
+<TR>
+<TD class="rt">15</TD>
+<TD>ID</TD>
+<TD nowrap>NUMBER</TD>
+<TD>Y</TD>
+<TD>暫存檔流水號</TD>
+</TR>
+</TABLE>
+</CENTER>
+
+<p align="center"><i>--------- ITFC_ITEM_TEMP is not partitioned. ---------</i></p>
+</BODY>
+</HTML>

@@ -1,0 +1,1 @@
+bg_group_prt §ï¬°char(50)

@@ -1,0 +1,61 @@
+DROP VIEW RLS_RLAQ_VIEW;
+
+CREATE OR REPLACE FORCE VIEW rls_rlaq_view (reference_no,
+                                                           application_date_chi,
+                                                           user_name,
+                                                           bnd_flag_d,
+                                                           rls_type_d,
+                                                           shipment_date_chi,
+                                                           status_d,
+                                                           rls_no,
+                                                           bnd_flag,
+                                                           rls_type,
+                                                           ID,
+                                                           rls_period,
+                                                           status,
+                                                           num_sum,
+                                                           applicatnt,
+                                                           return_date,
+                                                           return_date_chi,
+                                                           shipment_date,
+                                                           application_date,
+                                                           rls_date,
+                                                           rls_date_chi
+                                                          )
+AS
+   SELECT reference_no                                              --申請單號
+                      ,
+          bnd_proc.eng_to_chi (application_date) application_date_chi
+                                                                    --申請日期
+                                                                     ,
+          sc_lookup.get_username (applicatnt) user_name               --申請人
+                                                       ,
+          DECODE (bnd_flag, '1', '保稅', '3', '非保稅', '免稅') bnd_flag_d
+                                                                    --保稅型態
+                                                                          ,
+          DECODE (rls_type,
+                  '1', '一般物品',
+                  '2', '機器設備',
+                  '3', '出貨',
+                  '4', '委外'
+                 ) rls_type_d                                     --出區物品屬
+                             ,
+          bnd_proc.eng_to_chi (shipment_date) shipment_date_chi --預計出區日期
+                                                               ,
+          DECODE (status,
+                  'O', '開立',
+                  'S', '送出',
+                  'C', '放行',
+                  'X', '作廢',
+                  'W', '待核銷',
+                  'E', '展延中',
+                  'P', '已核銷'
+                 ) status_d                                             --狀態
+                           ,
+          rls_no                                                    --放行單號
+                ,
+          bnd_flag, rls_type, ID, rls_period, status, num_sum, applicatnt,
+          return_date, bnd_proc.eng_to_chi (return_date) return_date_chi,
+          shipment_date, application_date, r.rls_date,
+          bnd_proc.eng_to_chi (rls_date) rls_date_chi               --放行日期
+     FROM bnd_rls r;

@@ -1,0 +1,270 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html">
+<META NAME="Generator" CONTENT="TOAD">
+<LINK REL="stylesheet" TYPE="text/css" HREF="../manager_cmmt.css">
+<TITLE>Table BND_RLS in MANAGER_CMMT@GIB11G</TITLE>
+</HEAD>
+<BODY>
+<A HREF="../manager_cmmt.htm">Schema Index</A>
+<A NAME="Top"></A>
+<P>&nbsp;</P>
+<CENTER>
+<H1>Table BND_RLS in MANAGER_CMMT@GIB11G</H1>
+</CENTER>
+<A HREF="../manager_cmmt_tables1.htm">Tables</A>
+<CENTER>
+<TABLE BORDER CELLSPACING=1 CELLPADDING=2>
+<CAPTION><i>放行單主檔</i></CAPTION>
+<TR>
+        <TH>Col #</TH>
+        <TH>Column Name</TH>
+        <TH>Data Type</TH>
+        <TH>Not Null?</TH>
+        <TH>Comments</TH>
+</TR>
+<TR>
+<TD class="rtr">1</TD>
+<TD><B>ID</B></TD>
+<TD nowrap>NUMBER</TD>
+<TD>Y</TD>
+<TD>放行單號碼</TD>
+</TR>
+<TR>
+<TD class="rt">2</TD>
+<TD>RLS_TYPE</TD>
+<TD nowrap>VARCHAR2(2 BYTE)</TD>
+<TD>Y</TD>
+<TD>放行類別</TD>
+</TR>
+<TR>
+<TD class="rt">3</TD>
+<TD>RLS_REASON</TD>
+<TD nowrap>VARCHAR2(4 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>放行原因</TD>
+</TR>
+<TR>
+<TD class="rt">4</TD>
+<TD>RLS_ADDR</TD>
+<TD nowrap>VARCHAR2(255 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>放行地址</TD>
+</TR>
+<TR>
+<TD class="rt">5</TD>
+<TD>RLS_PERIOD</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>放行期別</TD>
+</TR>
+<TR>
+<TD class="rt">6</TD>
+<TD>BND_FLAG</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>Y</TD>
+<TD>保稅旗標</TD>
+</TR>
+<TR>
+<TD class="rt">7</TD>
+<TD>RLS_NO</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>放行單號</TD>
+</TR>
+<TR>
+<TD class="rt">8</TD>
+<TD>RLS_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>放行日期</TD>
+</TR>
+<TR>
+<TD class="rt">9</TD>
+<TD>VOID_FLAG</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>作廢旗標</TD>
+</TR>
+<TR>
+<TD class="rt">10</TD>
+<TD>EXP_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>出廠日期</TD>
+</TR>
+<TR>
+<TD class="rt">11</TD>
+<TD>REFERENCE_NO</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>有關單證號碼</TD>
+</TR>
+<TR>
+<TD class="rt">12</TD>
+<TD>COVERYANCE_NO</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>運輸工具車號</TD>
+</TR>
+<TR>
+<TD class="rt">13</TD>
+<TD>TAKER</TD>
+<TD nowrap>VARCHAR2(40 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>提貨人</TD>
+</TR>
+<TR>
+<TD class="rt">14</TD>
+<TD>OTHER_REASON</TD>
+<TD nowrap>VARCHAR2(100 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>其他原因</TD>
+</TR>
+<TR>
+<TD class="rt">15</TD>
+<TD>CUST_CODE</TD>
+<TD nowrap>VARCHAR2(100 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>廠商代碼</TD>
+</TR>
+<TR>
+<TD class="rt">16</TD>
+<TD>STATUS</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>放行單狀態</TD>
+</TR>
+<TR>
+<TD class="rt">17</TD>
+<TD>NUM_SUM</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>件數合計</TD>
+</TR>
+<TR>
+<TD class="rt">18</TD>
+<TD>DEPT_CODE</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>部門代碼</TD>
+</TR>
+<TR>
+<TD class="rt">19</TD>
+<TD>APPLICATNT</TD>
+<TD nowrap>VARCHAR2(30 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>申請者</TD>
+</TR>
+<TR>
+<TD class="rt">20</TD>
+<TD>RETURN_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>回廠日期</TD>
+</TR>
+<TR>
+<TD class="rt">21</TD>
+<TD>SHIPMENT_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>放行日期</TD>
+</TR>
+<TR>
+<TD class="rt">22</TD>
+<TD>APPLICATION_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>申請日期</TD>
+</TR>
+<TR>
+<TD class="rt">23</TD>
+<TD>CREATE_USER</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>資料建立者</TD>
+</TR>
+<TR>
+<TD class="rt">24</TD>
+<TD>CREATE_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>建立資料日期</TD>
+</TR>
+<TR>
+<TD class="rt">25</TD>
+<TD>MAINT_USER</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>維護使用者</TD>
+</TR>
+<TR>
+<TD class="rt">26</TD>
+<TD>MAINT_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>維護日期</TD>
+</TR>
+<TR>
+<TD class="rt">27</TD>
+<TD>APP_TYPE</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>報單類別</TD>
+</TR>
+<TR>
+<TD class="rt">28</TD>
+<TD>NOPASS_FLAG</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>入發貨中心旗標</TD>
+</TR>
+<TR>
+<TD class="rt">29</TD>
+<TD>CLOSE_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>核銷日期</TD>
+</TR>
+<TR>
+<TD class="rt">30</TD>
+<TD>OUT_WHERE</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>&nbsp;</TD>
+</TR>
+<TR>
+<TD class="rt">31</TD>
+<TD>REMARKS</TD>
+<TD nowrap>VARCHAR2(255 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>&nbsp;</TD>
+</TR>
+<TR>
+<TD class="rt">32</TD>
+<TD>DELAY_FLAG</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>&nbsp;</TD>
+</TR>
+<TR>
+<TD class="rt">33</TD>
+<TD>GOODS_TYPE</TD>
+<TD nowrap>VARCHAR2(2 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>出區物品類型</TD>
+</TR>
+<TR>
+<TD class="rt">34</TD>
+<TD>HHMI</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>預計出區時間</TD>
+</TR>
+</TABLE>
+</CENTER>
+
+<p align="center"><i>--------- BND_RLS is not partitioned. ---------</i></p>
+</BODY>
+</HTML>

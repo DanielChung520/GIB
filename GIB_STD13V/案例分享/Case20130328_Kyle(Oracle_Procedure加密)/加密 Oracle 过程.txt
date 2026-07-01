@@ -1,0 +1,27 @@
+加密 Oracle 過程(package,procedure,function…)
+原文摘自: http://www.pauldb.com/blog/?action=show&id=3&page=1 加密 Oracle 過程(package,procedure,function…)
+使用Oracle提供的wrap工具就可以很輕鬆做到了。步驟如下： 
+ 
+1.把code複製到pro_test.sql文件裡，如:
+SQL代碼
+1.	CREATE OR REPLACE PROCEDURE pro_test AS   
+2.	BEGIN   
+3.	    dbms_output.put_line('now is:' || to_char(SYSDATE, 'yyyy-mm-dd hh24:mi:ss'));   
+4.	END pro_test;   
+5.	/
+ 
+2. 用wrap工具加密文件
+F:\>set nls_lang=AMERICAN_AMERICA.ZHS16GBK    //--(當遇到加密報錯,且有中文的情況下可以使用)
+F:\>wrap iname=f:\pro_test.txt oname=f:\pro_test.plb
+PL/SQL Wrapper: Release 9.2.0.1.0- Production on Thu Jul 05 18:44:55 2007 
+Copyright (c) Oracle Corporation 1993, 2001. All Rights Reserved. 
+Processing f:\pro_test.txt to f:\pro_test.plb 
+ 
+3. 把成功輸出的檔pro_test.pld,重新放到資料庫裡
+SQL代碼
+SQL>@f:\pro_test.plb   
+ 
+注: 加密後的檔不可逆，請注意保存原文件
+ 
+以上內容來自 <http://hi.baidu.com/jtdwbxdlixbrvyq/item/e6a54c1e2b9f6adfbe904263> 
+

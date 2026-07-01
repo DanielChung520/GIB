@@ -1,0 +1,37 @@
+[05/30/14 14:49:24 台北標準時間]::Client Status [ConnId=0, PID=788]
+	>> ERROR: Abnormal termination, Error Code: C0000005 ACCESS_VIOLATION
+
+======================= STACK DUMP =======================
+
+Fault address:  664F35B0 01:000A25B0
+Module: C:\orant_p16\BIN\PLS805.dll
+
+System Information:
+Operating System: Windows NT Version 5.1 Build 2600 Service Pack 2
+Command line: "C:\orant_p16\BIN\ifrun60.EXE" SC_SMAIN
+FORM/BLOCK/FIELD: GIB_TXN:BND_TRANS.LOV
+Last Trigger: WHEN-BUTTON-PRESSED - (In Progress)
+Msg: <NULL>
+Last Builtin: SET_BLOCK_PROPERTY - (Successfully Completed)
+
+Registers:
+EAX:00000000
+EBX:01CCD3C0
+ECX:00000000
+EDX:01084068
+ESI:0012DC74
+EDI:0105CAFC
+CS:EIP:001B:664F35B0
+SS:ESP:0023:0012CF60  EBP:0012CF80
+DS:0023  ES:0023  FS:003B  GS:0000
+Flags:00010246
+------------------- Call Stack Trace ---------------------
+Frameptr   RetAddr  Param#1  Param#2  Param#3  Param#4  Function Name       
+0x0012cf80 664b8296 01084068 00000001 0012dc74 01ccd3c0 0x664f35b0          
+0x0012e084 6646452a 01084068 0105cafc 01cb4448 00000001 0x664b8296          
+0x0012e0ec 67e28edc 0105cafc 01084068 0107bc18 0104def4 0x6646452a          
+0x0105b938 0104def4 67deac90 67deacd0 00467990 00000000 0x67e28edc          
+0x0107bc18 00000001 0000000a 0107bf38 67fbcf2f 0041189a 0x0104def4          
+------------------- End of Stack Trace -------------------
+
+

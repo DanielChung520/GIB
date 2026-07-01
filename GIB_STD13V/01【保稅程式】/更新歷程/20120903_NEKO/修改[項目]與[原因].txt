@@ -1,0 +1,22 @@
+在[內銷補稅登錄作業]的[DATA BLOCK:BND_DOMESTIC]裡,
+已有以下的[TRIGGER:WHEN-NEW-RECORD-INSTANCE]的判斷,
+但發現[登錄日期]欄位,卻被設定成[可新增,不可修改],
+現已更正成[可新增,可修改]!!
+
+if :system.mode = 'NORMAL' then
+   if :against_period is not null then
+      declare
+         v_dom_flag varchar2(1);
+      begin	
+         select nvl(dom_close_flag,'N') into v_dom_flag
+           from bnd_period
+          where id = :against_period;
+         if v_dom_flag = 'Y' then
+            set_block_property('BND_DOMESTIC',update_allowed,property_false);
+            message('此沖銷年度期別'||to_char(:against_period)||'已執行過內銷登記簿彙總，不允許修改/刪除!!');
+         else
+            set_block_property('BND_DOMESTIC',update_allowed,property_true);
+         end if;
+      end;
+   end if;
+end if;

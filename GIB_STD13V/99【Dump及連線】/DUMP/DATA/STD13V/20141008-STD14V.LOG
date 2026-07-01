@@ -1,0 +1,541 @@
+
+Connected to: Oracle Database 11g Enterprise Edition Release 11.2.0.1.0 - Production
+With the Partitioning, OLAP, Data Mining and Real Application Testing options
+Export done in ZHT16MSWIN950 character set and AL16UTF16 NCHAR character set
+server uses ZHT16BIG5 character set (possible charset conversion)
+
+About to export specified users ...
+. exporting pre-schema procedural objects and actions
+. exporting foreign function library names for user MANAGER_STD14V 
+. exporting foreign function library names for user ORAUSER_STD14V 
+. exporting foreign function library names for user GIBUSER_STD14V 
+. exporting PUBLIC type synonyms
+. exporting private type synonyms
+. exporting PUBLIC type synonyms
+. exporting private type synonyms
+. exporting PUBLIC type synonyms
+. exporting private type synonyms
+. exporting object type definitions for user MANAGER_STD14V 
+. exporting object type definitions for user ORAUSER_STD14V 
+. exporting object type definitions for user GIBUSER_STD14V 
+About to export MANAGER_STD14V's objects ...
+. exporting database links
+. exporting sequence numbers
+. exporting cluster definitions
+. about to export MANAGER_STD14V's tables via Conventional Path ...
+. . exporting table                     BND_ACTION         48 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                       BND_ALL1          8 rows exported
+. . exporting table                BND_APP_MAPPING          1 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                   BND_APP_TYPE         33 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                    BND_BOM_APP          1 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                BND_BOM_APP_REL          0 rows exported
+. . exporting table         BND_BOM_APP_TEMP_DLIST          0 rows exported
+. . exporting table          BND_BOM_APP_TEMP_LIST          0 rows exported
+. . exporting table         BND_BOM_APP_TEMP_MLIST          0 rows exported
+. . exporting table           BND_BOM_APP_TEMP_REL          0 rows exported
+. . exporting table           BND_BOM_COMPARE_TEMP          0 rows exported
+. . exporting table         BND_BOM_COMPARE_TEMP_D          0 rows exported
+. . exporting table         BND_BOM_COMPARE_TEMP_M          0 rows exported
+. . exporting table                      BND_BOM_D          5 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                  BND_BOM_DLIST          0 rows exported
+. . exporting table              BND_BOM_D_HISTORY          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                BND_BOM_D_QUERY          1 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                   BND_BOM_ITFC          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                   BND_BOM_LIST          3 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                      BND_BOM_M          3 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                  BND_BOM_MLIST          3 rows exported
+. . exporting table                 BND_BOM_OPTION          1 rows exported
+. . exporting table                   BND_BOM_TEMP         12 rows exported
+. . exporting table                      BND_CUSTS          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                    BND_CUSTS_M          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                    BND_DECIMAL          6 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                    BND_DEPOSIT          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                BND_DEPOSIT_APP          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                     BND_DEVICE          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                BND_DEVICE_LOTS          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                   BND_DIS_FLOW          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                   BND_DIS_ITFC          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                 BND_DIS_PERIOD          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                 BND_DIS_TRANSE          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                   BND_DOMESTIC          1 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                BND_DOM_DEPOSIT          1 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table               BND_ELASTIC_TEMP          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table               BND_ENTRUST_DOCU          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table               BND_ENTRUST_FLOW          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                BND_ENTRUST_TXN          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                      BND_FGC_D          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                      BND_FGC_M          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                   BND_FGC_TEMP          1 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                 BND_FGC_TEMP03          0 rows exported
+. . exporting table                   BND_FGC_TSFR          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                      BND_GROUP          1 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                  BND_GROUP_BEG          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                 BND_GROUP_RATE          0 rows exported
+. . exporting table                    BND_GUI_TAX          2 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                 BND_IMPORT_LOG          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                    BND_INV_TXN          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                     BND_ITFC_D          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                     BND_ITFC_M          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                  BND_JOB_EVENT          7 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                    BND_JOB_LOG          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table              BND_MACH_ANALYSIS          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                   BND_MACH_BEG          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                  BND_MACH_ITFC          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                   BND_MACH_PHY          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                   BND_MACH_SCR          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                  BND_MACH_SCRM          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                BND_MACH_SLIP_D          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                BND_MACH_SLIP_M          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table             BND_MESSAGE_DETAIL          7 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table               BND_MESSAGE_NOTE         23 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                  BND_PARAMETER         63 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                     BND_PERIOD         24 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                        BND_PHY          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table               BND_PHY_ANALYSIS          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table          BND_PHY_ANALYSIS_TEMP          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                    BND_PHY_LOG          0 rows exported
+. . exporting table                    BND_PHY_PRT          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                    BND_PHY_TAX          0 rows exported
+. . exporting table                      BND_PLANT          0 rows exported
+. . exporting table                     BND_PRTMST          8 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                 BND_PRTMST_BEG          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                BND_PRTMST_FLOW          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                 BND_PRTMST_LOG          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table            BND_QUERY_PARAMETER          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                    BND_RCV_TXN          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                     BND_REASON         28 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                        BND_RLS          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                      BND_RLS_D          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                      BND_SCR_D          2 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                      BND_SCR_M          1 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                  BND_SCR_PRICE          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                   BND_SHIP_TXN          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                  BND_SLIP_TYPE          3 rows exported
+. . exporting table                      BND_STOCK          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                  BND_STOCK_FGC          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                  BND_STOCK_SUM          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                       BND_TEMP          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                       BND_TEST          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                   BND_TEST_APP          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                 BND_TEST_APP_D          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                BND_TEST_REASON          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                      BND_TRANS         15 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table              BND_TRANS_END_LOG          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                  BND_TRANS_TXN          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                  BND_TRAN_TEMP          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                  BND_TRAN_TYPE         31 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                      BND_TSFER          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                     BND_VENDOR          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                   BND_VENDOR_D          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                   BND_WAR_TYPE          4 rows exported
+. . exporting table                         BND_WO          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                  BND_WOIO_TEMP          0 rows exported
+. . exporting table                BND_WOIO_TEMP_X          0 rows exported
+. . exporting table                       BND_WO_D          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                BND_WO_DOCU_BOM          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                  BND_WO_DOCU_D          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                  BND_WO_DOCU_M          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                    BND_WO_TRAN          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                   BND_YEAR_SUM         22 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                        BOM_TAB          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                       COMPANYS          1 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                        COUNTRY          7 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                       CURRENCY          7 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                          CUSTS          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                     DATE_PARAM          1 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                       DOM_TEMP          1 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                       ERP_ITFC          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                         ERRORS          3 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table               FUN_COL_POSITION          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table             FUN_COL_POSITION_D          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                   GIB_BEG_ITFC          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                   GIB_BOM_TEMP          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                   GIB_BOM_VIEW          0 rows exported
+. . exporting table                        H_BOM_D          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                        H_BOM_M          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                        H_FGC_D          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                        H_FGC_M          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                          H_PHY          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                 H_PHY_ANALYSIS          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                  H_PRTMST_FLOW          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                         H_SLIP          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                        H_STOCK          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                    H_STOCK_FGC          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                    H_STOCK_SUM          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                        H_TRANS          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                    H_TRANS_FGC          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                   INV_BEG_ITFC          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                      ITEM_ITFC          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                      ITEM_TEMP          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                  ITFC_BOM_TEMP          0 rows exported
+. . exporting table                         ITFC_D        113 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                 ITFC_ITEM_TEMP          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                  ITFC_PHY_TEMP          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                  ITFC_SCR_TEMP          0 rows exported
+. . exporting table                  ITFC_TXT_FILE         14 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                       MSG_DATA          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                        MSG_LOG        934 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                         PARA_Q          2 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                       PHY_TEMP          0 rows exported
+. . exporting table                 PRINTER_CENTER          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                     PROG_QUERY          2 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                       PUB_Q_01         30 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                       PUB_Q_02         49 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                  PUB_VIEW_NAME         30 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table             QUEST_TEMP_EXPLAIN
+EXP-00091: Exporting questionable statistics.
+. . exporting table                         SC_ALL        167 rows exported
+. . exporting table                   SC_COPY_PROD          1 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                    SC_COPY_SQL          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                        SC_DEPT          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                 SC_ELASTIC_CAD         40 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table             SC_ELASTIC_COLUMNS          5 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                        SC_FUNS        165 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                   SC_FUNS_TEMP          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                SC_FUNS_VERSION        211 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                     SC_GROUP_M         24 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                         SC_LOV         64 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                SC_ORGANIZATION          1 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                   SC_PARAMETER        211 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                      SC_ROLE_M        367 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                  SC_SCHEMA_PWD          4 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                         SC_SYS          2 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                       SC_USERS          2 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table               SC_USER_FUNC_CNT        163 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                   SC_USER_FUNS        344 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                         SEQ_ID          5 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                      SEQ_PARAM        489 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                       SLIP_CTL          1 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                      SLIP_RULE          8 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                          STD_Q         12 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                    STD_Q_GROUP          1 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                       SYS_PARA          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                    TXN_MAPPING          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                      TXN_TRACE          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                         T_DEPT          0 rows exported
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+EXP-00091: Exporting questionable statistics.
+. . exporting table                    T_DEPT_ITFC          0 rows exported
+. exporting synonyms
+. exporting views
+. exporting stored procedures
+. exporting operators
+About to export ORAUSER_STD14V's objects ...
+. exporting database links
+. exporting sequence numbers
+. exporting cluster definitions
+. about to export ORAUSER_STD14V's tables via Conventional Path ...
+. . exporting table           OE_ORDER_HEADERS_ALL          0 rows exported
+. . exporting table             OE_ORDER_LINES_ALL          0 rows exported
+. . exporting table                   ORA_BOM_ITFC          0 rows exported
+. . exporting table              ORA_CUSTOMER_ITFC          0 rows exported
+. . exporting table                  ORA_ITEM_ITFC          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                  ORA_MACH_ITFC          0 rows exported
+. . exporting table          ORA_MACH_ITFC_HISTORY          0 rows exported
+. . exporting table                   ORA_PHY_ITFC          0 rows exported
+EXP-00091: Exporting questionable statistics.
+. . exporting table                   ORA_SCR_ITFC          0 rows exported
+. . exporting table                   ORA_TXN_ITFC          0 rows exported
+. . exporting table                ORA_VENDOR_ITFC          0 rows exported
+. . exporting table                       PHY_TEMP          0 rows exported
+. . exporting table                     QOH_FLOW_M          0 rows exported
+. . exporting table               RCV_TRANSACTIONS          0 rows exported
+. . exporting table                    UP_BOM_ITFC          0 rows exported
+. exporting synonyms
+. exporting views
+. exporting stored procedures
+. exporting operators
+About to export GIBUSER_STD14V's objects ...
+. exporting database links
+. exporting sequence numbers
+. exporting cluster definitions
+. about to export GIBUSER_STD14V's tables via Conventional Path ...
+. exporting synonyms
+. exporting views
+. exporting stored procedures
+. exporting operators
+. exporting referential integrity constraints
+. exporting triggers
+. exporting indextypes
+. exporting bitmap, functional and extensible indexes
+. exporting posttables actions
+. exporting materialized views
+. exporting snapshot logs
+. exporting job queues
+. exporting refresh groups and children
+. exporting dimensions
+. exporting referential integrity constraints
+. exporting triggers
+. exporting indextypes
+. exporting bitmap, functional and extensible indexes
+. exporting posttables actions
+. exporting materialized views
+. exporting snapshot logs
+. exporting job queues
+. exporting refresh groups and children
+. exporting dimensions
+. exporting referential integrity constraints
+. exporting triggers
+. exporting indextypes
+. exporting bitmap, functional and extensible indexes
+. exporting posttables actions
+. exporting materialized views
+. exporting snapshot logs
+. exporting job queues
+. exporting refresh groups and children
+. exporting dimensions
+. exporting post-schema procedural objects and actions
+. exporting statistics
+Export terminated successfully with warnings.

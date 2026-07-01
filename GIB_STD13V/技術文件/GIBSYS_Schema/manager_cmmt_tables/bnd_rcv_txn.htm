@@ -1,0 +1,256 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html">
+<META NAME="Generator" CONTENT="TOAD">
+<LINK REL="stylesheet" TYPE="text/css" HREF="../manager_cmmt.css">
+<TITLE>Table BND_RCV_TXN in MANAGER_CMMT@GIB11G</TITLE>
+</HEAD>
+<BODY>
+<A HREF="../manager_cmmt.htm">Schema Index</A>
+<A NAME="Top"></A>
+<P>&nbsp;</P>
+<CENTER>
+<H1>Table BND_RCV_TXN in MANAGER_CMMT@GIB11G</H1>
+</CENTER>
+<A HREF="../manager_cmmt_tables1.htm">Tables</A>
+<CENTER>
+<TABLE BORDER CELLSPACING=1 CELLPADDING=2>
+<CAPTION><i>收貨資料暫存資料檔</i></CAPTION>
+<TR>
+        <TH>Col #</TH>
+        <TH>Column Name</TH>
+        <TH>Data Type</TH>
+        <TH>Not Null?</TH>
+        <TH>Comments</TH>
+</TR>
+<TR>
+<TD class="rt">1</TD>
+<TD>ROW_ID</TD>
+<TD nowrap>ROWID</TD>
+<TD>&nbsp;</TD>
+<TD>ROW_ID</TD>
+</TR>
+<TR>
+<TD class="rt">2</TD>
+<TD>TXN_ID</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>前端交易ID</TD>
+</TR>
+<TR>
+<TD class="rt">3</TD>
+<TD>RCV_NO</TD>
+<TD nowrap>VARCHAR2(60 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>收貨單據號碼</TD>
+</TR>
+<TR>
+<TD class="rt">4</TD>
+<TD>RCV_LINE</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>收貨項次</TD>
+</TR>
+<TR>
+<TD class="rt">5</TD>
+<TD>TXN_CODE</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>交易代碼</TD>
+</TR>
+<TR>
+<TD class="rt">6</TD>
+<TD>PRT_NO</TD>
+<TD nowrap>VARCHAR2(80 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>料號</TD>
+</TR>
+<TR>
+<TD class="rt">7</TD>
+<TD>UNIT_PRICE</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>原幣單價</TD>
+</TR>
+<TR>
+<TD class="rt">8</TD>
+<TD>TXN_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>交易日期</TD>
+</TR>
+<TR>
+<TD class="rt">9</TD>
+<TD>TXN_QTY</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>交易數量</TD>
+</TR>
+<TR>
+<TD class="rt">10</TD>
+<TD>DEPT_CODE</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>部門代碼</TD>
+</TR>
+<TR>
+<TD class="rt">11</TD>
+<TD>GIB_TYPE</TD>
+<TD nowrap>CHAR(2 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>保稅型態</TD>
+</TR>
+<TR>
+<TD class="rt">12</TD>
+<TD>VENDOR_NAME</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>廠商名稱</TD>
+</TR>
+<TR>
+<TD class="rt">13</TD>
+<TD>CURRENCY_CODE</TD>
+<TD nowrap>VARCHAR2(30 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>幣別</TD>
+</TR>
+<TR>
+<TD class="rt">14</TD>
+<TD>EXCH_RATE</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>匯率</TD>
+</TR>
+<TR>
+<TD class="rt">15</TD>
+<TD>NT_PRICE</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>台幣單價</TD>
+</TR>
+<TR>
+<TD class="rt">16</TD>
+<TD>NT_AMOUNT</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>台幣金額</TD>
+</TR>
+<TR>
+<TD class="rt">17</TD>
+<TD>PASS_GIB</TD>
+<TD nowrap>VARCHAR2(300 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>轉入保稅(預備用)</TD>
+</TR>
+<TR>
+<TD class="rt">18</TD>
+<TD>PASS_FLAG</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>立帳</TD>
+</TR>
+<TR>
+<TD class="rt">19</TD>
+<TD>STAUTS</TD>
+<TD nowrap>CHAR(2 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>狀態</TD>
+</TR>
+<TR>
+<TD class="rt">20</TD>
+<TD>RECORD_TYPE</TD>
+<TD nowrap>CHAR(2 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>紀錄屬性</TD>
+</TR>
+<TR>
+<TD class="rt">21</TD>
+<TD>CREATE_USER</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>資料建立者</TD>
+</TR>
+<TR>
+<TD class="rt">22</TD>
+<TD>CREATE_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>建立資料日期</TD>
+</TR>
+<TR>
+<TD class="rt">23</TD>
+<TD>MAINT_USER</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>維護使用者</TD>
+</TR>
+<TR>
+<TD class="rt">24</TD>
+<TD>MAINT_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>維護日期</TD>
+</TR>
+<TR>
+<TD class="rt">25</TD>
+<TD>APP_NO</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>報單號碼</TD>
+</TR>
+<TR>
+<TD class="rt">26</TD>
+<TD>PRT_TYPE</TD>
+<TD nowrap>VARCHAR2(2 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>帳冊型態</TD>
+</TR>
+<TR>
+<TD class="rt">27</TD>
+<TD>APP_CODE</TD>
+<TD nowrap>VARCHAR2(2 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>報單別</TD>
+</TR>
+<TR>
+<TD class="rt">28</TD>
+<TD>BOND_NO</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>保稅業務人員編號</TD>
+</TR>
+<TR>
+<TD class="rt">29</TD>
+<TD>RLS_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>放行日期</TD>
+</TR>
+<TR>
+<TD class="rt">30</TD>
+<TD>APP_TYPE</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>報單類別</TD>
+</TR>
+<TR>
+<TD class="rt">31</TD>
+<TD>PO_NUM</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>&nbsp;</TD>
+</TR>
+<TR>
+<TD class="rt">32</TD>
+<TD>COLLECTIVE_FLAG</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>&nbsp;</TD>
+</TR>
+</TABLE>
+</CENTER>
+
+<p align="center"><i>--------- BND_RCV_TXN is not partitioned. ---------</i></p>
+</BODY>
+</HTML>

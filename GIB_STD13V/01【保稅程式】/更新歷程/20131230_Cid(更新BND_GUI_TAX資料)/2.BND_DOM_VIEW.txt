@@ -1,0 +1,62 @@
+--推貿費使用bnd_parameter id=17  
+--沒問題不須修改
+
+CREATE OR REPLACE FORCE VIEW manager_std13v.bnd_dom_view (ID,
+                                                          period_id,
+                                                          app_date,
+                                                          app_no,
+                                                          pk_no,
+                                                          bnd_amt,
+                                                          prt_no,
+                                                          si_qty,
+                                                          slip_no,
+                                                          rls_no,
+                                                          tax_date,
+                                                          tax_no,
+                                                          tax_amt,
+                                                          tran_code,
+                                                          order_id,
+                                                          NO,
+                                                          nt_price,
+                                                          total_nt,
+                                                          cust_code,
+                                                          inv_no
+                                                         )
+AS
+   SELECT 2 ID, period_id, tran_date app_date, a.app_no, pk_no,
+          NVL
+             (ROUND (  (a.nt_amt * b.tax_rate * b.tax_discount
+                       )                   ---FOB價 * 關稅 * 0.7 = 關稅金額(a)
+                     + (a.nt_amt * d.VALUE)  ----FOB價 * 推貿費率 = 推貿費 (b)
+                     +   (a.nt_amt + (a.nt_amt * b.tax_rate * b.tax_discount)
+                         )
+                       * c.vat_rate
+                    ),
+              0
+             ) bnd_amt,      ---(FOB價 + 關稅金額(a)) * 營業稅率 = 營業稅額(c)
+          a.prt_no, tran_qty si_qty, slip_no, rls_no, tran_date, ('') tax_no,
+          (0) tax_amt, tran_code, '4' order_id, slip_no NO,
+          ROUND (a.nt_price) nt_price, ROUND (a.nt_amt) total_nt, cust_code,
+          inv_no
+     FROM bnd_trans a, bnd_prtmst b, bnd_gui_tax c, bnd_parameter d
+    WHERE a.status = 'O'
+      AND b.gui_type = c.gui_type(+)
+      AND a.prt_no = b.prt_no
+      AND d.ID = 17
+      AND NVL (domestic_flag, 'N') = 'Y'
+   UNION ALL
+   SELECT 1 ID, period_id, sales_date app_date, tax_bill_no app_no,
+          ('') pk_no, (0) bnd_amt, ('') prt_no, (0) si_qty, ('') slip_no,
+          '' rls_no, sales_date tran_date, tax_bill_no tax_no,
+          NVL (overdue_tax, 0) tax_amt, '' tran_code, '3' order_id, '' NO,
+          0 nt_price, 0 total_nt, '' cust_code, '' inv_no
+     FROM bnd_domestic
+    WHERE adj_type = 'C'                                               ---補稅
+   UNION ALL
+   SELECT 3 ID, period_id, sales_date app_date, adjust_no app_no, ('') pk_no,
+          (0) bnd_amt, ('') prt_no, (0) si_qty, ('') slip_no, '' rls_no,
+          sales_date tran_date, tax_bill_no tax_no,
+          NVL (adjust_disport, 0) tax_amt, '' tran_code, '2' order_id, '' NO,
+          0 nt_price, 0 total_nt, '' cust_code, '' inv_no
+     FROM bnd_domestic
+    WHERE adj_type = 'B'                                             ---調整;;

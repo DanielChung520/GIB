@@ -1,0 +1,1 @@
+ alter table bnd_fgc_d modify BG_GROUP_PRT varchar2(50);

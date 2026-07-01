@@ -1,0 +1,26 @@
+create or replace view bnd_nofgc_v as
+select period_id,tran_date,a.prt_no,prt_edesc,tran_code,tran_qty
+  from bnd_trans a,bnd_prtmst b
+ where status = 'O'
+   and a.prt_no = b.prt_no
+   and a.prt_type in ('SF','FG')
+   and substr(tran_code,1,2) in ('SF','SI','SC','RS','RI','RF','SC')
+   and app_id is null
+union
+select end_id period_id,a.end_Date tran_date,b.prt_no,prt_edesc,'PC' tran_code,stk_qty tran_qty
+  from bnd_phy a,bnd_stock b,bnd_prtmst c
+ where b.prt_no = c.prt_no
+   and a.no = b.phy_no
+   and b.prt_type in ('SF','FG')
+   and app_id is null
+union
+select d.id period_id,a.sc_date tran_date,b.prt_no,prt_edesc,'SC' tran_code,sc_qty tran_qty
+  from bnd_scr_m a,bnd_scr_d b,bnd_prtmst c,bnd_period d
+ where no = bscrm_no
+   and b.prt_no = c.prt_no
+   AND B.APP_ID IS NULL
+   and a.status = 'C'
+   and trunc(A.sc_date) between d.start_date and d.end_date
+   and c.prt_type in ('FG','SF')
+   AND NVL(B.SC_FLAG,'N') = 'Y'
+   AND (c.bnd_ctrl = 'Y' or c.bg_group_prt is not null);

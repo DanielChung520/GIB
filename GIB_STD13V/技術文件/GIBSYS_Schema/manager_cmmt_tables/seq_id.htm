@@ -1,0 +1,242 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html">
+<META NAME="Generator" CONTENT="TOAD">
+<LINK REL="stylesheet" TYPE="text/css" HREF="../manager_cmmt.css">
+<TITLE>Table SEQ_ID in MANAGER_CMMT@GIB11G</TITLE>
+</HEAD>
+<BODY>
+<A HREF="../manager_cmmt.htm">Schema Index</A>
+<A NAME="Top"></A>
+<P>&nbsp;</P>
+<CENTER>
+<H1>Table SEQ_ID in MANAGER_CMMT@GIB11G</H1>
+</CENTER>
+<A HREF="../manager_cmmt_tables2.htm">Tables</A>
+<CENTER>
+<TABLE BORDER CELLSPACING=1 CELLPADDING=2>
+<CAPTION><i>form parameter參數主檔</i></CAPTION>
+<TR>
+        <TH>Col #</TH>
+        <TH>Column Name</TH>
+        <TH>Data Type</TH>
+        <TH>Not Null?</TH>
+        <TH>Comments</TH>
+</TR>
+<TR>
+<TD class="rtr">1</TD>
+<TD><B>ID</B></TD>
+<TD nowrap>NUMBER</TD>
+<TD>Y</TD>
+<TD>參數序號</TD>
+</TR>
+<TR>
+<TD class="rt">2</TD>
+<TD>CREATE_USER</TD>
+<TD nowrap>VARCHAR2(30 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>報表傳送者</TD>
+</TR>
+<TR>
+<TD class="rt">3</TD>
+<TD>DESTYPE</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>輸出型態(Printer/Preview/file)</TD>
+</TR>
+<TR>
+<TD class="rt">4</TD>
+<TD>DESNAME</TD>
+<TD nowrap>VARCHAR2(4000 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>轉換檔案名稱</TD>
+</TR>
+<TR>
+<TD class="rt">5</TD>
+<TD>DESFORMAT</TD>
+<TD nowrap>VARCHAR2(1024 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>輸出檔案名稱,Destype=file</TD>
+</TR>
+<TR>
+<TD class="rt">6</TD>
+<TD>BACKGROUND</TD>
+<TD nowrap>VARCHAR2(80 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>背景列印</TD>
+</TR>
+<TR>
+<TD class="rt">7</TD>
+<TD>COPIES</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>份數</TD>
+</TR>
+<TR>
+<TD class="rt">8</TD>
+<TD>CURRENCY</TD>
+<TD nowrap>VARCHAR2(1024 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>幣別</TD>
+</TR>
+<TR>
+<TD class="rt">9</TD>
+<TD>R_DECIMAL</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>檔案內文分隔設定</TD>
+</TR>
+<TR>
+<TD class="rt">10</TD>
+<TD>R_MODE</TD>
+<TD nowrap>VARCHAR2(80 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>報表類別</TD>
+</TR>
+<TR>
+<TD class="rt">11</TD>
+<TD>ORIENTATION</TD>
+<TD nowrap>VARCHAR2(80 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>直/橫印</TD>
+</TR>
+<TR>
+<TD class="rt">12</TD>
+<TD>PRINTJOB</TD>
+<TD nowrap>VARCHAR2(80 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>PRINTJOB</TD>
+</TR>
+<TR>
+<TD class="rt">13</TD>
+<TD>THOUSANDS</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>THOUSANDS</TD>
+</TR>
+<TR>
+<TD class="rt">14</TD>
+<TD>HOST</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>printer host</TD>
+</TR>
+<TR>
+<TD class="rt">15</TD>
+<TD>PRINTER_NAME</TD>
+<TD nowrap>VARCHAR2(100 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>印表機名稱</TD>
+</TR>
+<TR>
+<TD class="rt">16</TD>
+<TD>REPORT_ID</TD>
+<TD nowrap>VARCHAR2(255 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>report程式代碼</TD>
+</TR>
+<TR>
+<TD class="rt">17</TD>
+<TD>SYS_ID</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>系統代碼</TD>
+</TR>
+<TR>
+<TD class="rt">18</TD>
+<TD>MODULE_FOLDER</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>系統程式置放目錄</TD>
+</TR>
+<TR>
+<TD class="rt">19</TD>
+<TD>CREATE_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>新增日期</TD>
+</TR>
+<TR>
+<TD class="rt">20</TD>
+<TD>MAINT_USER</TD>
+<TD nowrap>VARCHAR2(30 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>最後維護使用者</TD>
+</TR>
+<TR>
+<TD class="rt">21</TD>
+<TD>MAINT_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>最後維護日期</TD>
+</TR>
+<TR>
+<TD class="rt">22</TD>
+<TD>PRINT_FLAG</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>列印旗標(-1:未列印,0:等候排程,1:排程中,2:列印中,3:列印完成,4:取消,5:執行失敗)</TD>
+</TR>
+<TR>
+<TD class="rt">23</TD>
+<TD>RUN_JOB_TIME_TYPE</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>執行報表類別(繼續循環/結束)</TD>
+</TR>
+<TR>
+<TD class="rt">24</TD>
+<TD>RUN_JOB_TIME</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>報表列印時間</TD>
+</TR>
+<TR>
+<TD class="rt">25</TD>
+<TD>RUN_START_TIME</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>報表列印起始時間</TD>
+</TR>
+<TR>
+<TD class="rt">26</TD>
+<TD>RUN_END_TIME</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>循環期間結束日期</TD>
+</TR>
+<TR>
+<TD class="rt">27</TD>
+<TD>RUN_EVERY_COUNT</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>循環期間單位</TD>
+</TR>
+<TR>
+<TD class="rt">28</TD>
+<TD>RUN_EVERY_TYPE</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>時間排程類別</TD>
+</TR>
+<TR>
+<TD class="rt">29</TD>
+<TD>PARENT_ID</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>報表父階鍵值</TD>
+</TR>
+<TR>
+<TD class="rt">30</TD>
+<TD>V_PARA</TD>
+<TD nowrap>VARCHAR2(4000 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>報表參數資料</TD>
+</TR>
+</TABLE>
+</CENTER>
+
+<p align="center"><i>--------- SEQ_ID is not partitioned. ---------</i></p>
+</BODY>
+</HTML>

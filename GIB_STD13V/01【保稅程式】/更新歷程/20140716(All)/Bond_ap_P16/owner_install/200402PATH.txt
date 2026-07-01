@@ -1,0 +1,811 @@
+ ALTER TABLE BND_RCV_TXN MODIFY (TXN_ID  VARCHAR2(50));
+ ALTER TABLE BND_RCV_TXN ADD (PO_NUM   VARCHAR2(50));
+ ALTER TABLE BND_INV_TXN MODIFY (TXN_ID  VARCHAR2(50));
+
+CREATE OR REPLACE PACKAGE         Itfc_Import is
+  Procedure Imp_Inv(a_beg  date ,a_end date) ;
+  Procedure Imp_Rcv(a_beg  date ,a_end date) ;
+  Procedure Imp_Ship(a_beg  date ,a_end date) ;
+  Procedure Rev_Inv(a_beg  date ,a_end date) ;
+  Procedure Rev_Rcv(a_beg  date ,a_end date) ;
+  Procedure Rev_Ship(a_beg  date ,a_end date) ;
+  Procedure Imp_Distribution(a_beg  date ,a_end date) ;
+  Procedure Rev_Distribution(a_beg  date ,a_end date) ;
+  Procedure RMA_Distribution(a_beg  date ,a_end date) ;
+  commit_cnt number:= Itfc_LookUp.GET_COMMIT_COUNT('TXN');
+  v_org_id   number:= Bnd_lookUp.PARA(1,0);
+END;
+/
+CREATE OR REPLACE PACKAGE BODY Itfc_Import IS
+  Procedure Imp_Inv(a_beg  date ,a_end date) is
+    Cursor R_Inv is
+	  select ROW_ID             ,TXN_ID
+            ,NO                 ,TXN_CODE
+            ,ITEM_NO            ,TXN_DATE
+            ,DECODE(B.UOM_RATE,NULL,TXN_QTY,0,TXN_qTY,1,TXN_QTY,TXN_QTY*UOM_RATE) TXN_QTY
+            ,TXN_TYPE_DESC
+            ,REASON_CODE        ,SOURCE_NAME
+            ,SOURCE_ID          ,WAREHOUSE
+            ,WAREHOUSE_GIB      ,WAREHOUSE_DESC
+            ,WAREHOUSE_TXN      ,WAREHOUSE_TXN_GIB
+            ,WAREHOUSE_TXN_DESC ,CURRENCY_CODE
+            ,EXCHANGE_RATE      ,PASS_GIB
+            ,PASS_FLAG          ,STAUTS
+            ,RECORD_TYPE        ,WO_NO
+            ,A.DEPT_CODE        ,A.SLIP_TYPE
+            ,A.SLIP_NO_TRAN     ,A.SLIP_NO_LINE_TRAN
+        from GIB_TRANSACTION_V@ORA a,BND_PRTMST B
+       where trunc(TXN_DATE) between trunc(a_beg)
+	                             and trunc(a_end)
+	     and a.item_no = b.prt_no
+	     and (b.bnd_ctrl = 'Y' or b.bg_group_prt is not null)
+	     and PASS_GIB='N';
+    v_cnt number:=0;
+    V_PARA_VALUE  BND_PARAMETER.VALUE%TYPE;
+  Begin
+  	
+  	/*V_PARA_VALUE :=BND_LOOKUP.PARA(3003,0);
+  	
+  	IF NVL(V_PARA_VALUE,'N') = 'Y' THEN
+  		 IMP_INTERFACE.IMP_BON103(a_beg ,a_end);
+  	END IF;*/
+    for a in R_Inv Loop
+	    v_cnt := v_cnt+1;
+	    Begin
+		   insert into
+		         BND_INV_TXN(ROW_ID
+                            ,TXN_ID               ,NO
+                            ,TXN_CODE             ,ITEM_NO
+                            ,TXN_DATE             ,TXN_QTY
+                            ,TXN_TYPE_DESC        ,REASON_CODE
+                            ,SOURCE_NAME          ,SOURCE_ID
+                            ,WAREHOUSE            ,WAREHOUSE_GIB
+                            ,WAREHOUSE_DESC       ,WAREHOUSE_TXN
+                            ,WAREHOUSE_TXN_GIB    ,WAREHOUSE_TXN_DESC
+                            ,CURRENCY_CODE        ,EXCHANGE_RATE
+                            ,PASS_GIB             ,PASS_FLAG
+                            ,STAUTS               ,RECORD_TYPE
+                            ,CREATE_USER          ,CREATE_DATE
+                            ,MAINT_USER           ,MAINT_DATE
+                            ,DEPT_CODE            ,WO_NO
+                            ,RLS_DATE)
+		             values( a.ROW_ID
+                            ,a.TXN_ID               ,a.NO
+                            ,a.TXN_CODE             ,a.ITEM_NO
+                            ,a.TXN_DATE             ,a.TXN_QTY
+                            ,a.TXN_TYPE_DESC        ,a.REASON_CODE
+                            ,a.SOURCE_NAME          ,a.SOURCE_ID
+                            ,a.WAREHOUSE            ,a.WAREHOUSE_GIB
+                            ,a.WAREHOUSE_DESC       ,a.WAREHOUSE_TXN
+                            ,a.WAREHOUSE_TXN_GIB    ,a.WAREHOUSE_TXN_DESC
+                            ,a.CURRENCY_CODE        ,a.EXCHANGE_RATE
+                            ,a.PASS_GIB             ,'N'
+                            ,a.STAUTS               ,'T'
+                            ,user                   ,sysdate
+                            ,user                   ,sysdate
+                            ,A.DEPT_CODE            ,A.WO_NO
+                            ,a.TXN_DATE) ;
+						   Oracle_Itfc.UPDATE_PASS_TXN_FLAG(a.txn_id,'Y');
+		End;
+		if mod(v_cnt,commit_cnt)=0 then
+		   DBMS_STANDARD.COMMIT;
+		end if;
+	end loop;
+	DBMS_STANDARD.COMMIT;
+  End;
+  ---=================================================================================
+  Procedure Imp_Rcv(a_beg  date ,a_end date) is
+    Cursor R_Rcv is
+	  select   ROW_ID         ,TXN_ID
+            ,RCV_NO         ,RCV_LINE
+            ,TXN_CODE       ,a.PRT_NO
+            ,DECODE(B.UOM_RATE,NULL,UNIT_PRICE,0,UNIT_PRICE,1,UNIT_PRICE,UNIT_PRICE/B.UOM_RATE) UNIT_PRICE     ,TXN_DATE
+            ,DECODE(B.UOM_RATE,NULL,TXN_QTY,0,TXN_qTY,1,TXN_QTY,TXN_QTY*UOM_RATE) TXN_QTY        ,DEPT_CODE
+            ,GIB_TYPE       ,VENDOR_NAME
+            ,CURRENCY_CODE  ,EXCH_RATE
+            ,a.NT_PRICE       ,NT_AMOUNT
+            ,PASS_GIB       ,PASS_FLAG
+            ,STAUTS         ,RECORD_TYPE
+            ,A.APP_CODE     ,A.APP_NO
+	      		,BOND_NO        ,A.SLIP_NO
+	      		,A.SLIP_LINE    ,A.PO_NUM
+	      		,A.WO_NO        ,B.PRT_TYPE
+        from GIB_RCV_TXN_V@ORA a,bnd_prtmst b
+       where trunc(TXN_DATE) between trunc(a_beg)
+	                             and trunc(a_end)
+	     and a.prt_no = b.prt_no
+	     and (b.bnd_ctrl = 'Y' or b.bg_group_prt is not null)
+	     and PASS_GIB='N';
+    v_cnt number:=0;
+    V_PARA_VALUE  BND_PARAMETER.VALUE%TYPE;
+  Begin
+  	
+  	/*V_PARA_VALUE :=BND_LOOKUP.PARA(3003,0);
+  	
+  	IF NVL(V_PARA_VALUE,'N') = 'Y' THEN
+  		 IMP_INTERFACE.IMP_BON101(a_beg ,a_end);
+  	END IF;*/
+  	
+    for a in R_Rcv Loop
+	    v_cnt := v_cnt+1;
+	    Begin
+		   insert into
+		         BND_RCV_TXN(ROW_ID
+                            ,TXN_ID         ,RCV_NO
+                            ,RCV_LINE       ,TXN_CODE
+                            ,PRT_NO         ,UNIT_PRICE
+                            ,TXN_DATE       ,TXN_QTY
+                            ,DEPT_CODE      ,GIB_TYPE
+                            ,VENDOR_NAME    ,CURRENCY_CODE
+                            ,EXCH_RATE      ,NT_PRICE
+                            ,NT_AMOUNT      ,PASS_GIB
+                            ,PASS_FLAG      ,STAUTS
+                            ,RECORD_TYPE    ,CREATE_USER
+                            ,CREATE_DATE    ,MAINT_USER
+                            ,MAINT_DATE     ,APP_NO
+                            ,PRT_TYPE       ,RLS_DATE
+                            ,APP_CODE       ,APP_TYPE       
+                            ,PO_NUM         ,BOND_NO)
+		             values(     a.ROW_ID
+                            ,a.TXN_ID         ,a.RCV_NO
+                            ,a.RCV_LINE       ,a.TXN_CODE
+                            ,a.PRT_NO         ,a.UNIT_PRICE
+                            ,a.TXN_DATE       ,a.TXN_QTY
+                            ,a.DEPT_CODE      ,a.GIB_TYPE
+                            ,a.VENDOR_NAME    ,a.CURRENCY_CODE
+                            ,a.EXCH_RATE      ,a.NT_PRICE
+                            ,a.NT_AMOUNT      ,a.PASS_GIB
+                            ,'N'              ,a.STAUTS
+                            ,'T'              ,user
+                            ,sysdate          ,user
+                            ,sysdate          ,A.APP_NO
+                            ,A.PRT_TYPE       ,A.TXN_DATE
+                            ,A.APP_CODE       ,'I'              
+                            ,A.PO_NUM         ,a.bond_no) ;
+							Oracle_Itfc.UPDATE_PASS_RCV_FLAG(a.txn_id,'Y');
+		End;
+		if mod(v_cnt,commit_cnt)=0 then
+		   DBMS_STANDARD.COMMIT;
+		end if;
+	end loop;
+	DBMS_STANDARD.COMMIT;
+  End;
+  ---=================================================================================
+  Procedure Imp_Ship(a_beg  date ,a_end date) is
+     Cursor R_Ship  is
+       select ORG_ID  ,
+       ID                  ,
+       PACKING_NO           ,
+       SO_NO                 ,
+       PACKING_LINE           ,
+       TR_TYPE                ,
+       TR_CODE                ,
+       ORDER_ITEM             ,
+       DECODE(B.UOM_RATE,NULL,UNIT_PRICE,0,UNIT_PRICE,1,UNIT_PRICE,UNIT_PRICE/B.UOM_RATE) UNIT_PRICE             ,
+       CURR_VAL               ,
+       SUB_LOT                ,
+       SHIPMENT_DATE          ,
+       SEQ                    ,
+       DECODE(B.UOM_RATE,NULL,SHIP_QTY,0,SHIP_QTY,1,SHIP_QTY,SHIP_QTY*UOM_RATE) SHIP_QTY               ,
+       B.BND_CTRL BND_FLAG    ,
+       CUST_NO                ,
+       SHIPTO_CUSTOMER_ID,
+       LINE_SHIP_TO       ,
+       LOCATION            ,
+       PASS_RLS             ,
+       PASS_GIB              ,
+       PASS_WC               ,
+       CONVERSION_RATE       ,
+	     BOND_NO
+	    ,A.APP_NO
+	    ,A.APP_CODE
+       from GIB_SHIPMENT_V@ORA a,bnd_prtmst b
+       where trunc(SHIPMENT_DATE) between trunc(a_beg)
+	                             and trunc(a_end)
+	     and a.order_item = b.prt_no
+	     and (b.bnd_ctrl = 'Y' or b.bg_group_prt is not null)
+	     and PASS_GIB='N';
+    v_cnt number:=0;
+    V_X_OUT  NUMBER;
+    V_BND_TRAN_TYPE_CODE   BND_TRAN_TYPE.CODE%TYPE;
+    V_DESC     BND_CUSTS.NAME%TYPE;
+    V_PARA_VALUE  BND_PARAMETER.VALUE%TYPE;
+  Begin
+  	
+  	/*V_PARA_VALUE :=BND_LOOKUP.PARA(3003,0);
+  	
+  	IF NVL(V_PARA_VALUE,'N') = 'Y' THEN
+  		 IMP_INTERFACE.IMP_BON102(a_beg ,a_end);
+  	END IF;*/
+  	
+    for a in R_Ship Loop
+	    v_cnt := v_cnt+1;
+      BEGIN
+    	  SELECT DECODE(MAX(EXPORT_TYPE),'I','SI','SF'),MAX(NAME) INTO V_BND_TRAN_TYPE_CODE,V_DESC FROM BND_CUSTS
+          WHERE HEAD_CUSTS_CODE =  LTRIM(RTRIM(A.SHIPTO_CUSTOMER_ID))
+            AND CODE    = LTRIM(RTRIM(A.LINE_SHIP_TO));
+      EXCEPTION WHEN OTHERS THEN NULL;
+      END;
+
+	   	V_X_OUT := TO_NUMBER(NULL);
+	   	
+	    Begin
+		   insert into
+		         BND_SHIP_TXN(ORG_ID       ,ID
+                            ,PACKING_NO   ,SO_NO
+                            ,PACKING_LINE ,TR_TYPE
+                            ,TR_CODE      ,ORDER_ITEM
+                            ,UNIT_PRICE   ,CURR_VAL
+                            ,SUB_LOT      ,SHIPMENT_DATE
+                            ,SEQ          ,SHIP_QTY
+                            ,BND_FLAG
+                            ,CUST_NO
+                            ,SHIPTO_CUSTOMER_ID,LINE_SHIP_TO
+                            ,LOCATION     ,PASS_RLS
+                            ,PASS_GIB     ,PASS_WC
+							              ,RECORD_TYPE  ,CREATE_USER
+						              	,CREATE_DATE  ,MAINT_USER
+						              	,MAINT_DATE   ,PASS_FLAG
+						              	,EXCH_RATE    ,X_OUT
+						              	,NT_PRICE     ,NT_AMOUNT
+									        	,BOND_NO      ,APP_CODE
+									        	,APP_NO       ,RLS_DATE  
+									        	,APP_TYPE )
+		             values( a.ORG_ID       ,a.ID
+                            ,a.PACKING_NO   ,a.SO_NO
+                            ,a.PACKING_LINE ,a.TR_TYPE
+                            ,NVL(V_BND_TRAN_TYPE_CODE,a.TR_CODE)      ,a.ORDER_ITEM
+                            ,a.UNIT_PRICE   ,a.CURR_VAL
+                            ,a.SUB_LOT      ,a.SHIPMENT_DATE
+                            ,a.SEQ          ,a.SHIP_QTY
+                            ,a.BND_FLAG
+                            ,a.CUST_NO
+                            ,a.SHIPTO_CUSTOMER_ID,NVL(a.LINE_SHIP_TO,A.SHIPTO_CUSTOMER_ID)
+                            ,NVL(a.LOCATION,V_DESC)     ,a.PASS_RLS
+                            ,a.PASS_GIB     ,a.PASS_WC
+                            ,'T'            ,user
+                            ,sysdate        ,user
+                            ,sysdate        ,'N'
+                            ,A.CONVERSION_RATE,V_X_OUT,
+                             NVL(A.CONVERSION_RATE,0)*NVL(A.UNIT_PRICE,0),NVL(A.CONVERSION_RATE,0)*NVL(A.UNIT_PRICE,0)*NVL(A.SHIP_QTY,0)
+						              	,a.bond_no      ,A.APP_CODE
+						              	,A.APP_NO       ,a.SHIPMENT_DATE
+						              	,'O') ;
+							Oracle_Itfc.UPDATE_PASS_FG_FLAG(a.id,'Y');
+	    End;
+		if mod(v_cnt,commit_cnt)=0 then
+		   DBMS_STANDARD.COMMIT;
+		end if;
+	end loop;
+	DBMS_STANDARD.COMMIT;
+  End;
+  ---=========================================
+  Procedure Imp_Distribution(a_beg  date ,a_end date) is
+     Cursor R_Ship  is
+       select ORG_ID  ,
+       ID                  ,
+       PACKING_NO           ,
+       SO_NO                 ,
+       PACKING_LINE           ,
+       TR_TYPE                ,
+       TR_CODE                ,
+       ORDER_ITEM             ,
+       UNIT_PRICE             ,
+       CURR_VAL               ,
+       SUB_LOT                ,
+       SHIPMENT_DATE          ,
+       SEQ                    ,
+       SHIP_QTY               ,
+       BND_FLAG               ,
+       CUST_NO                ,
+       SHIPTO_CUSTOMER_ID,
+       LINE_SHIP_TO       ,
+       LOCATION            ,
+       PASS_RLS             ,
+       PASS_GIB              ,
+       PASS_WC,
+       CONVERSION_RATE
+       from GIB_SHIPMENT1_V@ORA
+       where trunc(SHIPMENT_DATE) between trunc(a_beg)
+	                             and trunc(a_end)
+	     and PASS_WC='N'
+	      AND ORDER_ITEM IN (SELECT PRT_NO FROM BND_PRTMST
+          WHERE BND_PRTMST.PRT_NO = ORDER_ITEM)
+            AND (SHIPTO_CUSTOMER_ID,LOCATION ) IN (SELECT HEAD_CUSTS_CODE,NAME FROM BND_CUSTS
+                                           WHERE NVL(SHIP_CENTER_FLAG,'N') = 'Y');
+    v_cnt number:=0;
+	v_d2   varchar2(30);
+	v_d3   varchar2(30);
+	CURSOR C_IMPORT_ACCOUNT IS
+      SELECT 'I' V_TYPE FROM DUAL
+      UNION ALL
+      SELECT 'O' V_TYPE FROM BND_PARAMETER
+        WHERE ID = 1133
+         AND VALUE = 'IMPORT';
+  Begin
+    for a in R_Ship Loop
+	    v_cnt := v_cnt+1;
+		v_d2 :=Get_Slip_No('D2',sysdate,'Y');
+		v_d3 :=Get_Slip_No('D3',sysdate,'Y');
+		FOR T1 IN C_IMPORT_ACCOUNT LOOP
+		Begin
+		   insert into
+		    BND_DIS_TEMP(TXN_ID                    ,                        ORG_ID ,
+                        SO_NO                  ,                        CUST_NO                ,
+                        SHIPMENT_DATE          ,                        SHIP_QTY               ,
+                        ORDER_ITEM             ,                        PROD_CODE              ,
+                        TRAN_CODE              ,                        PACKING_NO             ,
+                        PACKING_LINE           ,                        SHIP_TXN_ID            ,
+                        SHIP_TO                ,                        UNIT_PRICE             ,
+                        APPLICATION_NO_TEMP    ,                        APPLICATION_NO_WH      ,
+                        SHIPPING_CENTER_CODE   ,                        NET_WEIGHT             ,
+                        GROSS_WEIGHT           ,                        CUST_LOT               ,
+                        MAINT_DATE             ,                        MAINT_USER             ,
+                        CREATE_DATE            ,                        CREATE_USER            ,
+                        RECORD_TYPE            ,                        TRAN_FLAG,
+                        SHIP_TO_DESC,
+                        CONVERSION_RATE,
+                        CURR_CODE ,
+                        ORG_UNIT_PRICE,
+                        ORG_DIS_AMT,
+                        DIS_AMT,                                       TRAN_TYPE)
+		             values(BND_DIS_ITFC_SEQ.NEXTVAL,                      a.ORG_ID ,
+                        a.SO_NO                  ,                        a.CUST_NO                ,
+                        a.SHIPMENT_DATE          ,                        a.SHIP_QTY               ,
+                        a.ORDER_ITEM             ,                        a.ORDER_ITEM              ,
+                        NVL(T1.V_TYPE,a.TR_TYPE)              ,                        a.PACKING_NO             ,
+                        a.PACKING_LINE           ,                        a.ID            ,
+                        a.LINE_SHIP_TO            ,                 a.UNIT_PRICE*NVL(A.CONVERSION_RATE,1),
+                        DECODE(T1.V_TYPE,'I',v_D2,'O',V_D3)    ,             DECODE(T1.V_TYPE,'I',v_D3,'O',V_D2)      ,
+                        '1'  ,                        0            ,
+                        0          ,                        a.Sub_LOT               ,
+                        sysdate             ,                        user             ,
+                        sysdate            ,                        user            ,
+                        'T'                , 'N',
+                        A.LOCATION,
+                        A.CONVERSION_RATE,
+                        A.CURR_VAL,
+                        A.UNIT_PRICE,
+                         a.UNIT_PRICE*A.SHIP_QTY,
+                        ROUND(A.UNIT_PRICE*A.SHIP_QTY*NVL(A.CONVERSION_RATE,1)),'SF');
+            IF T1.V_TYPE = 'I' THEN
+							Oracle_Itfc.UPDATE_PASS_WH_FLAG(a.id,'Y');
+						END IF;
+	   	End;
+		END LOOP;
+		if mod(v_cnt,commit_cnt)=0 then
+		   DBMS_STANDARD.COMMIT;
+		end if;
+	end loop;
+	DBMS_STANDARD.COMMIT;
+  End;
+  --===========================================
+    Procedure RMA_Distribution(a_beg  date ,a_end date) is
+     Cursor R_Ship  is
+       select ORG_ID  ,
+       ID                  ,
+       PACKING_NO           ,
+       SO_NO                 ,
+       PACKING_LINE           ,
+       TR_TYPE                ,
+       TR_CODE                ,
+       ORDER_ITEM             ,
+       UNIT_PRICE             ,
+       CURR_VAL               ,
+       SUB_LOT                ,
+       SHIPMENT_DATE          ,
+       SEQ                    ,
+       SHIP_QTY               ,
+       BND_FLAG               ,
+       CUST_NO                ,
+       SHIPTO_CUSTOMER_ID,
+       LINE_SHIP_TO       ,
+       LOCATION            ,
+       PASS_GIB              ,
+       PASS_WC,
+       CONVERSION_RATE
+       from GIB_DIS_RMA_VIEW
+       where trunc(SHIPMENT_DATE) between trunc(a_beg)
+	                             and trunc(a_end)
+	     and PASS_WC='N'
+	      AND ORDER_ITEM IN (SELECT PRT_NO FROM BND_PRTMST
+          WHERE BND_PRTMST.PRT_NO = ORDER_ITEM)
+            AND (SHIPTO_CUSTOMER_ID,LOCATION ) IN (SELECT HEAD_CUSTS_CODE,NAME FROM BND_CUSTS
+                                           WHERE NVL(SHIP_CENTER_FLAG,'N') = 'Y');
+    v_cnt number:=0;
+	v_d2   varchar2(30);
+	v_d3   varchar2(30);
+	CURSOR C_IMPORT_ACCOUNT IS
+      SELECT 'I' V_TYPE FROM DUAL
+      UNION ALL
+      SELECT 'O' V_TYPE FROM BND_PARAMETER
+        WHERE ID = 1134
+         AND VALUE = 'IMPORT';
+  Begin
+    for a in R_Ship Loop
+	    v_cnt := v_cnt+1;
+		v_d2 :=Get_Slip_No('D2',sysdate,'Y');
+		v_d3 :=Get_Slip_No('D3',sysdate,'Y');
+		FOR T1 IN C_IMPORT_ACCOUNT LOOP
+		Begin
+		   insert into
+		    BND_DIS_TEMP(TXN_ID                    ,                        ORG_ID ,
+                        SO_NO                  ,                        CUST_NO                ,
+                        SHIPMENT_DATE          ,                        SHIP_QTY               ,
+                        ORDER_ITEM             ,                        PROD_CODE              ,
+                        TRAN_CODE              ,                        PACKING_NO             ,
+                        PACKING_LINE           ,                        SHIP_TXN_ID            ,
+                        SHIP_TO                ,                        UNIT_PRICE             ,
+                        APPLICATION_NO_TEMP    ,                        APPLICATION_NO_WH      ,
+                        SHIPPING_CENTER_CODE   ,                        NET_WEIGHT             ,
+                        GROSS_WEIGHT           ,                        CUST_LOT               ,
+                        MAINT_DATE             ,                        MAINT_USER             ,
+                        CREATE_DATE            ,                        CREATE_USER            ,
+                        RECORD_TYPE            ,                        TRAN_FLAG,
+                        SHIP_TO_DESC,
+                        CONVERSION_RATE,
+                        CURR_CODE ,
+                        ORG_UNIT_PRICE,
+                        ORG_DIS_AMT,
+                        DIS_AMT,                                       TRAN_TYPE)
+		             values(BND_DIS_ITFC_SEQ.NEXTVAL,                      a.ORG_ID ,
+                        a.SO_NO                  ,                        a.CUST_NO                ,
+                        a.SHIPMENT_DATE          ,                        a.SHIP_QTY               ,
+                        a.ORDER_ITEM             ,                        a.ORDER_ITEM              ,
+                        NVL(T1.V_TYPE,a.TR_TYPE)              ,                        a.PACKING_NO             ,
+                        a.PACKING_LINE           ,                        a.ID            ,
+                        a.LINE_SHIP_TO            ,                 a.UNIT_PRICE*NVL(A.CONVERSION_RATE,1),
+                        DECODE(T1.V_TYPE,'I',v_D2,'O',V_D3)    ,             DECODE(T1.V_TYPE,'I',v_D3,'O',V_D2)      ,
+                        '1'  ,                        0            ,
+                        0          ,                        a.Sub_LOT               ,
+                        sysdate             ,                        user             ,
+                        sysdate            ,                        user            ,
+                        'T'                , 'N',
+                        A.LOCATION,
+                        A.CONVERSION_RATE,
+                        A.CURR_VAL,
+                        A.UNIT_PRICE,
+                         a.UNIT_PRICE*A.SHIP_QTY,
+                         A.UNIT_PRICE*A.SHIP_QTY*NVL(A.CONVERSION_RATE,1),'RM');
+            IF T1.V_TYPE = 'I' THEN
+							Oracle_Itfc.UPDATE_PASS_RMA_FLAG(a.id,'Y');
+						END IF;
+	   	End;
+		END LOOP;
+		if mod(v_cnt,commit_cnt)=0 then
+		   DBMS_STANDARD.COMMIT;
+		end if;
+	end loop;
+	DBMS_STANDARD.COMMIT;
+  End;
+  ---=========================================
+  Procedure Rev_Inv(a_beg  date ,a_end date) is
+    Cursor R_Inv is
+	  select Txn_Id
+	    from Bnd_Inv_Txn
+       where trunc(TXN_DATE) between trunc(a_beg)
+	                             and trunc(a_end)
+	     and Pass_Flag<> 'Y';
+  Begin
+	  For a in R_Inv Loop
+	      Oracle_Itfc.UPDATE_PASS_TXN_FLAG(a.txn_id,'N');
+	      delete bnd_inv_txn where txn_id = a.txn_id;
+	  End loop;
+	  DBMS_STANDARD.COMMIT;
+  End ;
+   ---=========================================
+  Procedure Rev_Rcv(a_beg  date ,a_end date) is
+    Cursor R_Rcv is
+	  select Txn_Id
+	    from Bnd_Rcv_Txn
+       where trunc(TXN_DATE) between trunc(a_beg)
+	                             and trunc(a_end)
+	     and Pass_Flag<> 'Y';
+  Begin
+	  For a in R_Rcv Loop
+	      Oracle_Itfc.UPDATE_PASS_RCV_FLAG(a.txn_id,'N');
+	      delete bnd_rcv_txn where txn_id = a.txn_id;
+	  End loop;
+	  DBMS_STANDARD.COMMIT;
+  End ;
+    ---=========================================
+  Procedure Rev_Ship(a_beg  date ,a_end date) is
+    Cursor R_Ship is
+	  select Id
+	    from Bnd_Ship_Txn
+       where trunc(SHIPMENT_DATE) between trunc(a_beg)
+	                             and trunc(a_end)
+	     and Pass_Flag<> 'Y';
+  Begin
+	  For a in R_Ship Loop
+	      Oracle_Itfc.UPDATE_PASS_FG_FLAG(a.id,'N');
+	      delete bnd_ship_txn where id = a.id;
+	  End loop;
+	  DBMS_STANDARD.COMMIT;
+  End ;
+    ---=========================================
+  Procedure Rev_Distribution(a_beg  date ,a_end date) is
+    Cursor R_Ship is
+	  select Ship_Txn_Id id
+	    from Bnd_Dis_Temp
+       where trunc(SHIPMENT_DATE) between trunc(a_beg)
+	                             and trunc(a_end)
+	     and Tran_Flag<> 'Y';
+  Begin
+	  For a in R_Ship Loop
+	      Oracle_Itfc.UPDATE_PASS_WH_FLAG(a.id,'N');
+	  End loop;
+	  DBMS_STANDARD.COMMIT;
+  End ;
+END;
+/
+
+CREATE OR REPLACE PACKAGE         Oracle_Itfc IS
+  /*標記已立黃卡或已銷黃卡       --包裝單號       --包裝項次*/
+  Procedure Update_Pass_Out_Flag(a_pk_no varchar2,a_pk_line number,a_flag varchar2);
+  /*標記已立成品月報            --包裝單號       --包裝項次*/
+  Procedure Update_Pass_Fg_Flag(a_id varchar2,a_flag varchar2);
+  /*標記已寫入發貨中心          --包裝單號       --包裝項次*/
+  Procedure Update_Pass_WH_Flag(a_id varchar2,a_flag varchar2);
+  /*標記一般進出存交易已立保稅*/
+  Procedure Update_Pass_Txn_flag(a_id    varchar2,a_flag varchar2);
+  /*標記收料交易已立保稅*/
+  Procedure Update_Pass_Rcv_flag(a_id    varchar2,a_flag varchar2);
+  /*標記出貨放行旗標*/
+  Procedure Update_Pass_rls_flag(a_pk_no    varchar2,a_flag varchar2);
+    /*標記一般退貨交易已入發貨中心*/
+  Procedure Update_Pass_RMA_flag(a_id    number,a_flag varchar2);
+END;
+/
+CREATE OR REPLACE PACKAGE BODY         Oracle_Itfc IS
+  /*標記已立黃卡或已銷黃卡*/
+  Procedure Update_Pass_Out_Flag(a_pk_no varchar2,a_pk_line number,a_flag varchar2) is
+  Begin
+            null;
+  End Update_Pass_Out_Flag;
+  ------------------------
+  /*標記已立成品出貨*/
+  Procedure Update_Pass_Fg_Flag(a_id varchar2,a_flag varchar2) is
+  Begin
+
+    /* Update WSH_DELIVERY_DETAILS@ORA set ATTRIBUTE14=a_flag
+      where DELIVERY_DETAIL_ID=a_id;*/
+    IF NVL(A_FLAG,'N') = 'Y' THEN
+    	 INSERT INTO GIB_SO_PICKING_LINE_DETAILS1@ORA(PICKING_LINE_DETAIL_ID ,PASS_GIB)
+    	    VALUES(A_ID,a_flag);
+    ELSE
+    	 DELETE GIB_SO_PICKING_LINE_DETAILS1@ORA
+    	    WHERE PICKING_LINE_DETAIL_ID = A_ID;
+    END IF;
+    	    
+      
+  End Update_Pass_Fg_Flag;
+  ------------------------
+  /*標記已寫入發貨中心*/
+  Procedure Update_Pass_WH_Flag(a_id varchar2,a_flag varchar2)is
+  Begin
+     Update WSH_DELIVERY_DETAILS@ORA set ATTRIBUTE13=a_flag
+      where DELIVERY_DETAIL_ID=a_id;
+  End Update_Pass_WH_Flag;
+---------------------------------------
+  /*標記一般進出存交易已立保稅*/
+  Procedure Update_Pass_Txn_flag(a_id    varchar2,a_flag varchar2) is
+  Begin
+    -- Update Mtl_Material_Transactions@ORA set Attribute2 = a_flag where Transaction_Id=a_id;
+    IF NVL(A_FLAG,'N') = 'Y' THEN
+    	 INSERT INTO GIB_MTL_MATERIAL_TRANSACTIONS(TRANSACTION_ID ,PASS_GIB)
+    	    VALUES(A_ID,a_flag);
+    ELSE
+    	 DELETE GIB_MTL_MATERIAL_TRANSACTIONS
+    	    WHERE TRANSACTION_ID = A_ID;
+    END IF;
+  End Update_Pass_Txn_flag;
+-------------------------------------
+  /*標記收料交易已立保稅*/
+  /*ATTRIBUTE2 改成 T.ATTRIBUTE14 (T.ATTRIBUTE2不能使用)*/
+  Procedure Update_Pass_Rcv_flag(a_id    varchar2,a_flag varchar2) is
+  Begin
+     --Update Rcv_Transactions@ORA set Attribute15 = a_flag where Transaction_Id=a_id;
+    IF NVL(A_FLAG,'N') = 'Y' THEN
+    	 INSERT INTO GIB_RCV_TRANSACTIONS@ORA(TRANSACTION_ID ,PASS_GIB)
+    	    VALUES(A_ID,a_flag);
+    ELSE
+    	 DELETE GIB_RCV_TRANSACTIONS@ORA
+    	    WHERE TRANSACTION_ID = A_ID;
+    END IF;
+  End Update_Pass_Rcv_flag;
+--------------------------------------
+  /*標記出貨放行旗標*/
+  Procedure Update_Pass_rls_flag(a_pk_no  in varchar2,a_flag varchar2) is
+  Begin
+     Update WSH_DELIVERY_DETAILS@ORA set ATTRIBUTE15=a_flag
+      where DELIVERY_DETAIL_ID in (Select DELIVERY_DETAIL_ID
+	                              from WSH_DELIVERY_ASSIGNMENTS@ORA wda,
+								       WSH_NEW_DELIVERIES@ORA wnd
+							     where wnd.DELIVERY_ID=wda.DELIVERY_ID
+								   and wnd.NAME=a_pk_no);
+  End;
+  -----------------------------------
+    Procedure Update_Pass_RMA_flag(a_id    number,a_flag varchar2) is
+  Begin
+     Update Mtl_Material_Transactions@ORA set Attribute3 = a_flag where Transaction_Id=a_id;
+  End Update_Pass_RMA_flag;
+END;
+/
+
+INSERT INTO SC_LOV ( P_PARAMETER, DESCRIPTION, MAXIMUM_SIZE, FORMAT_TYPE, TABLE_SCAMA, TABLE_NAME,
+DIS_FILED_NAME1, DIS_FILED_NAME2, PASS_FILED_NAME, V_WHERE_ORDER_CON, DIS_NAME1_SIZE,
+DIS_NAME2_SIZE, PARAM_TITLE, PARAM_TYPE, DIS_FILED_TYPE1,
+DIS_FILED_TYPE2 ) VALUES ( 
+'BND_YEAR_CARD_NUM$PARA01', '月報帳帳卡編號起始值設定', 200, 'V', 'MANAGER', NULL
+, NULL, NULL, '0', NULL, 200, NULL, '月報帳帳卡編號起始值設定', 'S', NULL, NULL);
+
+INSERT INTO SC_PARAMETER ( FUNID, FUN_NAME, P_SEQ, P_PARAMETER, DESCRIPTION, PROPT, DISPLAY_SIZE,
+DESCRIPTION_SIZE, TOKEN, DISPLAY_YEAR_OR_NO ) VALUES ( 
+380, 'GIB_FG_SC$', 5, 'BND_YEAR_CARD_NUM$PARA01', '月報帳帳卡編號起始值設定', '帳卡編號起始值'
+, 200, NULL, 'S_PAGE_NUM', 'Y'); 
+INSERT INTO SC_PARAMETER ( FUNID, FUN_NAME, P_SEQ, P_PARAMETER, DESCRIPTION, PROPT, DISPLAY_SIZE,
+DESCRIPTION_SIZE, TOKEN, DISPLAY_YEAR_OR_NO ) VALUES ( 
+227, 'GIB_FG', 5, 'BND_YEAR_CARD_NUM$PARA01', '月報帳帳卡編號起始值設定', '帳卡編號起始'
+, 200, NULL, 'S_PAGE_NUM', 'Y'); 
+
+INSERT INTO SC_PARAMETER ( FUNID, FUN_NAME, P_SEQ, P_PARAMETER, DESCRIPTION, PROPT, DISPLAY_SIZE,
+DESCRIPTION_SIZE, TOKEN, DISPLAY_YEAR_OR_NO ) VALUES ( 
+228, 'GIB_MTL', 6, 'BND_YEAR_CARD_NUM$PARA01', '月報帳帳卡編號起始值設定', '帳卡編號起始值'
+, 200, NULL, 'S_PAGE_NUM', 'Y'); 
+INSERT INTO SC_PARAMETER ( FUNID, FUN_NAME, P_SEQ, P_PARAMETER, DESCRIPTION, PROPT, DISPLAY_SIZE,
+DESCRIPTION_SIZE, TOKEN, DISPLAY_YEAR_OR_NO ) VALUES ( 
+379, 'GIB_MTL_SC$', 6, 'BND_YEAR_CARD_NUM$PARA01', '月報帳帳卡編號起始值設定', '帳卡編號起始值'
+, 200, NULL, 'S_PAGE_NUM', 'Y'); 
+
+----------------------
+CREATE INDEX BND_BOM_D_PRT ON BND_BOM_D(BG_PRT_NO,PRT_NO);
+CREATE INDEX BND_BOM_D_BGPRT ON BND_BOM_D(PRT_NO,BG_PRT_NO);
+
+-----------------------------------------------------------
+INSERT INTO SC_FUNS ( FUNID, FUN_NAME, FUN_TYPE, MEUN_TYPE, FUN_PARENT, DESCRIPTION, EFF_DATE,
+EXP_DATE, SYSID, ROLE, SEQ, REMARKS ) VALUES ( 
+SC_FUNS_SEQ.NEXTVAL, 'SC_AQUERY_LEVEL', 'F', 'E', 3, '查列層級維護作業', NULL, NULL, 3, NULL, NULL
+, NULL); 
+commit;
+ 
+
+BEGIN
+DBMS_SNAPSHOT.REFRESH('SC_ALL');
+END;
+/
+
+INSERT INTO SC_FUNS_VERSION ( VER_ID, FUN_NAME, SEGMENT1, SEGMENT2, VER_TYPE, ACTIVE_FLAG,
+RELEASE_DATE, RELEASE_NOTE, FILENAME, REMARK ) VALUES ( 
+SC_FUNS_VERSION_SEQ.NEXTVAL, 'SC_AQUERY_LEVEL', '07', '001', 'S', 'Y', NULL, NULL, NULL, NULL); 
+commit;
+
+INSERT INTO SC_USER_FUNS ( USERID, FUNID, PRIV_I, PRIV_U, PRIV_D, PRIV_Q, LOGIN_CNT, ROLE,
+SC_USER_TYPE, SC_USER_ROLE ) VALUES ( 
+NULL, SC_FUNS_SEQ.CURRVAL, 'Y', 'Y', 'Y', 'Y', 0, NULL, 0, 'SC001'); 
+commit;
+
+DECLARE
+  V_ID  NUMBER;
+BEGIN
+   SELECT ROLE_ID INTO V_ID FROM SC_ROLE_M
+      WHERE ROLE_ID_PARENT = (SELECT ROLE_ID FROM SC_ROLE_M
+                               WHERE ROLE_NAME = 'SC001'
+                                 AND ROLE_TYPE = 1);
+
+INSERT INTO SC_ROLE_M ( ROLE_ID, ROLE_NAME, ROLE_TYPE, ROLE_ID_PARENT, DESCRIPTION,
+SOURCE_FORM_TABLE, SOURCE_FROM_ID, SOURCE_FROM_ID1, SOURCE_FROM_ID2 ) VALUES ( 
+SC_ROLE_SEQ.NEXTVAL, 'SC_AQUERY_LEVEL', '1', V_ID, '查列層級維護作業', 'SC_USER_FUNS', SC_FUNS_SEQ.CURRVAL, 'SC001'
+, NULL); 
+END; 
+/
+
+COMMIT;
+
+
+INSERT INTO SC_LOV ( P_PARAMETER, DESCRIPTION, MAXIMUM_SIZE, FORMAT_TYPE, TABLE_SCAMA, TABLE_NAME,
+DIS_FILED_NAME1, DIS_FILED_NAME2, PASS_FILED_NAME, V_WHERE_ORDER_CON, DIS_NAME1_SIZE,
+DIS_NAME2_SIZE, PARAM_TITLE, PARAM_TYPE, DIS_FILED_TYPE1,
+DIS_FILED_TYPE2 ) VALUES ( 
+'GIB_CAL_REP_TITLE', '憑領用數除帳清冊表頭', 250, 'V', 'MANAGER', NULL, NULL, NULL
+, '憑領用數除帳清冊', NULL, 250, NULL, '憑領用數除帳清冊表頭', 'S', NULL, NULL); 
+commit;
+ 
+
+INSERT INTO SC_FUNS ( FUNID, FUN_NAME, FUN_TYPE, MEUN_TYPE, FUN_PARENT, DESCRIPTION, EFF_DATE,
+EXP_DATE, SYSID, ROLE, SEQ, REMARKS ) VALUES ( 
+SC_FUNS_SEQ.NEXTVAL, 'GIB_CAL_REP', 'R', 'E', 159, '憑領用數除帳清冊', NULL, NULL, 2, NULL, NULL, NULL); 
+
+BEGIN
+DBMS_SNAPSHOT.REFRESH('SC_ALL');
+END;
+/
+
+INSERT INTO SC_FUNS_VERSION ( VER_ID, FUN_NAME, SEGMENT1, SEGMENT2, VER_TYPE, ACTIVE_FLAG,
+RELEASE_DATE, RELEASE_NOTE, FILENAME, REMARK ) VALUES ( 
+SC_FUNS_VERSION_SEQ.NEXTVAL, 'GIB_CAL_REP', '07', '001', 'S', 'Y', NULL, NULL, NULL, NULL); 
+
+INSERT INTO SC_PARAMETER ( FUNID, FUN_NAME, P_SEQ, P_PARAMETER, DESCRIPTION, PROPT, DISPLAY_SIZE,
+DESCRIPTION_SIZE, TOKEN, DISPLAY_YEAR_OR_NO ) VALUES ( 
+SC_FUNS_SEQ.CURRVAL, 'GIB_CAL_REP', 2, 'GIB_FG_PERIOD_YEAR_PARA', NULL, '年度', 200, NULL, 'YEAR'
+, 'Y'); 
+INSERT INTO SC_PARAMETER ( FUNID, FUN_NAME, P_SEQ, P_PARAMETER, DESCRIPTION, PROPT, DISPLAY_SIZE,
+DESCRIPTION_SIZE, TOKEN, DISPLAY_YEAR_OR_NO ) VALUES ( 
+SC_FUNS_SEQ.CURRVAL, 'GIB_CAL_REP', 3, 'GIB_FG_PERIOD_PERIOD_PARA', NULL, '期別', 200, NULL, 'PERIOD'
+, 'Y'); 
+INSERT INTO SC_PARAMETER ( FUNID, FUN_NAME, P_SEQ, P_PARAMETER, DESCRIPTION, PROPT, DISPLAY_SIZE,
+DESCRIPTION_SIZE, TOKEN, DISPLAY_YEAR_OR_NO ) VALUES ( 
+SC_FUNS_SEQ.CURRVAL, 'GIB_CAL_REP', 4, 'GIB_PRTMST_PRT_NO_PAR01', NULL, '料號起', 250, NULL, 'S_PRT_NO'
+, 'Y'); 
+INSERT INTO SC_PARAMETER ( FUNID, FUN_NAME, P_SEQ, P_PARAMETER, DESCRIPTION, PROPT, DISPLAY_SIZE,
+DESCRIPTION_SIZE, TOKEN, DISPLAY_YEAR_OR_NO ) VALUES ( 
+SC_FUNS_SEQ.CURRVAL, 'GIB_CAL_REP', 5, 'GIB_PRTMST_PRT_NO_PAR01', NULL, '料號迄', 250, NULL, 'E_PRT_NO'
+, 'Y'); 
+INSERT INTO SC_PARAMETER ( FUNID, FUN_NAME, P_SEQ, P_PARAMETER, DESCRIPTION, PROPT, DISPLAY_SIZE,
+DESCRIPTION_SIZE, TOKEN, DISPLAY_YEAR_OR_NO ) VALUES ( 
+SC_FUNS_SEQ.CURRVAL, 'GIB_CAL_REP', 6, 'GIB_CAL_REP_TITLE', '憑領用數除帳清冊表頭', '報表表頭', 250
+, NULL, 'TITLE', 'Y'); 
+commit;
+
+INSERT INTO SC_USER_FUNS ( USERID, FUNID, PRIV_I, PRIV_U, PRIV_D, PRIV_Q, LOGIN_CNT, ROLE,
+SC_USER_TYPE, SC_USER_ROLE ) VALUES ( 
+NULL, 159, 'Y', 'Y', 'Y', 'Y', 0, NULL, 0, 'GIB_SC_MONTH'); 
+INSERT INTO SC_USER_FUNS ( USERID, FUNID, PRIV_I, PRIV_U, PRIV_D, PRIV_Q, LOGIN_CNT, ROLE,
+SC_USER_TYPE, SC_USER_ROLE ) VALUES ( 
+NULL, SC_FUNS_SEQ.CURRVAL, 'Y', 'Y', 'Y', 'Y', 0, NULL, 0, 'GIB_SC_MONTH'); 
+
+
+DECLARE
+  V_ID  NUMBER;
+BEGIN
+   SELECT ROLE_ID INTO V_ID FROM SC_ROLE_M
+      WHERE ROLE_ID_PARENT = (SELECT ROLE_ID FROM SC_ROLE_M
+                               WHERE ROLE_NAME = 'GIB_SC_MONTH'
+                                 AND ROLE_TYPE = 1);
+
+INSERT INTO SC_ROLE_M ( ROLE_ID, ROLE_NAME, ROLE_TYPE, ROLE_ID_PARENT, DESCRIPTION,
+SOURCE_FORM_TABLE, SOURCE_FROM_ID, SOURCE_FROM_ID1, SOURCE_FROM_ID2 ) VALUES ( 
+SC_ROLE_SEQ.NEXTVAL, 'GIB_CAL_REP', '1', V_ID, '憑領用數除帳清冊', 'SC_USER_FUNS',SC_FUNS_SEQ.CURRVAL, 'GIB_SC_MONTH'
+, NULL); 
+END;
+/
+
+COMMIT;
+
+INSERT INTO SC_FUNS ( FUNID, FUN_NAME, FUN_TYPE, MEUN_TYPE, FUN_PARENT, DESCRIPTION, EFF_DATE,
+EXP_DATE, SYSID, ROLE, SEQ, REMARKS ) VALUES ( 
+SC_FUNS_SEQ.NEXTVAL, 'SC_COPY', 'F', 'E', 3, '系統資料轉置作業', NULL, NULL, 3, NULL, NULL, NULL); 
+commit;
+
+BEGIN
+DBMS_SNAPSHOT.REFRESH('SC_ALL');
+END;
+/
+
+INSERT INTO SC_FUNS_VERSION ( VER_ID, FUN_NAME, SEGMENT1, SEGMENT2, VER_TYPE, ACTIVE_FLAG,
+RELEASE_DATE, RELEASE_NOTE, FILENAME, REMARK ) VALUES ( 
+SC_FUNS_VERSION_SEQ.NEXTVAL, 'SC_COPY', '07', '001', 'S', 'Y', NULL, NULL, NULL, NULL); 
+commit;
+
+INSERT INTO SC_USER_FUNS ( USERID, FUNID, PRIV_I, PRIV_U, PRIV_D, PRIV_Q, LOGIN_CNT, ROLE,
+SC_USER_TYPE, SC_USER_ROLE ) VALUES ( 
+NULL, SC_FUNS_SEQ.CURRVAL, 'Y', 'Y', 'Y', 'Y', 0, NULL, 0, 'SC001'); 
+commit;
+ 
+DECLARE
+  V_ID  NUMBER;
+BEGIN
+   SELECT ROLE_ID INTO V_ID FROM SC_ROLE_M
+      WHERE ROLE_ID_PARENT = (SELECT ROLE_ID FROM SC_ROLE_M
+                               WHERE ROLE_NAME = 'SC001'
+                                 AND ROLE_TYPE = 1);
+
+INSERT INTO SC_ROLE_M ( ROLE_ID, ROLE_NAME, ROLE_TYPE, ROLE_ID_PARENT, DESCRIPTION,
+SOURCE_FORM_TABLE, SOURCE_FROM_ID, SOURCE_FROM_ID1, SOURCE_FROM_ID2 ) VALUES ( 
+SC_ROLE_SEQ.NEXTVAL, 'SC_COPY', '1', V_ID, '系統資料轉置作業', 'SC_USER_FUNS', SC_FUNS_SEQ.CURRVAL, 'SC001', NULL); 
+commit;
+ 
+END;
+/
+
+COMMIT;

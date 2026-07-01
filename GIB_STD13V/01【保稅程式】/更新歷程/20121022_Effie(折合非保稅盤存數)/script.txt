@@ -1,0 +1,7 @@
+alter table bnd_phy_analysis add stk_all_qty  number;
+alter table bnd_phy_analysis add bnd_ctrl     varchar2(1);
+
+
+--bnd_clv 要改的地方
+---rma_calcute
+---year_stock_fgc

@@ -1,0 +1,16 @@
+-- Create table
+create table T_BMP
+(
+  BMP_ID   VARCHAR2(100),
+  BMP_FILE LONG RAW
+)
+tablespace USERS
+  pctfree 10
+  initrans 1
+  maxtrans 255
+  storage
+  (
+    initial 64K
+    minextents 1
+    maxextents unlimited
+  );

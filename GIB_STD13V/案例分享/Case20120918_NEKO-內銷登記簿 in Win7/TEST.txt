@@ -1,0 +1,42 @@
+
+原始 SCRIPT
+------------
+
+SELECT NVL(SUM(ROUND(NVL(BND_AMT,0))),0)
+  INTO :CURRENT_TAX_AMT -- 當期至補稅日之內銷預估總稅額
+  FROM BND_DOM_VIEW
+ WHERE PERIOD_ID=:P_ID
+   AND TRUNC(TAX_DATE)<=(SELECT MIN(SALES_DATE)
+                           FROM BND_DOMESTIC
+                          WHERE OVERDUE_TAX IS NOT NULL
+                            AND PERIOD_ID=:P_ID);
+
+=======================================================================
+
+修改方式
+---------
+
+DECLARE
+
+   V_MIN_SALES_DATE DATE; -- ADD in 2012.9.18 NEKO -- for Win7
+
+-- ADD in 2012.9.18 NEKO -- for Win7 -- START --
+
+BEGIN
+
+   SELECT MIN(SALES_DATE)
+     INTO V_MIN_SALES_DATE
+     FROM BND_DOMESTIC
+    WHERE OVERDUE_TAX IS NOT NULL
+      AND PERIOD_ID=:P_ID;
+
+   SELECT NVL(SUM(ROUND(NVL(BND_AMT,0))),0)
+     INTO :CURRENT_TAX_AMT -- 當期至補稅日之內銷預估總稅額
+     FROM BND_DOM_VIEW
+    WHERE PERIOD_ID=:P_ID
+      AND TRUNC(TAX_DATE)<=V_MIN_SALES_DATE;
+
+EXCEPTION WHEN OTHERS THEN :CURRENT_TAX_AMT:=0;
+END;
+
+-- ADD in 2012.9.18 NEKO -- for Win7 -- END --

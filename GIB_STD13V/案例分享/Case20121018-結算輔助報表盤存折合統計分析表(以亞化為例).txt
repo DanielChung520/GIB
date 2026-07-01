@@ -1,0 +1,92 @@
+--Q_1
+select b.prt_no group_prt_raw,a.prt_no,sum(qty_requ)qty_requ,a.stk_no,
+       a.stk_qty,b.exp_qty,c.app_date,c.app_no,stk_type
+  from bnd_stock a,bnd_stock_fgc b,bnd_bom_app c
+ where a.phy_no = :v_phy_no
+   and a.id = b.stk_id
+   --and stk_type = :v_stk_type --Remark By Kyle 20121018
+   &v_where 
+   --and a.prt_no like nvl(:v_group,'%') --Remark By Kyle 20121018 
+   --and b.prt_no like nvl(:v_group,'%') --Add By Kyle 20121018
+   and a.prt_type in ('FG','SF')
+and a.app_id=c.app_id
+  group by b.prt_no,a.prt_no,a.stk_no,a.stk_qty,b.exp_qty,c.app_no,app_date,c.app_no,stk_type
+order by prt_no
+
+--
+FUNCTION Afterpform RETURN BOOLEAN IS
+  v_Phy_Year VARCHAR2(120); -- Add By Kyle20120917
+  v_Kind     VARCHAR2(120); -- Add By Kyle20121018
+  v_Prt_Type VARCHAR2(120); -- Add By Kyle20121018    
+BEGIN
+  Std_Param;
+  --BEGIN Add By Kyle20120917
+  BEGIN
+    SELECT p.Year INTO v_Phy_Year FROM Bnd_Phy p WHERE p.No = :v_Phy_No;
+  EXCEPTION
+    WHEN OTHERS THEN
+      v_Phy_Year := :v_Phy_No || '盤點參數不存在!!';
+  END;
+  --END Add By Kyle20120917  
+  --BEGIN Add By Kyle 20121018
+  BEGIN
+    SELECT decode(Stk_Type
+                 ,'1','盤存'
+                 ,'%','盤存'
+                 ,Stk_Desc)
+      INTO v_Kind
+      FROM Gib_Stk_Type_View
+     WHERE Stk_Type = :v_Stk_Type;
+    IF Nvl(:v_Stk_Type, '%') = '%' THEN
+      v_Kind := '盤存';
+    ELSE
+      :v_Where := ' and Stk_Type = ' || :v_Stk_Type;
+    END IF;
+  EXCEPTION
+    WHEN OTHERS THEN
+      v_Kind   := '盤存';
+      :v_Where := '';
+  END;
+  BEGIN
+    SELECT Prt_Desc
+      INTO v_Prt_Type
+      FROM Bnd_Prt_Type
+     WHERE Prt_Type = :Prt_Type;
+    IF Nvl(:Prt_Type, '%') = '%' THEN
+      v_Prt_Type := '成品(半成品)';
+    ELSE
+      :v_Where := :v_Where || ' and A.prt_type = ''' || :Prt_Type || ''' ';
+    END IF;
+  EXCEPTION
+    WHEN OTHERS THEN
+      v_Prt_Type   := '成品(半成品)';
+      :v_Where := :v_Where || '';
+  END;
+  :Title := v_Phy_Year || '年度' || v_Kind || v_Prt_Type || '折合原料統計分析表';
+  --END Add By Kyle 20121018
+  --   :title := to_char(:no)||'年年度盤存折合原料使用分析表';
+  /*
+  --Begin Remark By Kyle 20121018
+    IF :v_Stk_Type = '1' AND :Prt_Type = 'FG' THEN
+      :v_Where := :v_Where || ' and A.prt_type = ' || Chr(39) || 'FG' ||
+                  Chr(39);
+      :Title   := v_Phy_Year || '年度盤存成品折合原料分析表';
+    ELSIF :v_Stk_Type = '1' AND :Prt_Type = 'SF' THEN
+      :v_Where := 'and A.prt_type = ' || Chr(39) || 'SF' || Chr(39);
+      :Title   := v_Phy_Year || '年度盤存半成品折合原料分析表';
+    ELSIF :v_Stk_Type = '2' AND :Prt_Type = 'SF' THEN
+      :v_Where := 'and A.prt_type = ' || Chr(39) || 'SF' || Chr(39);
+      :Title   := v_Phy_Year || '年度生產線半成品折合原料分析表';
+    ELSIF :v_Stk_Type = '2' AND :Prt_Type = 'FG' THEN
+      :v_Where := 'and A.prt_type in (' || Chr(39) || 'SF' || Chr(39) || ',' ||
+                  Chr(39) || 'FG' || Chr(39) || ')';
+      :Title   := v_Phy_Year || '年度生產線成品折合原料分析表';
+    END IF;
+  --End Remark By Kyle 20121018
+  */
+
+  RETURN(TRUE);
+EXCEPTION
+  WHEN OTHERS THEN
+    NULL;
+END;

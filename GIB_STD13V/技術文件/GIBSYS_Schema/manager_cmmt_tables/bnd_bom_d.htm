@@ -1,0 +1,375 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html">
+<META NAME="Generator" CONTENT="TOAD">
+<LINK REL="stylesheet" TYPE="text/css" HREF="../manager_cmmt.css">
+<TITLE>Table BND_BOM_D in MANAGER_CMMT@GIB11G</TITLE>
+</HEAD>
+<BODY>
+<A HREF="../manager_cmmt.htm">Schema Index</A>
+<A NAME="Top"></A>
+<P>&nbsp;</P>
+<CENTER>
+<H1>Table BND_BOM_D in MANAGER_CMMT@GIB11G</H1>
+</CENTER>
+<A HREF="../manager_cmmt_tables1.htm">Tables</A>
+<CENTER>
+<TABLE BORDER CELLSPACING=1 CELLPADDING=2>
+<CAPTION><i>BOM_DETAIL</i></CAPTION>
+<TR>
+        <TH>Col #</TH>
+        <TH>Column Name</TH>
+        <TH>Data Type</TH>
+        <TH>Not Null?</TH>
+        <TH>Comments</TH>
+</TR>
+<TR>
+<TD class="rtr">1</TD>
+<TD><B>BG_PRT_NO</B><SUB>1</SUB></TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>Y</TD>
+<TD>父鍵料號</TD>
+</TR>
+<TR>
+<TD class="rtb">2</TD>
+<TD><B>LINE</B><SUB>2</SUB></TD>
+<TD nowrap>NUMBER</TD>
+<TD>Y</TD>
+<TD>項次</TD>
+</TR>
+<TR>
+<TD class="rtr">3</TD>
+<TD>PRT_NO</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>Y</TD>
+<TD>子鍵料號</TD>
+</TR>
+<TR>
+<TD class="rt">4</TD>
+<TD>ORDER_LINE</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>使用者自建項次</TD>
+</TR>
+<TR>
+<TD class="rt">5</TD>
+<TD>SEQ</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>站序</TD>
+</TR>
+<TR>
+<TD class="rt">6</TD>
+<TD>QTY_PER</TD>
+<TD nowrap>NUMBER</TD>
+<TD>Y</TD>
+<TD>實用數量</TD>
+</TR>
+<TR>
+<TD class="rt">7</TD>
+<TD>QTY_LOSS</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>損耗數量</TD>
+</TR>
+<TR>
+<TD class="rt">8</TD>
+<TD>BEG_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>有效起始日期</TD>
+</TR>
+<TR>
+<TD class="rt">9</TD>
+<TD>END_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>失效日期</TD>
+</TR>
+<TR>
+<TD class="rt">10</TD>
+<TD>BND_CTRL</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>保稅否</TD>
+</TR>
+<TR>
+<TD class="rt">11</TD>
+<TD>OUT_FLAG</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>擇一使用(Y/N)</TD>
+</TR>
+<TR>
+<TD class="rt">12</TD>
+<TD>FLAG1</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>FLAG1</TD>
+</TR>
+<TR>
+<TD class="rt">13</TD>
+<TD>FLAG2</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>FLAG2</TD>
+</TR>
+<TR>
+<TD class="rt">14</TD>
+<TD>FLAG3</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>FLAG3</TD>
+</TR>
+<TR>
+<TD class="rt">15</TD>
+<TD>FLAG4</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>FLAG4</TD>
+</TR>
+<TR>
+<TD class="rt">16</TD>
+<TD>FLAG5</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>FLAG5</TD>
+</TR>
+<TR>
+<TD class="rt">17</TD>
+<TD>NOTE1</TD>
+<TD nowrap>VARCHAR2(200 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>NOTE1</TD>
+</TR>
+<TR>
+<TD class="rt">18</TD>
+<TD>NOTE2</TD>
+<TD nowrap>VARCHAR2(200 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>NOTE2</TD>
+</TR>
+<TR>
+<TD class="rt">19</TD>
+<TD>NOTE3</TD>
+<TD nowrap>VARCHAR2(200 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>NOTE3</TD>
+</TR>
+<TR>
+<TD class="rt">20</TD>
+<TD>NOTE4</TD>
+<TD nowrap>VARCHAR2(200 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>NOTE4</TD>
+</TR>
+<TR>
+<TD class="rt">21</TD>
+<TD>NOTE5</TD>
+<TD nowrap>VARCHAR2(200 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>NOTE5</TD>
+</TR>
+<TR>
+<TD class="rt">22</TD>
+<TD>CREATE_USER</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>CREATE_USER</TD>
+</TR>
+<TR>
+<TD class="rt">23</TD>
+<TD>CREATE_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>CREATE_DATE</TD>
+</TR>
+<TR>
+<TD class="rt">24</TD>
+<TD>MAINT_USER</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>MAINT_USER</TD>
+</TR>
+<TR>
+<TD class="rt">25</TD>
+<TD>MAINT_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>MAINT_DATE</TD>
+</TR>
+<TR>
+<TD class="rt">26</TD>
+<TD>APP_ID</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>APP_ID</TD>
+</TR>
+<TR>
+<TD class="rt">27</TD>
+<TD>LAST_UPDATE_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>最後更新日期</TD>
+</TR>
+<TR>
+<TD class="rt">28</TD>
+<TD>CHANGE_TYPE</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>資料狀態</TD>
+</TR>
+<TR>
+<TD class="rt">29</TD>
+<TD>USER_FLAG</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>資料是否為自設項目</TD>
+</TR>
+<TR>
+<TD class="rt">30</TD>
+<TD>HISTORY_ID</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>序號</TD>
+</TR>
+<TR>
+<TD class="rt">31</TD>
+<TD>USER_KEYIN</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>使用者自設項目(Y/N)</TD>
+</TR>
+<TR>
+<TD class="rt">32</TD>
+<TD>EFFECTIVITY_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>ORACLE EFFECTIVITY_DATE</TD>
+</TR>
+<TR>
+<TD class="rt">33</TD>
+<TD>DISABLE_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>ORACLE DISABLE_dATE</TD>
+</TR>
+<TR>
+<TD class="rt">34</TD>
+<TD>CHANGE_NOTICE</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>ORACLE CHANGE_NTOICE</TD>
+</TR>
+<TR>
+<TD class="rt">35</TD>
+<TD>ECO</TD>
+<TD nowrap>VARCHAR2(255 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>ORACLE ECO</TD>
+</TR>
+<TR>
+<TD class="rt">36</TD>
+<TD>SUB_YES_NO</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>ORACLE SUB_YS_NO</TD>
+</TR>
+<TR>
+<TD class="rt">37</TD>
+<TD>COM_SEQ_ID</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>ORACLE COM_SEQ_ID</TD>
+</TR>
+<TR>
+<TD class="rt">38</TD>
+<TD>OLD_COM_SEQ_ID</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>ORACLE OLD_COM_SEQ_ID</TD>
+</TR>
+<TR>
+<TD class="rt">39</TD>
+<TD>BILL_SEQUENCE_ID</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>ORACLE BILL_SEQUENCE_ID</TD>
+</TR>
+<TR>
+<TD class="rt">40</TD>
+<TD>COMPONENT_SEQUENCE_ID</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>ORACLE COMPONCENT_SEQUENCE_ID</TD>
+</TR>
+<TR>
+<TD class="rt">41</TD>
+<TD>ORACLE_CHANGE_TYPE</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>ORACLE CHANGE_TYPE</TD>
+</TR>
+<TR>
+<TD class="rt">42</TD>
+<TD>REMARK</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>remark</TD>
+</TR>
+<TR>
+<TD class="rt">43</TD>
+<TD>DEL_FLAG</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>刪除旗標</TD>
+</TR>
+<TR>
+<TD class="rt">44</TD>
+<TD>END_APP_ID</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>失效申請id</TD>
+</TR>
+<TR>
+<TD class="rt">45</TD>
+<TD>INTERFACE_ID</TD>
+<TD nowrap>VARCHAR2(100 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>前端系統BOM id</TD>
+</TR>
+<TR>
+<TD class="rt">46</TD>
+<TD>APP_USER</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>生效作業何人執行</TD>
+</TR>
+<TR>
+<TD class="rt">47</TD>
+<TD>APP_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>生效日何日執行</TD>
+</TR>
+<TR>
+<TD class="rt">48</TD>
+<TD>END_APP_USER</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>失效作業何人執行</TD>
+</TR>
+<TR>
+<TD class="rt">49</TD>
+<TD>END_APP_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>失效日何日執行</TD>
+</TR>
+</TABLE>
+</CENTER>
+
+<p align="center"><i>--------- BND_BOM_D is not partitioned. ---------</i></p>
+</BODY>
+</HTML>

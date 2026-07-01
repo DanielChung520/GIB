@@ -1,0 +1,261 @@
+
+Connected to: Oracle Database 11g Express Edition Release 11.2.0.2.0 - Production
+
+Export file created by EXPORT:V11.02.00 via conventional path
+import done in ZHT16MSWIN950 character set and AL16UTF16 NCHAR character set
+import server uses ZHT16BIG5 character set (possible charset conversion)
+. importing ORAUSER_STD14V's objects into ORAUSER_STD14V
+. . importing table         "OE_ORDER_HEADERS_ALL"          0 rows imported
+. . importing table           "OE_ORDER_LINES_ALL"          0 rows imported
+. . importing table                 "ORA_BOM_ITFC"          0 rows imported
+. . importing table            "ORA_CUSTOMER_ITFC"          0 rows imported
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT ALTER ON "ORA_CUSTOMER_ITFC" TO "MANAGER_EB""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_EB' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT DELETE ON "ORA_CUSTOMER_ITFC" TO "MANAGER_EB""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_EB' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT INDEX ON "ORA_CUSTOMER_ITFC" TO "MANAGER_EB""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_EB' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT INSERT ON "ORA_CUSTOMER_ITFC" TO "MANAGER_EB""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_EB' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT SELECT ON "ORA_CUSTOMER_ITFC" TO "MANAGER_EB""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_EB' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT UPDATE ON "ORA_CUSTOMER_ITFC" TO "MANAGER_EB""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_EB' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT REFERENCES ON "ORA_CUSTOMER_ITFC" TO "MANAGER_EB""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_EB' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT ON COMMIT REFRESH ON "ORA_CUSTOMER_ITFC" TO "MANAGER_EB""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_EB' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT QUERY REWRITE ON "ORA_CUSTOMER_ITFC" TO "MANAGER_EB""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_EB' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT DEBUG ON "ORA_CUSTOMER_ITFC" TO "MANAGER_EB""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_EB' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT FLASHBACK ON "ORA_CUSTOMER_ITFC" TO "MANAGER_EB""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_EB' does not exist
+. . importing table                "ORA_ITEM_ITFC"          0 rows imported
+. . importing table                "ORA_MACH_ITFC"          0 rows imported
+. . importing table        "ORA_MACH_ITFC_HISTORY"          0 rows imported
+. . importing table                 "ORA_PHY_ITFC"          0 rows imported
+. . importing table                 "ORA_SCR_ITFC"          0 rows imported
+. . importing table                 "ORA_TXN_ITFC"          0 rows imported
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT ALTER ON "ORA_TXN_ITFC" TO "MANAGER_EB""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_EB' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT DELETE ON "ORA_TXN_ITFC" TO "MANAGER_EB""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_EB' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT INDEX ON "ORA_TXN_ITFC" TO "MANAGER_EB""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_EB' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT INSERT ON "ORA_TXN_ITFC" TO "MANAGER_EB""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_EB' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT SELECT ON "ORA_TXN_ITFC" TO "MANAGER_EB""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_EB' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT UPDATE ON "ORA_TXN_ITFC" TO "MANAGER_EB""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_EB' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT REFERENCES ON "ORA_TXN_ITFC" TO "MANAGER_EB""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_EB' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT ON COMMIT REFRESH ON "ORA_TXN_ITFC" TO "MANAGER_EB""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_EB' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT QUERY REWRITE ON "ORA_TXN_ITFC" TO "MANAGER_EB""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_EB' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT DEBUG ON "ORA_TXN_ITFC" TO "MANAGER_EB""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_EB' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT FLASHBACK ON "ORA_TXN_ITFC" TO "MANAGER_EB""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_EB' does not exist
+. . importing table              "ORA_VENDOR_ITFC"          0 rows imported
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT ALTER ON "ORA_VENDOR_ITFC" TO "MANAGER_EB""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_EB' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT DELETE ON "ORA_VENDOR_ITFC" TO "MANAGER_EB""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_EB' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT INDEX ON "ORA_VENDOR_ITFC" TO "MANAGER_EB""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_EB' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT INSERT ON "ORA_VENDOR_ITFC" TO "MANAGER_EB""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_EB' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT SELECT ON "ORA_VENDOR_ITFC" TO "MANAGER_EB""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_EB' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT UPDATE ON "ORA_VENDOR_ITFC" TO "MANAGER_EB""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_EB' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT REFERENCES ON "ORA_VENDOR_ITFC" TO "MANAGER_EB""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_EB' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT ON COMMIT REFRESH ON "ORA_VENDOR_ITFC" TO "MANAGER_EB""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_EB' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT QUERY REWRITE ON "ORA_VENDOR_ITFC" TO "MANAGER_EB""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_EB' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT DEBUG ON "ORA_VENDOR_ITFC" TO "MANAGER_EB""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_EB' does not exist
+IMP-00017: following statement failed with ORACLE error 1917:
+ "GRANT FLASHBACK ON "ORA_VENDOR_ITFC" TO "MANAGER_EB""
+IMP-00003: ORACLE error 1917 encountered
+ORA-01917: user or role 'MANAGER_EB' does not exist
+. . importing table                     "PHY_TEMP"          0 rows imported
+. . importing table                   "QOH_FLOW_M"          0 rows imported
+. . importing table             "RCV_TRANSACTIONS"          0 rows imported
+. . importing table                  "UP_BOM_ITFC"          0 rows imported
+IMP-00041: Warning: object created with compilation warnings
+ "CREATE FORCE VIEW "ORAUSER_STD14V"."GIB_WOOUT_TEMP"                  ("WO_N"
+ "O","SLIP_NO","SLIP_LINE","TRAN_DATE","PRT","PRT_RAW","PLAN_QTY","TRAN_QTY","
+ ""QTY_PER","QTY_USE","QTY_LOSS","VENDOR_ID","TXN_ID","RLS_NO") AS "
+ "SELECT A.WO_NO,"
+ "       A.NO,"
+ "       A.SOURCE_ID,"
+ "       A.TXN_DATE,"
+ "       ' ',"
+ "       A.ITEM_NO,"
+ "       0,"
+ "       A.TXN_QTY,"
+ "       0,"
+ "       0,"
+ "       0,"
+ "       NULL,"
+ "       A.TXN_ID,"
+ "       A.RLS_NO"
+ "  FROM GIB_TRANSACTION_V A"
+ "    WHERE A.WO_NO IS NOT NULL"
+ "      AND A.TXN_CODE IN ('WO','MI')"
+ "      AND NVL(A.PASS_OUT,'N') = 'N'"
+IMP-00041: Warning: object created with compilation warnings
+ "CREATE FORCE VIEW "ORAUSER_STD14V"."GIB_WOOUT_TEMP1"                  ("WO_"
+ "NO","NO","SOURCE_ID","TXN_DATE","SLIP_NO","ITEM_NO","TRAN_QTY","TXN_QTY","S"
+ "LIP_LINE","PRT_RAW","VENDOR_ID","TRAN_DATE","TXN_ID","RLS_NO") AS "
+ "SELECT A.WO_NO,"
+ "       A.NO,"
+ "       A.SOURCE_ID,"
+ "       A.TXN_DATE,"
+ "       ' ' SLIP_no,"
+ "       A.ITEM_NO,"
+ "       0 TRAN_QTY,"
+ "       A.TXN_QTY,"
+ "       0 SLIP_LINE,"
+ "       0 PRT_RAW,"
+ "       0 VENDOR_ID,"
+ "       NULL TRAN_dATE,"
+ "       A.TXN_ID,"
+ "       A.RLS_NO"
+ "  FROM GIB_TRANSACTION_V A"
+ "    WHERE A.WO_NO IS NOT NULL"
+ "      AND A.TXN_CODE IN ('WO','MI')"
+ "      AND NVL(A.PASS_OUT,'N') = 'N'"
+IMP-00041: Warning: object created with compilation warnings
+ "CREATE FORCE VIEW "ORAUSER_STD14V"."GIB_RCV_TXN_V"                  ("ROW_I"
+ "D","TXN_ID","RCV_NO","RCV_LINE","TXN_CODE","PRT_NO","UNIT_PRICE","TXN_DATE""
+ ","TXN_QTY","DEPT_CODE","VENDOR_NAME","CURRENCY_CODE","PASS_GIB","EXCH_RATE""
+ ","NT_PRICE","NT_AMOUNT","PASS_FLAG","STAUTS","RECORD_TYPE","APP_NO","APP_CO"
+ "DE","SLIP_NO","SLIP_LINE","PO_NUM","WO_NO","PASS_IN","BUYER_ACQ_TYPE_CODE","
+ ""GIB_TYPE","BOND_NO") AS "
+ "SELECT a.row_id, a.txn_id, a.rcv_no, a.rcv_line, a.txn_code, a.prt_no,"
+ "          a.unit_price, a.txn_date, a.txn_qty, a.dept_code, a.vendor_name,"
+ "          a.currency_code, NVL (b.pass_gib, 'N') pass_gib, a.exch_rate,"
+ "          a.nt_price, a.nt_amount, NVL (a.pass_flag, 'N'),"
+ "          ''status/*NVL (a.status, 'O')*/, NVL (a.record_type, 'T'), a.app_"
+ "no, a.app_code,"
+ "          a.slip_no, a.slip_line, a.po_num, a.wo_no, NVL (a.pass_in, 'N'),"
+ "          a.buyer_acq_type_code, 'O' gib_type, ' ' bond_no"
+ "     -- FROM gib_rcv_txn_v_interface a,"
+ "   FROM   gib_rcv_txn_v_interface a, gib_rcv_transactions b"
+ "    WHERE a.txn_id = b.transaction_id(+) "
+IMP-00041: Warning: object created with compilation warnings
+ "CREATE FORCE VIEW "ORAUSER_STD14V"."GIB_SHIPMENT_V"                  ("ORG_"
+ "ID","ID","PACKING_NO","SO_NO","PACKING_LINE","TR_TYPE","TR_CODE","ORDER_ITE"
+ "M","UNIT_PRICE","CURR_VAL","SUB_LOT","SHIPMENT_DATE","SEQ","SHIP_QTY","DEPT"
+ "","BND_FLAG","APP_NO","INV_NO","I_NO","CUST_NO","SHIPTO_CUSTOMER_ID","LINE_"
+ "SHIP_TO","LOCATION","CARRIER","CARRIER_NAME","CONVERSION_RATE","PASS_GIB",""
+ "PASS_RLS","PASS_WC","BOND_NO","APP_CODE") AS "
+ "SELECT a.org_id, a.ID, a.packing_no, a.so_no, a.packing_line, a.tr_type,"
+ "          a.tr_code, a.order_item, a.unit_price, a.curr_val, a.sub_lot,"
+ "          a.shipment_date, a.seq, a.ship_qty, a.dept, a.bnd_flag, a.app_no,"
+ "          a.inv_no, a.i_no, a.cust_no, a.shipto_customer_id, a.line_ship_to"
+ ","
+ "          a.LOCATION, a.carrier, a.carrier_name, a.conversion_rate,"
+ "          NVL (b.pass_gib, 'N') pass_gib, NVL (c.pass_rls, 'N') pass_rls,"
+ "          NVL (d.pass_wc, 'N') pass_wc, a.bond_no, a.app_code"
+ "    -- FROM gib_shipment_v_interface a,"
+ "    FROM gib_shipment_v_interface a,"
+ "          gib_so_picking_line_details1 b,"
+ "          gib_so_picking_line_details2 c,"
+ "          gib_so_picking_line_details3 d"
+ "    WHERE a.ID = b.picking_line_detail_id(+) AND a.ID = c.picking_line_deta"
+ "il_id(+)"
+ "          AND a.ID = d.picking_line_detail_id(+)"
+IMP-00041: Warning: object created with compilation warnings
+ "CREATE FORCE VIEW "ORAUSER_STD14V"."GIB_TRANSACTION_V"                  ("R"
+ "OW_ID","TXN_ID","NO","TXN_CODE","ITEM_NO","TXN_DATE","TXN_QTY","TXN_TYPE_DE"
+ "SC","REASON_CODE","SOURCE_NAME","SOURCE_ID","WAREHOUSE","WAREHOUSE_GIB","WA"
+ "REHOUSE_DESC","WAREHOUSE_TXN","WAREHOUSE_TXN_GIB","WAREHOUSE_TXN_DESC","CUR"
+ "RENCY_CODE","EXCHANGE_RATE","PASS_GIB","PASS_FLAG","STATUS","RECORD_TYPE",""
+ "WO_NO","DEPT_CODE","SLIP_TYPE","SLIP_NO_TRAN","SLIP_NO_LINE_TRAN","PASS_OUT"
+ "","RLS_NO") AS "
+ "SELECT a.row_id, a.txn_id, a.NO, a.txn_code, a.item_no, a.txn_date,"
+ "          a.txn_qty, a.txn_type_desc, a.reason_code, a.source_name,"
+ "          a.source_id, a.warehouse, a.warehouse_gib, a.warehouse_desc,"
+ "          a.warehouse_txn, a.warehouse_txn_gib, a.warehouse_txn_desc,"
+ "          a.currency_code, a.exchange_rate, NVL (b.pass_gib, 'N') pass_gib,"
+ "          a.pass_flag, '' status, a.record_type, a.wo_no, a.dept_code,"
+ "          a.slip_type, a.slip_no_tran, a.slip_no_line_tran,"
+ "          NVL (c.pass_out, 'N') pass_out, c.gib_c01 rls_no"
+ "     --  FROM gib_transaction_v_interface a,"
+ "   FROM   gib_transaction_v_interface a,"
+ "          gib_mtl_material_transactions b,"
+ "          gib_out_transactions c"
+ "    WHERE a.txn_id = b.transaction_id(+) AND a.txn_id = c.transaction_id(+)"
+Import terminated successfully with warnings.

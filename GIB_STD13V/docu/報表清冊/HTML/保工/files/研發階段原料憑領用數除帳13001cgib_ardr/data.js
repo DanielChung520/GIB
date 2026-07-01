@@ -1,0 +1,187 @@
+﻿$axure.loadCurrentPage({
+  "url":"研發階段原料憑領用數除帳13001cgib_ardr.html",
+  "generationDate":new Date(1403865873257.22),
+  "isCanvasEnabled":false,
+  "variables":["OnLoadVariable"],
+  "page":{
+    "packageId":"83be32a9e1934c938a351391df23daa8",
+    "type":"Axure:Page",
+    "name":"研發階段原料憑領用數除帳13001CGIB_ARDR",
+    "notes":{
+},
+    "style":{
+      "baseStyle":"627587b6038d43cca051c114ac41ad32",
+      "pageAlignment":"near",
+      "fill":{
+        "fillType":"solid",
+        "color":0xFFFFFFFF},
+      "image":null,
+      "imageHorizontalAlignment":"near",
+      "imageVerticalAlignment":"near",
+      "imageRepeat":"auto",
+      "favicon":null,
+      "sketchFactor":"0",
+      "colorStyle":"appliedColor",
+      "fontName":"Applied Font",
+      "borderWidth":"0"},
+    "adaptiveStyles":{
+},
+    "interactionMap":{
+},
+    "diagram":{
+      "objects":[{
+          "id":"1f7de921f03e47b09bdeb1a5510abdcf",
+          "label":"",
+          "type":"imageBox",
+          "styleType":"imageBox",
+          "visible":true,
+          "style":{
+            "location":{
+              "x":110,
+              "y":190},
+            "size":{
+              "width":729,
+              "height":860}},
+          "adaptiveStyles":{
+},
+          "objects":[{
+              "id":"4f027f4906224dd0972ce34add5ae2c7",
+              "label":"",
+              "isContained":true,
+              "type":"richTextPanel",
+              "styleType":"paragraph",
+              "visible":true,
+              "style":{
+                "location":{
+                  "x":110,
+                  "y":190},
+                "size":{
+                  "width":729,
+                  "height":860}},
+              "adaptiveStyles":{
+}}],
+          "images":{
+            "normal~":"images/研發階段原料憑領用數除帳13001cgib_ardr/u0.png"}},
+{
+          "id":"06a030cf35a647f19b87d572453baae3",
+          "label":"",
+          "type":"horizontalLine",
+          "styleType":"horizontalLine",
+          "visible":true,
+          "style":{
+            "location":{
+              "x":120,
+              "y":1050},
+            "size":{
+              "width":780,
+              "height":10}},
+          "adaptiveStyles":{
+},
+          "images":{
+            "start~":"resources/images/transparent.gif",
+            "end~":"resources/images/transparent.gif",
+            "line~":"images/研發階段原料憑領用數除帳13001cgib_ardr/u2_line.png"}},
+{
+          "id":"9193087a56d844269bdce30ec15cb487",
+          "label":"",
+          "type":"imageBox",
+          "styleType":"imageBox",
+          "visible":true,
+          "style":{
+            "location":{
+              "x":120,
+              "y":1116},
+            "size":{
+              "width":753,
+              "height":324}},
+          "adaptiveStyles":{
+},
+          "objects":[{
+              "id":"cff3ebfc3fed45b3a6862b076a8f0a61",
+              "label":"",
+              "isContained":true,
+              "type":"richTextPanel",
+              "styleType":"paragraph",
+              "visible":true,
+              "style":{
+                "location":{
+                  "x":120,
+                  "y":1116},
+                "size":{
+                  "width":753,
+                  "height":324}},
+              "adaptiveStyles":{
+}}],
+          "images":{
+            "normal~":"images/研發階段原料憑領用數除帳13001cgib_ardr/u3.png"}},
+{
+          "id":"0fa4c514e80b4b5bab4fb7f6a5587099",
+          "label":"",
+          "type":"horizontalLine",
+          "styleType":"horizontalLine",
+          "visible":true,
+          "style":{
+            "location":{
+              "x":133.5,
+              "y":1390},
+            "size":{
+              "width":753,
+              "height":10}},
+          "adaptiveStyles":{
+},
+          "images":{
+            "start~":"resources/images/transparent.gif",
+            "end~":"resources/images/transparent.gif",
+            "line~":"images/研發階段原料憑領用數除帳13001cgib_ardr/u5_line.png"}},
+{
+          "id":"7f645aa9fe714bab83d5503ea7341359",
+          "label":"",
+          "type":"imageBox",
+          "styleType":"imageBox",
+          "visible":true,
+          "style":{
+            "location":{
+              "x":131,
+              "y":1462},
+            "size":{
+              "width":756,
+              "height":778}},
+          "adaptiveStyles":{
+},
+          "objects":[{
+              "id":"66c0586cc52e4ab98c282b5b4b9dd2ae",
+              "label":"",
+              "isContained":true,
+              "type":"richTextPanel",
+              "styleType":"paragraph",
+              "visible":true,
+              "style":{
+                "location":{
+                  "x":131,
+                  "y":1462},
+                "size":{
+                  "width":756,
+                  "height":778}},
+              "adaptiveStyles":{
+}}],
+          "images":{
+            "normal~":"images/研發階段原料憑領用數除帳13001cgib_ardr/u6.png"}}]}},
+  "masters":{
+},
+  "objectPaths":{
+    "1f7de921f03e47b09bdeb1a5510abdcf":{
+      "scriptId":"u0"},
+    "4f027f4906224dd0972ce34add5ae2c7":{
+      "scriptId":"u1"},
+    "06a030cf35a647f19b87d572453baae3":{
+      "scriptId":"u2"},
+    "9193087a56d844269bdce30ec15cb487":{
+      "scriptId":"u3"},
+    "cff3ebfc3fed45b3a6862b076a8f0a61":{
+      "scriptId":"u4"},
+    "0fa4c514e80b4b5bab4fb7f6a5587099":{
+      "scriptId":"u5"},
+    "7f645aa9fe714bab83d5503ea7341359":{
+      "scriptId":"u6"},
+    "66c0586cc52e4ab98c282b5b4b9dd2ae":{
+      "scriptId":"u7"}}});

@@ -1,0 +1,71 @@
+﻿$axure.loadCurrentPage({
+  "url":"委外加工用料清表索引.html",
+  "generationDate":new Date(1403865941577.75),
+  "isCanvasEnabled":false,
+  "variables":["OnLoadVariable"],
+  "page":{
+    "packageId":"de0b6a8514464ba28bfda1f8d06d4153",
+    "type":"Axure:Page",
+    "name":"委外加工用料清表索引",
+    "notes":{
+},
+    "style":{
+      "baseStyle":"627587b6038d43cca051c114ac41ad32",
+      "pageAlignment":"near",
+      "fill":{
+        "fillType":"solid",
+        "color":0xFFFFFFFF},
+      "image":null,
+      "imageHorizontalAlignment":"near",
+      "imageVerticalAlignment":"near",
+      "imageRepeat":"auto",
+      "favicon":null,
+      "sketchFactor":"0",
+      "colorStyle":"appliedColor",
+      "fontName":"Applied Font",
+      "borderWidth":"0"},
+    "adaptiveStyles":{
+},
+    "interactionMap":{
+},
+    "diagram":{
+      "objects":[{
+          "id":"f529eee234044f59a0e3a9b856d1c323",
+          "label":"",
+          "type":"imageBox",
+          "styleType":"imageBox",
+          "visible":true,
+          "style":{
+            "location":{
+              "x":80,
+              "y":48},
+            "size":{
+              "width":756,
+              "height":372}},
+          "adaptiveStyles":{
+},
+          "objects":[{
+              "id":"b10c750385b74e559ce1ab52b04432d0",
+              "label":"",
+              "isContained":true,
+              "type":"richTextPanel",
+              "styleType":"paragraph",
+              "visible":true,
+              "style":{
+                "location":{
+                  "x":80,
+                  "y":48},
+                "size":{
+                  "width":756,
+                  "height":372}},
+              "adaptiveStyles":{
+}}],
+          "images":{
+            "normal~":"images/委外加工用料清表索引/u0.png"}}]}},
+  "masters":{
+},
+  "objectPaths":{
+    "f529eee234044f59a0e3a9b856d1c323":{
+      "scriptId":"u0"},
+    "b10c750385b74e559ce1ab52b04432d0":{
+      "scriptId":"u1"}}});

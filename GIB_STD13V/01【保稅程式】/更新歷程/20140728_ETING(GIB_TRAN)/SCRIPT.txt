@@ -1,0 +1,2 @@
+-- Add/modify columns 
+alter table BND_REASON add DELAY_FLAG VARCHAR2(2);

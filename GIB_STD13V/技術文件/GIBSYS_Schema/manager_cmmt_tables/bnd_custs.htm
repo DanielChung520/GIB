@@ -1,0 +1,172 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html">
+<META NAME="Generator" CONTENT="TOAD">
+<LINK REL="stylesheet" TYPE="text/css" HREF="../manager_cmmt.css">
+<TITLE>Table BND_CUSTS in MANAGER_CMMT@GIB11G</TITLE>
+</HEAD>
+<BODY>
+<A HREF="../manager_cmmt.htm">Schema Index</A>
+<A NAME="Top"></A>
+<P>&nbsp;</P>
+<CENTER>
+<H1>Table BND_CUSTS in MANAGER_CMMT@GIB11G</H1>
+</CENTER>
+<A HREF="../manager_cmmt_tables1.htm">Tables</A>
+<CENTER>
+<TABLE BORDER CELLSPACING=1 CELLPADDING=2>
+<CAPTION><i>客戶明細檔</i></CAPTION>
+<TR>
+        <TH>Col #</TH>
+        <TH>Column Name</TH>
+        <TH>Data Type</TH>
+        <TH>Not Null?</TH>
+        <TH>Comments</TH>
+</TR>
+<TR>
+<TD class="rtr">1</TD>
+<TD><B>CODE</B></TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>Y</TD>
+<TD>客戶代碼</TD>
+</TR>
+<TR>
+<TD class="rt">2</TD>
+<TD>NAME</TD>
+<TD nowrap>VARCHAR2(200 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>名稱</TD>
+</TR>
+<TR>
+<TD class="rt">3</TD>
+<TD>ADDR</TD>
+<TD nowrap>VARCHAR2(200 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>地址</TD>
+</TR>
+<TR>
+<TD class="rt">4</TD>
+<TD>TEL1</TD>
+<TD nowrap>VARCHAR2(15 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>電話1</TD>
+</TR>
+<TR>
+<TD class="rt">5</TD>
+<TD>TEL2</TD>
+<TD nowrap>VARCHAR2(15 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>電話2</TD>
+</TR>
+<TR>
+<TD class="rt">6</TD>
+<TD>FAX</TD>
+<TD nowrap>VARCHAR2(15 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>傳真</TD>
+</TR>
+<TR>
+<TD class="rt">7</TD>
+<TD>CONNECTOR</TD>
+<TD nowrap>VARCHAR2(15 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>聯絡人</TD>
+</TR>
+<TR>
+<TD class="rt">8</TD>
+<TD>TYPE</TD>
+<TD nowrap>VARCHAR2(2 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>客戶型態(A:課稅區,B:科學園區,C:保稅工廠,D:保稅倉庫,E:發貨中心,F:加工出口區)</TD>
+</TR>
+<TR>
+<TD class="rt">9</TD>
+<TD>TAX_FLAG</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>完稅否 Y:完稅 N:未完稅</TD>
+</TR>
+<TR>
+<TD class="rt">10</TD>
+<TD>COLLECTIVE_FLAG</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>是否具按月彙報資格？Y？N</TD>
+</TR>
+<TR>
+<TD class="rt">11</TD>
+<TD>HEAD_CUSTS_CODE</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>BND_CUSTS_M鍵值</TD>
+</TR>
+<TR>
+<TD class="rt">12</TD>
+<TD>TURNKEY_FLAG</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>外包資格</TD>
+</TR>
+<TR>
+<TD class="rt">13</TD>
+<TD>SHIP_CENTER_FLAG</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>發貨中心資格</TD>
+</TR>
+<TR>
+<TD class="rt">14</TD>
+<TD>SHIP_CENTER</TD>
+<TD nowrap>VARCHAR2(100 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>發貨中心</TD>
+</TR>
+<TR>
+<TD class="rt">15</TD>
+<TD>APP_TYPE</TD>
+<TD nowrap>VARCHAR2(2 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>報單類別</TD>
+</TR>
+<TR>
+<TD class="rt">16</TD>
+<TD>EXPORT_TYPE</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>內外銷別</TD>
+</TR>
+<TR>
+<TD class="rt">17</TD>
+<TD>CREATE_USER</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>建立資料使用者</TD>
+</TR>
+<TR>
+<TD class="rt">18</TD>
+<TD>CREATE_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>建立資料日期</TD>
+</TR>
+<TR>
+<TD class="rt">19</TD>
+<TD>MAINT_USER</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>維護使用者</TD>
+</TR>
+<TR>
+<TD class="rt">20</TD>
+<TD>MAINT_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>維護日期</TD>
+</TR>
+</TABLE>
+</CENTER>
+
+<p align="center"><i>--------- BND_CUSTS is not partitioned. ---------</i></p>
+</BODY>
+</HTML>

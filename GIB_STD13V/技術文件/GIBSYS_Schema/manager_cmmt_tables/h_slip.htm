@@ -1,0 +1,221 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html">
+<META NAME="Generator" CONTENT="TOAD">
+<LINK REL="stylesheet" TYPE="text/css" HREF="../manager_cmmt.css">
+<TITLE>Table H_SLIP in MANAGER_CMMT@GIB11G</TITLE>
+</HEAD>
+<BODY>
+<A HREF="../manager_cmmt.htm">Schema Index</A>
+<A NAME="Top"></A>
+<P>&nbsp;</P>
+<CENTER>
+<H1>Table H_SLIP in MANAGER_CMMT@GIB11G</H1>
+</CENTER>
+<A HREF="../manager_cmmt_tables2.htm">Tables</A>
+<CENTER>
+<TABLE BORDER CELLSPACING=1 CELLPADDING=2>
+<CAPTION><i>保稅交易單據歷史檔</i></CAPTION>
+<TR>
+        <TH>Col #</TH>
+        <TH>Column Name</TH>
+        <TH>Data Type</TH>
+        <TH>Not Null?</TH>
+        <TH>Comments</TH>
+</TR>
+<TR>
+<TD class="rt">1</TD>
+<TD>ID</TD>
+<TD nowrap>NUMBER</TD>
+<TD>Y</TD>
+<TD>交易單據序碼</TD>
+</TR>
+<TR>
+<TD class="rt">2</TD>
+<TD>BAT_APP_CODE</TD>
+<TD nowrap>VARCHAR2(2 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>報單代碼</TD>
+</TR>
+<TR>
+<TD class="rt">3</TD>
+<TD>BTRAN_CODE</TD>
+<TD nowrap>VARCHAR2(3 BYTE)</TD>
+<TD>Y</TD>
+<TD>交易代碼</TD>
+</TR>
+<TR>
+<TD class="rt">4</TD>
+<TD>STATUS</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>Y</TD>
+<TD>交易單據</TD>
+</TR>
+<TR>
+<TD class="rt">5</TD>
+<TD>DOCU_NO</TD>
+<TD nowrap>VARCHAR2(30 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>文件號碼</TD>
+</TR>
+<TR>
+<TD class="rt">6</TD>
+<TD>DOCU_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>核准日期</TD>
+</TR>
+<TR>
+<TD class="rt">7</TD>
+<TD>APP_NO</TD>
+<TD nowrap>VARCHAR2(30 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>報單號碼</TD>
+</TR>
+<TR>
+<TD class="rt">8</TD>
+<TD>BL_NO</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>提單編號</TD>
+</TR>
+<TR>
+<TD class="rt">9</TD>
+<TD>RLS_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>放行日期</TD>
+</TR>
+<TR>
+<TD class="rt">10</TD>
+<TD>WAR_CODE</TD>
+<TD nowrap>VARCHAR2(6 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>倉庫代碼</TD>
+</TR>
+<TR>
+<TD class="rt">11</TD>
+<TD>MAINT_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>資料維護日期</TD>
+</TR>
+<TR>
+<TD class="rt">12</TD>
+<TD>MAINT_USER</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>資料維護者</TD>
+</TR>
+<TR>
+<TD class="rt">13</TD>
+<TD>REMARK</TD>
+<TD nowrap>VARCHAR2(30 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>備註</TD>
+</TR>
+<TR>
+<TD class="rt">14</TD>
+<TD>TTL_AMT</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>總金額</TD>
+</TR>
+<TR>
+<TD class="rt">15</TD>
+<TD>REF_SLIP_NO</TD>
+<TD nowrap>VARCHAR2(15 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>參照單號</TD>
+</TR>
+<TR>
+<TD class="rt">16</TD>
+<TD>PO_NO</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>採購單號</TD>
+</TR>
+<TR>
+<TD class="rt">17</TD>
+<TD>DEPT_CODE</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>部門代碼</TD>
+</TR>
+<TR>
+<TD class="rt">18</TD>
+<TD>INV_NO</TD>
+<TD nowrap>VARCHAR2(15 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>發票號碼</TD>
+</TR>
+<TR>
+<TD class="rt">19</TD>
+<TD>REF_APP_NO</TD>
+<TD nowrap>VARCHAR2(30 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>原報單號碼</TD>
+</TR>
+<TR>
+<TD class="rt">20</TD>
+<TD>PERIOD_ID</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>期別</TD>
+</TR>
+<TR>
+<TD class="rt">21</TD>
+<TD>APP_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>報單日期</TD>
+</TR>
+<TR>
+<TD class="rt">22</TD>
+<TD>FG_RM</TD>
+<TD nowrap>CHAR(2 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>成品或原料</TD>
+</TR>
+<TR>
+<TD class="rt">23</TD>
+<TD>NOTE</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>附註</TD>
+</TR>
+<TR>
+<TD class="rt">24</TD>
+<TD>TRAN_ID</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>交易序碼</TD>
+</TR>
+<TR>
+<TD class="rt">25</TD>
+<TD>TXN_TRAN_CODE</TD>
+<TD nowrap>VARCHAR2(3 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>結轉交易代碼</TD>
+</TR>
+<TR>
+<TD class="rt">26</TD>
+<TD>BLS_NO</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>小提單號碼</TD>
+</TR>
+<TR>
+<TD class="rt">27</TD>
+<TD>CUST_CODE</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>客戶代碼</TD>
+</TR>
+</TABLE>
+</CENTER>
+
+<p align="center"><i>--------- H_SLIP is not partitioned. ---------</i></p>
+</BODY>
+</HTML>

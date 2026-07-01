@@ -1,0 +1,165 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html">
+<META NAME="Generator" CONTENT="TOAD">
+<LINK REL="stylesheet" TYPE="text/css" HREF="../manager_cmmt.css">
+<TITLE>Table BND_ENTRUST_TXN in MANAGER_CMMT@GIB11G</TITLE>
+</HEAD>
+<BODY>
+<A HREF="../manager_cmmt.htm">Schema Index</A>
+<A NAME="Top"></A>
+<P>&nbsp;</P>
+<CENTER>
+<H1>Table BND_ENTRUST_TXN in MANAGER_CMMT@GIB11G</H1>
+</CENTER>
+<A HREF="../manager_cmmt_tables1.htm">Tables</A>
+<CENTER>
+<TABLE BORDER CELLSPACING=1 CELLPADDING=2>
+<CAPTION><i>受託加工交易記錄檔</i></CAPTION>
+<TR>
+        <TH>Col #</TH>
+        <TH>Column Name</TH>
+        <TH>Data Type</TH>
+        <TH>Not Null?</TH>
+        <TH>Comments</TH>
+</TR>
+<TR>
+<TD class="rtr">1</TD>
+<TD><B>ID</B></TD>
+<TD nowrap>NUMBER</TD>
+<TD>Y</TD>
+<TD>受託加工交易記錄檔ID</TD>
+</TR>
+<TR>
+<TD class="rt">2</TD>
+<TD>BED_ID</TD>
+<TD nowrap>NUMBER</TD>
+<TD>Y</TD>
+<TD>受託加工核准文號主檔ID</TD>
+</TR>
+<TR>
+<TD class="rt">3</TD>
+<TD>TXN_TYPE</TD>
+<TD nowrap>VARCHAR2(2 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>交易型態</TD>
+</TR>
+<TR>
+<TD class="rt">4</TD>
+<TD>TXN_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>交易日期</TD>
+</TR>
+<TR>
+<TD class="rt">5</TD>
+<TD>PRT_NO</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>Y</TD>
+<TD>料號</TD>
+</TR>
+<TR>
+<TD class="rt">6</TD>
+<TD>TXN_QTY</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>交易數量</TD>
+</TR>
+<TR>
+<TD class="rt">7</TD>
+<TD>BAL_QTY</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>剩餘數量</TD>
+</TR>
+<TR>
+<TD class="rt">8</TD>
+<TD>BOM_VER</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>用料清表版本</TD>
+</TR>
+<TR>
+<TD class="rt">9</TD>
+<TD>INV_NO</TD>
+<TD nowrap>VARCHAR2(15 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>發票號碼</TD>
+</TR>
+<TR>
+<TD class="rt">10</TD>
+<TD>RLS_NO</TD>
+<TD nowrap>VARCHAR2(15 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>放行單號</TD>
+</TR>
+<TR>
+<TD class="rt">11</TD>
+<TD>APP_NO</TD>
+<TD nowrap>VARCHAR2(30 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>報單號碼</TD>
+</TR>
+<TR>
+<TD class="rt">12</TD>
+<TD>PARENT_ID</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>父件 ID</TD>
+</TR>
+<TR>
+<TD class="rt">13</TD>
+<TD>REMARK</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>備註</TD>
+</TR>
+<TR>
+<TD class="rt">14</TD>
+<TD>TRANS_ID</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>交易 ID</TD>
+</TR>
+<TR>
+<TD class="rt">15</TD>
+<TD>TRANS_LINE</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>交易 LINE</TD>
+</TR>
+<TR>
+<TD class="rt">16</TD>
+<TD>ENTRUST_PROD</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>受託加工產品</TD>
+</TR>
+<TR>
+<TD class="rt">17</TD>
+<TD>TTL_QTY</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>全部數量</TD>
+</TR>
+<TR>
+<TD class="rt">18</TD>
+<TD>BND_AMT</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>金額</TD>
+</TR>
+<TR>
+<TD class="rt">19</TD>
+<TD>SLIP_NO</TD>
+<TD nowrap>VARCHAR2(15 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>單號</TD>
+</TR>
+</TABLE>
+</CENTER>
+
+<p align="center"><i>--------- BND_ENTRUST_TXN is not partitioned. ---------</i></p>
+</BODY>
+</HTML>

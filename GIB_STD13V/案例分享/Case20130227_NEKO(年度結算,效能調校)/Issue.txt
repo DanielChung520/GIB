@@ -1,0 +1,25 @@
+
+（1）竹科 原料結算報告表 發現 非保品
+     也在 原料結算報告表 之列
+     請協助修正改為: 僅有 保品 才會出現在 原料結算報告表
+
+AND (NVL(B.BND_CTRL,'N')='Y' OR B.BG_GROUP_PRT IS NOT NULL)
+
+（2）若全部資料相加=0, 除了盤差容許率是1%除外, 請勿出現在報表中 （項次請重新排列, 不要跳號）
+
+   IF NVL(:CF_BEG_QTY,0)<>0 OR NVL(:B_TTL_IN1   ,0)<>0 OR NVL(:CF_SAL_QTY,0)<>0 OR NVL(:OUT_QTY1  ,0)<>0 OR NVL(:CF_SCRAP_QTY,0)<>0 OR
+      NVL(:BOOK_QTY1 ,0)<>0 OR NVL(:PHY_QTY1    ,0)<>0 OR NVL(:CF_AI_QTY ,0)<>0 OR NVL(:CF_DI_QTY ,0)<>0 OR NVL(:PI_QTY1     ,0)<>0 OR
+      NVL(:CF_TAX_QTY,0)<>0 OR NVL(:CF_N_BEG_QTY,0)<>0 OR NVL(:N_TTL_IN1 ,0)<>0 OR NVL(:B_END_QTY1,0)<>0 OR NVL(:N_END_QTY1  ,0)<>0 THEN
+      :CP_NO:=:CP_NO+1;
+      RETURN( TRUE );
+   ELSE
+      RETURN( FALSE );
+   END IF;
+
+（3）先前聽 KYLE 說,
+結算報告表 群組料號, 盤盈虧 部分應該會顯現在 群組 的 最後一個料號
+     但目前的 結算報告表 並非如此, 是否是程式有誤, 請一併於此次修正
+
+
+
+（4）重新 結算 之 效能 是否能再提升, 否則一天又浪費掉了

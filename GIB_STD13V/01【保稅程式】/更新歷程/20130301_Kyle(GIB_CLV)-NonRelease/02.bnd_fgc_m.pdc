@@ -1,0 +1,5 @@
+-- Add/modify columns 
+alter table BND_FGC_M add SCR_NO VARCHAR2(50);
+-- Add comments to the columns 
+comment on column BND_FGC_M.SCR_NO
+  is '³ø¼o²M¥U½s¸¹';

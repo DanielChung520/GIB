@@ -1,0 +1,312 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html">
+<META NAME="Generator" CONTENT="TOAD">
+<LINK REL="stylesheet" TYPE="text/css" HREF="../manager_cmmt.css">
+<TITLE>Table BND_PRTMST_FLOW in MANAGER_CMMT@GIB11G</TITLE>
+</HEAD>
+<BODY>
+<A HREF="../manager_cmmt.htm">Schema Index</A>
+<A NAME="Top"></A>
+<P>&nbsp;</P>
+<CENTER>
+<H1>Table BND_PRTMST_FLOW in MANAGER_CMMT@GIB11G</H1>
+</CENTER>
+<A HREF="../manager_cmmt_tables1.htm">Tables</A>
+<CENTER>
+<TABLE BORDER CELLSPACING=1 CELLPADDING=2>
+<CAPTION><i>料帳流量</i></CAPTION>
+<TR>
+        <TH>Col #</TH>
+        <TH>Column Name</TH>
+        <TH>Data Type</TH>
+        <TH>Not Null?</TH>
+        <TH>Comments</TH>
+</TR>
+<TR>
+<TD class="rtr">1</TD>
+<TD><B>BP_PRT_NO</B><SUB>1</SUB></TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>Y</TD>
+<TD>保稅料號</TD>
+</TR>
+<TR>
+<TD class="rtr">2</TD>
+<TD><B>PERIOD_ID</B><SUB>2</SUB></TD>
+<TD nowrap>NUMBER</TD>
+<TD>Y</TD>
+<TD>期別</TD>
+</TR>
+<TR>
+<TD class="rt">3</TD>
+<TD>PRT_TYPE</TD>
+<TD nowrap>VARCHAR2(2 BYTE)</TD>
+<TD>Y</TD>
+<TD>帳冊分類(原物料,成品)</TD>
+</TR>
+<TR>
+<TD class="rt">4</TD>
+<TD>BEG_QTY</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>本期期初數量</TD>
+</TR>
+<TR>
+<TD class="rt">5</TD>
+<TD>IN_TTL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>原料保稅入庫數</TD>
+</TR>
+<TR>
+<TD class="rt">6</TD>
+<TD>NI_TTL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>原料非保稅入庫數</TD>
+</TR>
+<TR>
+<TD class="rt">7</TD>
+<TD>MI_TTL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>原料領料數</TD>
+</TR>
+<TR>
+<TD class="rt">8</TD>
+<TD>WO_TTL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>原料廠外領用數</TD>
+</TR>
+<TR>
+<TD class="rt">9</TD>
+<TD>RS_TTL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>原料外運數</TD>
+</TR>
+<TR>
+<TD class="rt">10</TD>
+<TD>MO_TTL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>原料其他領用數</TD>
+</TR>
+<TR>
+<TD class="rt">11</TD>
+<TD>MR_TTL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>原料退料數</TD>
+</TR>
+<TR>
+<TD class="rt">12</TD>
+<TD>SIF_TTL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>原料內外銷數</TD>
+</TR>
+<TR>
+<TD class="rt">13</TD>
+<TD>SC_TTL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>原料報廢數</TD>
+</TR>
+<TR>
+<TD class="rt">14</TD>
+<TD>FGO_TTL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>成品出庫數</TD>
+</TR>
+<TR>
+<TD class="rt">15</TD>
+<TD>FGI_TTL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>成品入庫數</TD>
+</TR>
+<TR>
+<TD class="rt">16</TD>
+<TD>SF_TTL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>成品外銷數</TD>
+</TR>
+<TR>
+<TD class="rt">17</TD>
+<TD>SI_TTL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>成品內銷數</TD>
+</TR>
+<TR>
+<TD class="rt">18</TD>
+<TD>IN_YTTL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>年度保稅總進口數</TD>
+</TR>
+<TR>
+<TD class="rt">19</TD>
+<TD>NI_YTTL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>年度非保稅總進口數</TD>
+</TR>
+<TR>
+<TD class="rt">20</TD>
+<TD>MI_YTTL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>年度原料總領料數</TD>
+</TR>
+<TR>
+<TD class="rt">21</TD>
+<TD>WO_YTTL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>年度原料廠外總領料數</TD>
+</TR>
+<TR>
+<TD class="rt">22</TD>
+<TD>RS_YTTL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>年度原料總外運數</TD>
+</TR>
+<TR>
+<TD class="rt">23</TD>
+<TD>MO_YTTL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>年度原料其他總領料數</TD>
+</TR>
+<TR>
+<TD class="rt">24</TD>
+<TD>MR_YTTL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>年度原料總退料數</TD>
+</TR>
+<TR>
+<TD class="rt">25</TD>
+<TD>SIF_YTTL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>年度原料總內外銷數</TD>
+</TR>
+<TR>
+<TD class="rt">26</TD>
+<TD>SC_YTTL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>年度原料總報廢數</TD>
+</TR>
+<TR>
+<TD class="rt">27</TD>
+<TD>FGO_YTTL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>年度成品總出庫數</TD>
+</TR>
+<TR>
+<TD class="rt">28</TD>
+<TD>FGI_YTTL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>年度成品總入庫數</TD>
+</TR>
+<TR>
+<TD class="rt">29</TD>
+<TD>SF_YTTL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>年度成品總外銷數</TD>
+</TR>
+<TR>
+<TD class="rt">30</TD>
+<TD>SI_YTTL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>年度成品總內銷數</TD>
+</TR>
+<TR>
+<TD class="rt">31</TD>
+<TD>END_QTY</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>帳面庫存數</TD>
+</TR>
+<TR>
+<TD class="rt">32</TD>
+<TD>CHK_FLAG</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>是否已月結:Y/N</TD>
+</TR>
+<TR>
+<TD class="rt">33</TD>
+<TD>TI_TTL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>調撥入庫數</TD>
+</TR>
+<TR>
+<TD class="rt">34</TD>
+<TD>TI_YTTL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>年度調撥入庫數</TD>
+</TR>
+<TR>
+<TD class="rt">35</TD>
+<TD>TO_TTL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>調撥出庫數</TD>
+</TR>
+<TR>
+<TD class="rt">36</TD>
+<TD>TO_YTTL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>年度調撥出庫數</TD>
+</TR>
+<TR>
+<TD class="rt">37</TD>
+<TD>RF_TTL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>出口數</TD>
+</TR>
+<TR>
+<TD class="rt">38</TD>
+<TD>RF_YTTL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>年度出口合計數</TD>
+</TR>
+<TR>
+<TD class="rt">39</TD>
+<TD>PRE_PRINT_FLAG</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>判斷上一期月報是否顯示</TD>
+</TR>
+<TR>
+<TD class="rt">40</TD>
+<TD>PRINT_FLAG</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>判斷當期月報是否顯示</TD>
+</TR>
+</TABLE>
+</CENTER>
+
+<p align="center"><i>--------- BND_PRTMST_FLOW is not partitioned. ---------</i></p>
+</BODY>
+</HTML>

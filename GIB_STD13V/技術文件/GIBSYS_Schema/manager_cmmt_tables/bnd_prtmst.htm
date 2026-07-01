@@ -1,0 +1,557 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html">
+<META NAME="Generator" CONTENT="TOAD">
+<LINK REL="stylesheet" TYPE="text/css" HREF="../manager_cmmt.css">
+<TITLE>Table BND_PRTMST in MANAGER_CMMT@GIB11G</TITLE>
+</HEAD>
+<BODY>
+<A HREF="../manager_cmmt.htm">Schema Index</A>
+<A NAME="Top"></A>
+<P>&nbsp;</P>
+<CENTER>
+<H1>Table BND_PRTMST in MANAGER_CMMT@GIB11G</H1>
+</CENTER>
+<A HREF="../manager_cmmt_tables1.htm">Tables</A>
+<CENTER>
+<TABLE BORDER CELLSPACING=1 CELLPADDING=2>
+<CAPTION><i>保稅基本料號檔</i></CAPTION>
+<TR>
+        <TH>Col #</TH>
+        <TH>Column Name</TH>
+        <TH>Data Type</TH>
+        <TH>Not Null?</TH>
+        <TH>Comments</TH>
+</TR>
+<TR>
+<TD class="rtr">1</TD>
+<TD><B>PRT_NO</B></TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>Y</TD>
+<TD>料號</TD>
+</TR>
+<TR>
+<TD class="rt">2</TD>
+<TD>BG_GROUP_PRT</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>群組料號</TD>
+</TR>
+<TR>
+<TD class="rt">3</TD>
+<TD>PRT_EDESC</TD>
+<TD nowrap>VARCHAR2(200 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>料號名稱規格</TD>
+</TR>
+<TR>
+<TD class="rt">4</TD>
+<TD>PRT_CDESC</TD>
+<TD nowrap>VARCHAR2(200 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>中文說明</TD>
+</TR>
+<TR>
+<TD class="rt">5</TD>
+<TD>PRT_UOM</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>料號單位</TD>
+</TR>
+<TR>
+<TD class="rt">6</TD>
+<TD>PRT_TYPE</TD>
+<TD nowrap>VARCHAR2(2 BYTE)</TD>
+<TD>Y</TD>
+<TD>料號帳別</TD>
+</TR>
+<TR>
+<TD class="rt">7</TD>
+<TD>BND_CTRL</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>Y</TD>
+<TD>保稅旗標</TD>
+</TR>
+<TR>
+<TD class="rt">8</TD>
+<TD>UOM_RATE</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>單位轉換率</TD>
+</TR>
+<TR>
+<TD class="rt">9</TD>
+<TD>BOM_TYPE</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>除帳型態</TD>
+</TR>
+<TR>
+<TD class="rt">10</TD>
+<TD>PRIORITY</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>擇一順序</TD>
+</TR>
+<TR>
+<TD class="rt">11</TD>
+<TD>BEG_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>生效日期</TD>
+</TR>
+<TR>
+<TD class="rt">12</TD>
+<TD>END_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>失效日期</TD>
+</TR>
+<TR>
+<TD class="rt">13</TD>
+<TD>NET_WT</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>淨重</TD>
+</TR>
+<TR>
+<TD class="rt">14</TD>
+<TD>GRO_WT</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>毛重</TD>
+</TR>
+<TR>
+<TD class="rt">15</TD>
+<TD>CURRENCY</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>幣別ID</TD>
+</TR>
+<TR>
+<TD class="rt">16</TD>
+<TD>ORIGINAL_PRICE</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>原幣單價</TD>
+</TR>
+<TR>
+<TD class="rt">17</TD>
+<TD>NT_PRICE</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>台幣單價</TD>
+</TR>
+<TR>
+<TD class="rt">18</TD>
+<TD>NT_AMT</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>台幣金額</TD>
+</TR>
+<TR>
+<TD class="rt">19</TD>
+<TD>PI_ALW</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>盤差容許率</TD>
+</TR>
+<TR>
+<TD class="rt">20</TD>
+<TD>APP_NO</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>補稅報單號碼</TD>
+</TR>
+<TR>
+<TD class="rt">21</TD>
+<TD>TAX_RULE</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>補稅稅則</TD>
+</TR>
+<TR>
+<TD class="rt">22</TD>
+<TD>TAX_RATE</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>補稅稅率</TD>
+</TR>
+<TR>
+<TD class="rt">23</TD>
+<TD>PRIORITY_END</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>最後擇一順序</TD>
+</TR>
+<TR>
+<TD class="rt">24</TD>
+<TD>FLAG1</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>FLAG1</TD>
+</TR>
+<TR>
+<TD class="rt">25</TD>
+<TD>FLAG2</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>FLAG2</TD>
+</TR>
+<TR>
+<TD class="rt">26</TD>
+<TD>FLAG3</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>FLAG3</TD>
+</TR>
+<TR>
+<TD class="rt">27</TD>
+<TD>FLAG4</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>FLAG4</TD>
+</TR>
+<TR>
+<TD class="rt">28</TD>
+<TD>FLAG5</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>FLAG5</TD>
+</TR>
+<TR>
+<TD class="rt">29</TD>
+<TD>NOTE1</TD>
+<TD nowrap>VARCHAR2(200 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>NOTE1</TD>
+</TR>
+<TR>
+<TD class="rt">30</TD>
+<TD>NOTE2</TD>
+<TD nowrap>VARCHAR2(200 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>NOTE2</TD>
+</TR>
+<TR>
+<TD class="rt">31</TD>
+<TD>NOTE3</TD>
+<TD nowrap>VARCHAR2(200 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>NOTE3</TD>
+</TR>
+<TR>
+<TD class="rt">32</TD>
+<TD>NOTE4</TD>
+<TD nowrap>VARCHAR2(200 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>NOTE4</TD>
+</TR>
+<TR>
+<TD class="rt">33</TD>
+<TD>NOTE5</TD>
+<TD nowrap>VARCHAR2(200 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>NOTE5</TD>
+</TR>
+<TR>
+<TD class="rt">34</TD>
+<TD>CREATE_USER</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>CREATE_USER</TD>
+</TR>
+<TR>
+<TD class="rt">35</TD>
+<TD>CREATE_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>CREATE_DATE</TD>
+</TR>
+<TR>
+<TD class="rt">36</TD>
+<TD>MAINT_USER</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>MAINT_USER</TD>
+</TR>
+<TR>
+<TD class="rt">37</TD>
+<TD>MAINT_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>MAINT_DATE</TD>
+</TR>
+<TR>
+<TD class="rt">38</TD>
+<TD>QTY_LOSS_USER</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>損耗率</TD>
+</TR>
+<TR>
+<TD class="rt">39</TD>
+<TD>CAL_FLAG</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>憑領用數除帳旗標</TD>
+</TR>
+<TR>
+<TD class="rt">40</TD>
+<TD>REMARK</TD>
+<TD nowrap>VARCHAR2(2000 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>備註</TD>
+</TR>
+<TR>
+<TD class="rt">41</TD>
+<TD>YEAR_DISPLAY</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>顯是否</TD>
+</TR>
+<TR>
+<TD class="rt">42</TD>
+<TD>GUI_TYPE</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>GUI_TYPE</TD>
+</TR>
+<TR>
+<TD class="rt">43</TD>
+<TD>ATTRIBUTE01</TD>
+<TD nowrap>VARCHAR2(255 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>ATTRIBUTE01</TD>
+</TR>
+<TR>
+<TD class="rt">44</TD>
+<TD>ATTRIBUTE02</TD>
+<TD nowrap>VARCHAR2(255 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>ATTRIBUTE02</TD>
+</TR>
+<TR>
+<TD class="rt">45</TD>
+<TD>ATTRIBUTE03</TD>
+<TD nowrap>VARCHAR2(255 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>ATTRIBUTE03</TD>
+</TR>
+<TR>
+<TD class="rt">46</TD>
+<TD>ATTRIBUTE04</TD>
+<TD nowrap>VARCHAR2(255 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>ATTRIBUTE04</TD>
+</TR>
+<TR>
+<TD class="rt">47</TD>
+<TD>ATTRIBUTE05</TD>
+<TD nowrap>VARCHAR2(255 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>ATTRIBUTE05</TD>
+</TR>
+<TR>
+<TD class="rt">48</TD>
+<TD>ATTRIBUTE06</TD>
+<TD nowrap>VARCHAR2(255 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>ATTRIBUTE06</TD>
+</TR>
+<TR>
+<TD class="rt">49</TD>
+<TD>ATTRIBUTE07</TD>
+<TD nowrap>VARCHAR2(255 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>ATTRIBUTE07</TD>
+</TR>
+<TR>
+<TD class="rt">50</TD>
+<TD>ATTRIBUTE08</TD>
+<TD nowrap>VARCHAR2(255 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>ATTRIBUTE08</TD>
+</TR>
+<TR>
+<TD class="rt">51</TD>
+<TD>ATTRIBUTE09</TD>
+<TD nowrap>VARCHAR2(255 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>ATTRIBUTE09</TD>
+</TR>
+<TR>
+<TD class="rt">52</TD>
+<TD>ATTRIBUTE10</TD>
+<TD nowrap>VARCHAR2(255 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>ATTRIBUTE10</TD>
+</TR>
+<TR>
+<TD class="rt">53</TD>
+<TD>ATTRIBUTE11</TD>
+<TD nowrap>VARCHAR2(255 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>ATTRIBUTE11</TD>
+</TR>
+<TR>
+<TD class="rt">54</TD>
+<TD>ATTRIBUTE12</TD>
+<TD nowrap>VARCHAR2(255 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>ATTRIBUTE12</TD>
+</TR>
+<TR>
+<TD class="rt">55</TD>
+<TD>ATTRIBUTE13</TD>
+<TD nowrap>VARCHAR2(255 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>ATTRIBUTE13</TD>
+</TR>
+<TR>
+<TD class="rt">56</TD>
+<TD>ATTRIBUTE14</TD>
+<TD nowrap>VARCHAR2(255 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>ATTRIBUTE14</TD>
+</TR>
+<TR>
+<TD class="rt">57</TD>
+<TD>ATTRIBUTE15</TD>
+<TD nowrap>VARCHAR2(255 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>ATTRIBUTE15</TD>
+</TR>
+<TR>
+<TD class="rt">58</TD>
+<TD>ATTRIBUTE16</TD>
+<TD nowrap>VARCHAR2(255 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>ATTRIBUTE16</TD>
+</TR>
+<TR>
+<TD class="rt">59</TD>
+<TD>ATTRIBUTE17</TD>
+<TD nowrap>VARCHAR2(255 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>ATTRIBUTE17</TD>
+</TR>
+<TR>
+<TD class="rt">60</TD>
+<TD>ATTRIBUTE18</TD>
+<TD nowrap>VARCHAR2(255 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>ATTRIBUTE18</TD>
+</TR>
+<TR>
+<TD class="rt">61</TD>
+<TD>ATTRIBUTE19</TD>
+<TD nowrap>VARCHAR2(255 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>ATTRIBUTE19</TD>
+</TR>
+<TR>
+<TD class="rt">62</TD>
+<TD>ATTRIBUTE20</TD>
+<TD nowrap>VARCHAR2(255 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>ATTRIBUTE20</TD>
+</TR>
+<TR>
+<TD class="rt">63</TD>
+<TD>CHANGE_UOM</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>前端轉換單位</TD>
+</TR>
+<TR>
+<TD class="rt">64</TD>
+<TD>CLV_FLAG</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>不入年度計算否Y/否 N/入</TD>
+</TR>
+<TR>
+<TD class="rt">65</TD>
+<TD>COMPILE_GROUP_FLAG</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>合併族群選項</TD>
+</TR>
+<TR>
+<TD class="rt">66</TD>
+<TD>COMPILE_GROUP_PRT_NO</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>合併族群申報料號</TD>
+</TR>
+<TR>
+<TD class="rt">67</TD>
+<TD>COMPILE_GROUP_DESC</TD>
+<TD nowrap>VARCHAR2(255 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>合併族群申報料號說明</TD>
+</TR>
+<TR>
+<TD class="rt">68</TD>
+<TD>USER_COMPILE_GROUP</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>使用者自訂合併族群申報料號</TD>
+</TR>
+<TR>
+<TD class="rt">69</TD>
+<TD>PURCHASE_FLAG</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>自製外購料選項</TD>
+</TR>
+<TR>
+<TD class="rt">70</TD>
+<TD>FAMILY_CODE</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>大分類</TD>
+</TR>
+<TR>
+<TD class="rt">71</TD>
+<TD>MTRL</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>材質</TD>
+</TR>
+<TR>
+<TD class="rt">72</TD>
+<TD>TAX_DISCOUNT</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>稅率折扣</TD>
+</TR>
+<TR>
+<TD class="rt">73</TD>
+<TD>GROUP_BEG_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>&nbsp;</TD>
+<TD>&nbsp;</TD>
+</TR>
+<TR>
+<TD class="rt">74</TD>
+<TD>M_UOM</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>重量/淨重單位</TD>
+</TR>
+<TR>
+<TD class="rt">75</TD>
+<TD>O_TYPE</TD>
+<TD nowrap>VARCHAR2(2 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>管制料號(E:科技管制, C:大陸來料, 空值:非管制)</TD>
+</TR>
+</TABLE>
+</CENTER>
+
+<p align="center"><i>--------- BND_PRTMST is not partitioned. ---------</i></p>
+</BODY>
+</HTML>

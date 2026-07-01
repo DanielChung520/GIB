@@ -1,0 +1,207 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html">
+<META NAME="Generator" CONTENT="TOAD">
+<LINK REL="stylesheet" TYPE="text/css" HREF="../manager_cmmt.css">
+<TITLE>Table BND_WO_TRAN in MANAGER_CMMT@GIB11G</TITLE>
+</HEAD>
+<BODY>
+<A HREF="../manager_cmmt.htm">Schema Index</A>
+<A NAME="Top"></A>
+<P>&nbsp;</P>
+<CENTER>
+<H1>Table BND_WO_TRAN in MANAGER_CMMT@GIB11G</H1>
+</CENTER>
+<A HREF="../manager_cmmt_tables2.htm">Tables</A>
+<CENTER>
+<TABLE BORDER CELLSPACING=1 CELLPADDING=2>
+<CAPTION><i>委外加工交易檔</i></CAPTION>
+<TR>
+        <TH>Col #</TH>
+        <TH>Column Name</TH>
+        <TH>Data Type</TH>
+        <TH>Not Null?</TH>
+        <TH>Comments</TH>
+</TR>
+<TR>
+<TD class="rtr">1</TD>
+<TD><B>BW_NO</B><SUB>1</SUB></TD>
+<TD nowrap>VARCHAR2(15 BYTE)</TD>
+<TD>Y</TD>
+<TD>加工記錄卡號</TD>
+</TR>
+<TR>
+<TD class="rtb">2</TD>
+<TD><B>LINE</B><SUB>2</SUB></TD>
+<TD nowrap>NUMBER</TD>
+<TD>Y</TD>
+<TD>序號</TD>
+</TR>
+<TR>
+<TD class="rt">3</TD>
+<TD>TXN_ID</TD>
+<TD nowrap>VARCHAR2(110 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>前端UNIQUE KEY</TD>
+</TR>
+<TR>
+<TD class="rt">4</TD>
+<TD>TRAN_TYPE</TD>
+<TD nowrap>VARCHAR2(2 BYTE)</TD>
+<TD>Y</TD>
+<TD>交易型態 I:進廠  O：出廠</TD>
+</TR>
+<TR>
+<TD class="rt">5</TD>
+<TD>TRAN_TYPE_ITFC</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>前端交易型態(SAP MOVING TYPE)</TD>
+</TR>
+<TR>
+<TD class="rt">6</TD>
+<TD>PRT_NO</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>Y</TD>
+<TD>進/出廠料號</TD>
+</TR>
+<TR>
+<TD class="rt">7</TD>
+<TD>TRAN_QTY</TD>
+<TD nowrap>NUMBER</TD>
+<TD>Y</TD>
+<TD>預計生產數量/進廠數量</TD>
+</TR>
+<TR>
+<TD class="rt">8</TD>
+<TD>TRAN_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>Y</TD>
+<TD>交易日期</TD>
+</TR>
+<TR>
+<TD class="rt">9</TD>
+<TD>SLIP_NO</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>進出倉單證號碼</TD>
+</TR>
+<TR>
+<TD class="rt">10</TD>
+<TD>SLIP_LINE</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>進出倉單證號碼項次</TD>
+</TR>
+<TR>
+<TD class="rt">11</TD>
+<TD>SOURCE_TYPE</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>備註 M--Menual keyin   T--結轉</TD>
+</TR>
+<TR>
+<TD class="rt">12</TD>
+<TD>STATUS</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>狀態 X:作廢 C:結案</TD>
+</TR>
+<TR>
+<TD class="rt">13</TD>
+<TD>REMARK</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>備註</TD>
+</TR>
+<TR>
+<TD class="rt">14</TD>
+<TD>RLS_NO</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>放行單證號碼</TD>
+</TR>
+<TR>
+<TD class="rt">15</TD>
+<TD>QTY_PER</TD>
+<TD nowrap>NUMBER</TD>
+<TD>Y</TD>
+<TD>單位用料量</TD>
+</TR>
+<TR>
+<TD class="rt">16</TD>
+<TD>QTY_LOSS</TD>
+<TD nowrap>NUMBER</TD>
+<TD>Y</TD>
+<TD>預計損耗數量</TD>
+</TR>
+<TR>
+<TD class="rt">17</TD>
+<TD>QTY_USE</TD>
+<TD nowrap>NUMBER</TD>
+<TD>Y</TD>
+<TD>預計使用原料數量</TD>
+</TR>
+<TR>
+<TD class="rt">18</TD>
+<TD>UNDO_SF</TD>
+<TD nowrap>NUMBER</TD>
+<TD>Y</TD>
+<TD>未加工運回原料/半成品數量</TD>
+</TR>
+<TR>
+<TD class="rt">19</TD>
+<TD>UNDO_RM</TD>
+<TD nowrap>NUMBER</TD>
+<TD>Y</TD>
+<TD>尚未運回原料數量</TD>
+</TR>
+<TR>
+<TD class="rt">20</TD>
+<TD>ADD_FLAG</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>補料資料</TD>
+</TR>
+<TR>
+<TD class="rt">21</TD>
+<TD>QTY_SC</TD>
+<TD nowrap>NUMBER</TD>
+<TD>Y</TD>
+<TD>下腳廢料運回數量</TD>
+</TR>
+<TR>
+<TD class="rt">22</TD>
+<TD>WO_RLS</TD>
+<TD nowrap>VARCHAR2(50 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>放行單號</TD>
+</TR>
+<TR>
+<TD class="rt">23</TD>
+<TD>WO_NO</TD>
+<TD nowrap>VARCHAR2(15 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>生產計畫編號</TD>
+</TR>
+<TR>
+<TD class="rt">24</TD>
+<TD>PRT_NO_RAW</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>原料料號</TD>
+</TR>
+<TR>
+<TD class="rt">25</TD>
+<TD>APP_ID</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>BOM鍵值</TD>
+</TR>
+</TABLE>
+</CENTER>
+
+<p align="center"><i>--------- BND_WO_TRAN is not partitioned. ---------</i></p>
+</BODY>
+</HTML>

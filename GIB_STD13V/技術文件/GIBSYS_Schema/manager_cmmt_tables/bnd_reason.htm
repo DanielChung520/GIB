@@ -1,0 +1,102 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html">
+<META NAME="Generator" CONTENT="TOAD">
+<LINK REL="stylesheet" TYPE="text/css" HREF="../manager_cmmt.css">
+<TITLE>Table BND_REASON in MANAGER_CMMT@GIB11G</TITLE>
+</HEAD>
+<BODY>
+<A HREF="../manager_cmmt.htm">Schema Index</A>
+<A NAME="Top"></A>
+<P>&nbsp;</P>
+<CENTER>
+<H1>Table BND_REASON in MANAGER_CMMT@GIB11G</H1>
+</CENTER>
+<A HREF="../manager_cmmt_tables1.htm">Tables</A>
+<CENTER>
+<TABLE BORDER CELLSPACING=1 CELLPADDING=2>
+<CAPTION><i>保稅交易原因檔</i></CAPTION>
+<TR>
+        <TH>Col #</TH>
+        <TH>Column Name</TH>
+        <TH>Data Type</TH>
+        <TH>Not Null?</TH>
+        <TH>Comments</TH>
+</TR>
+<TR>
+<TD class="rtr">1</TD>
+<TD><B>CODE</B></TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>Y</TD>
+<TD>原因代碼</TD>
+</TR>
+<TR>
+<TD class="rt">2</TD>
+<TD>REASON_DESC</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>欄位對應</TD>
+</TR>
+<TR>
+<TD class="rt">3</TD>
+<TD>USER_DESC</TD>
+<TD nowrap>VARCHAR2(30 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>說明</TD>
+</TR>
+<TR>
+<TD class="rt">4</TD>
+<TD>TRAN_GROUP</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>交易群組</TD>
+</TR>
+<TR>
+<TD class="rt">5</TD>
+<TD>MAPPING_VALUE</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>使用者原因說明</TD>
+</TR>
+<TR>
+<TD class="rt">6</TD>
+<TD>RLS_TERM</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>停止使用旗標，Y/N</TD>
+</TR>
+<TR>
+<TD class="rt">7</TD>
+<TD>RLS_TERM_TYPE</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>放行期限單位，日：D、月：M</TD>
+</TR>
+<TR>
+<TD class="rt">8</TD>
+<TD>VOID_FLAG</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>作廢旗標</TD>
+</TR>
+<TR>
+<TD class="rt">9</TD>
+<TD>DISPLAY_AMT_FLAG</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>&nbsp;</TD>
+</TR>
+<TR>
+<TD class="rt">10</TD>
+<TD>OUT_FLAG</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>&nbsp;</TD>
+</TR>
+</TABLE>
+</CENTER>
+
+<p align="center"><i>--------- BND_REASON is not partitioned. ---------</i></p>
+</BODY>
+</HTML>

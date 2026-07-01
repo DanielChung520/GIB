@@ -1,0 +1,305 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html">
+<META NAME="Generator" CONTENT="TOAD">
+<LINK REL="stylesheet" TYPE="text/css" HREF="../manager_cmmt.css">
+<TITLE>Table CUSTS in MANAGER_CMMT@GIB11G</TITLE>
+</HEAD>
+<BODY>
+<A HREF="../manager_cmmt.htm">Schema Index</A>
+<A NAME="Top"></A>
+<P>&nbsp;</P>
+<CENTER>
+<H1>Table CUSTS in MANAGER_CMMT@GIB11G</H1>
+</CENTER>
+<A HREF="../manager_cmmt_tables2.htm">Tables</A>
+<CENTER>
+<TABLE BORDER CELLSPACING=1 CELLPADDING=2>
+<CAPTION><i>客戶主檔</i></CAPTION>
+<TR>
+        <TH>Col #</TH>
+        <TH>Column Name</TH>
+        <TH>Data Type</TH>
+        <TH>Not Null?</TH>
+        <TH>Comments</TH>
+</TR>
+<TR>
+<TD class="rtr">1</TD>
+<TD><B>ID</B></TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>Y</TD>
+<TD>客戶代碼</TD>
+</TR>
+<TR>
+<TD class="rtr">2</TD>
+<TD>REGION_CD_REGION_NO</TD>
+<TD nowrap>VARCHAR2(6 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>地區代碼</TD>
+</TR>
+<TR>
+<TD class="rtr">3</TD>
+<TD>RCV_CODE</TD>
+<TD nowrap>VARCHAR2(8 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>收款條件代碼</TD>
+</TR>
+<TR>
+<TD class="rtr">4</TD>
+<TD>SHPMTH_CODE</TD>
+<TD nowrap>VARCHAR2(3 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>運輸方式代碼</TD>
+</TR>
+<TR>
+<TD class="rtr">5</TD>
+<TD>CHANNEL_CD_CHAN_CD</TD>
+<TD nowrap>VARCHAR2(3 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>通路別代碼</TD>
+</TR>
+<TR>
+<TD class="rtr">6</TD>
+<TD>ORG_CODE</TD>
+<TD nowrap>VARCHAR2(7 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>業務單位代碼</TD>
+</TR>
+<TR>
+<TD class="rtr">7</TD>
+<TD>PRCRUL_CODE</TD>
+<TD nowrap>VARCHAR2(3 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>價格條款代碼</TD>
+</TR>
+<TR>
+<TD class="rtr">8</TD>
+<TD>CURR_CODE</TD>
+<TD nowrap>VARCHAR2(6 BYTE)</TD>
+<TD>Y</TD>
+<TD>幣別</TD>
+</TR>
+<TR>
+<TD class="rt">9</TD>
+<TD>USER_TYPE</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>Y</TD>
+<TD>客戶類別</TD>
+</TR>
+<TR>
+<TD class="rt">10</TD>
+<TD>STATUS</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>Y</TD>
+<TD>狀態</TD>
+</TR>
+<TR>
+<TD class="rt">11</TD>
+<TD>CREATE_USER</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>Y</TD>
+<TD>資料建立者</TD>
+</TR>
+<TR>
+<TD class="rt">12</TD>
+<TD>CREATE_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>Y</TD>
+<TD>建立日期</TD>
+</TR>
+<TR>
+<TD class="rt">13</TD>
+<TD>MAINT_USER</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>Y</TD>
+<TD>資料最後維護者</TD>
+</TR>
+<TR>
+<TD class="rt">14</TD>
+<TD>MAINT_DATE</TD>
+<TD nowrap>DATE</TD>
+<TD>Y</TD>
+<TD>維護日期</TD>
+</TR>
+<TR>
+<TD class="rt">15</TD>
+<TD>CUST_NAME</TD>
+<TD nowrap>VARCHAR2(80 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>客戶名稱</TD>
+</TR>
+<TR>
+<TD class="rt">16</TD>
+<TD>CUST_OWNER</TD>
+<TD nowrap>VARCHAR2(20 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>負責人</TD>
+</TR>
+<TR>
+<TD class="rt">17</TD>
+<TD>CONTACTER</TD>
+<TD nowrap>VARCHAR2(30 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>連絡人</TD>
+</TR>
+<TR>
+<TD class="rt">18</TD>
+<TD>TELEPHONE</TD>
+<TD nowrap>VARCHAR2(22 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>聯絡電話</TD>
+</TR>
+<TR>
+<TD class="rt">19</TD>
+<TD>FAX</TD>
+<TD nowrap>VARCHAR2(22 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>傳真號碼</TD>
+</TR>
+<TR>
+<TD class="rt">20</TD>
+<TD>GUI_NUM</TD>
+<TD nowrap>VARCHAR2(8 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>統一猵號</TD>
+</TR>
+<TR>
+<TD class="rt">21</TD>
+<TD>CUST_TYPE</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>型態</TD>
+</TR>
+<TR>
+<TD class="rt">22</TD>
+<TD>GSM_BBC</TD>
+<TD nowrap>VARCHAR2(18 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>BBC/行動電話</TD>
+</TR>
+<TR>
+<TD class="rt">23</TD>
+<TD>IND_TYPE</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>產業別</TD>
+</TR>
+<TR>
+<TD class="rt">24</TD>
+<TD>INCL_BONUS</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>收款獎金有否</TD>
+</TR>
+<TR>
+<TD class="rt">25</TD>
+<TD>GUI_RMK</TD>
+<TD nowrap>VARCHAR2(80 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>發票備註</TD>
+</TR>
+<TR>
+<TD class="rt">26</TD>
+<TD>RMK_MTH</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>發票備註方式</TD>
+</TR>
+<TR>
+<TD class="rt">27</TD>
+<TD>CREDIT_LIMIT</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>信用額度</TD>
+</TR>
+<TR>
+<TD class="rt">28</TD>
+<TD>CREDIT_BAL</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>客戶目前信用額度</TD>
+</TR>
+<TR>
+<TD class="rt">29</TD>
+<TD>GUI_AREA</TD>
+<TD nowrap>VARCHAR2(8 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>發票區域</TD>
+</TR>
+<TR>
+<TD class="rt">30</TD>
+<TD>GUI_TO</TD>
+<TD nowrap>VARCHAR2(10 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>指定發票開立對象</TD>
+</TR>
+<TR>
+<TD class="rt">31</TD>
+<TD>SHIP_PRIOITY</TD>
+<TD nowrap>NUMBER</TD>
+<TD>&nbsp;</TD>
+<TD>出貨優先度</TD>
+</TR>
+<TR>
+<TD class="rt">32</TD>
+<TD>E_M_NO</TD>
+<TD nowrap>VARCHAR2(30 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>E_MAIL</TD>
+</TR>
+<TR>
+<TD class="rtr">33</TD>
+<TD>MH_WAR_CODE</TD>
+<TD nowrap>VARCHAR2(6 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>倉庫代碼</TD>
+</TR>
+<TR>
+<TD class="rt">34</TD>
+<TD>SHTG_MTD</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>缺貨處理方式</TD>
+</TR>
+<TR>
+<TD class="rt">35</TD>
+<TD>NET_ADDR</TD>
+<TD nowrap>VARCHAR2(30 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>網路地址</TD>
+</TR>
+<TR>
+<TD class="rt">36</TD>
+<TD>GUI_MTD</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>發票開立方式</TD>
+</TR>
+<TR>
+<TD class="rt">37</TD>
+<TD>SEGMENT_CODE</TD>
+<TD nowrap>VARCHAR2(9 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>財務銷售類別</TD>
+</TR>
+<TR>
+<TD class="rt">38</TD>
+<TD>KEY_CUST</TD>
+<TD nowrap>VARCHAR2(1 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>主要客戶</TD>
+</TR>
+<TR>
+<TD class="rt">39</TD>
+<TD>RCV_MTD</TD>
+<TD nowrap>VARCHAR2(2 BYTE)</TD>
+<TD>&nbsp;</TD>
+<TD>收款方式</TD>
+</TR>
+</TABLE>
+</CENTER>
+
+<p align="center"><i>--------- CUSTS is not partitioned. ---------</i></p>
+</BODY>
+</HTML>

@@ -1,0 +1,35 @@
+
+-->先開資料庫 ORAGIB
+-->裝6I程式
+-->安裝6I ADMIN TABLE
+
+1.8I資料庫,6I PATH5
+
+2.資料庫名稱 : ORAGIB
+
+2.nls_lang :AMERICAN_AMERICA.ZHT16BIG5 已避免 日期資料無法匯入
+
+3.放行單 RLS
+
+4.發貨中心 DIS
+
+5.機器設備帳 MAC
+
+6.REPORT 程式統一放置在GIB 目錄,若有FORM CALL REPORT 程式,請個別放置個別目錄,REPORT 一樣GIB 開頭
+
+7.GIBSYS(安裝管理者) PASSWORD GIBSYS
+
+8.GIG_SETUP.TXT SQL
+
+9.執行完後請將 D2KWUTIL.PLL 存入DATABASE BY USER
+
+10.DEFAULT USER MANAGER/ORAUSER/GIBUSER
+
+11.DEFAULT TABLESPACE USERS/TEMPS
+
+12.DATABASE INIT*.ORA 中須設定 GLOBAL.NAME = 'FLASE'
+
+13.RUN PACKAGE DATA 必須在英文模式下執行.
+
+14.若執行完set up後,執行程式若無法產生工作排程的話,請 在 SYS/change_on_install下
+                       執行  GRANT ALL ON DBA_JOBS_RUNNING TO MANAGER;

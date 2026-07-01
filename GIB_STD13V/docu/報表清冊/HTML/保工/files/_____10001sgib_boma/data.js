@@ -1,0 +1,71 @@
+﻿$axure.loadCurrentPage({
+  "url":"_____10001sgib_boma.html",
+  "generationDate":new Date(1403865873728.79),
+  "isCanvasEnabled":false,
+  "variables":["OnLoadVariable"],
+  "page":{
+    "packageId":"365b610ead654bcdaa55e53bcf3bcb65",
+    "type":"Axure:Page",
+    "name":"用料清表_10001SGIB_BOMA",
+    "notes":{
+},
+    "style":{
+      "baseStyle":"627587b6038d43cca051c114ac41ad32",
+      "pageAlignment":"near",
+      "fill":{
+        "fillType":"solid",
+        "color":0xFFFFFFFF},
+      "image":null,
+      "imageHorizontalAlignment":"near",
+      "imageVerticalAlignment":"near",
+      "imageRepeat":"auto",
+      "favicon":null,
+      "sketchFactor":"0",
+      "colorStyle":"appliedColor",
+      "fontName":"Applied Font",
+      "borderWidth":"0"},
+    "adaptiveStyles":{
+},
+    "interactionMap":{
+},
+    "diagram":{
+      "objects":[{
+          "id":"20332644431a4e0eaddea7d857f450f7",
+          "label":"",
+          "type":"imageBox",
+          "styleType":"imageBox",
+          "visible":true,
+          "style":{
+            "location":{
+              "x":110,
+              "y":80},
+            "size":{
+              "width":764,
+              "height":744}},
+          "adaptiveStyles":{
+},
+          "objects":[{
+              "id":"b2f1f55cb18b47f085ecf978b6e53ff1",
+              "label":"",
+              "isContained":true,
+              "type":"richTextPanel",
+              "styleType":"paragraph",
+              "visible":true,
+              "style":{
+                "location":{
+                  "x":110,
+                  "y":80},
+                "size":{
+                  "width":764,
+                  "height":744}},
+              "adaptiveStyles":{
+}}],
+          "images":{
+            "normal~":"images/_____10001sgib_boma/u0.png"}}]}},
+  "masters":{
+},
+  "objectPaths":{
+    "20332644431a4e0eaddea7d857f450f7":{
+      "scriptId":"u0"},
+    "b2f1f55cb18b47f085ecf978b6e53ff1":{
+      "scriptId":"u1"}}});

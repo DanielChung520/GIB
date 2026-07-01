@@ -1,0 +1,71 @@
+﻿$axure.loadCurrentPage({
+  "url":"_______10001sgib_2ba.html",
+  "generationDate":new Date(1403865873770.77),
+  "isCanvasEnabled":false,
+  "variables":["OnLoadVariable"],
+  "page":{
+    "packageId":"2eae59e4b76942e5bee9f5ed59be54fb",
+    "type":"Axure:Page",
+    "name":"用料清表函文_10001SGIB_2BA",
+    "notes":{
+},
+    "style":{
+      "baseStyle":"627587b6038d43cca051c114ac41ad32",
+      "pageAlignment":"near",
+      "fill":{
+        "fillType":"solid",
+        "color":0xFFFFFFFF},
+      "image":null,
+      "imageHorizontalAlignment":"near",
+      "imageVerticalAlignment":"near",
+      "imageRepeat":"auto",
+      "favicon":null,
+      "sketchFactor":"0",
+      "colorStyle":"appliedColor",
+      "fontName":"Applied Font",
+      "borderWidth":"0"},
+    "adaptiveStyles":{
+},
+    "interactionMap":{
+},
+    "diagram":{
+      "objects":[{
+          "id":"5a31b4a88eb14c3abc3c7ed464028c59",
+          "label":"",
+          "type":"imageBox",
+          "styleType":"imageBox",
+          "visible":true,
+          "style":{
+            "location":{
+              "x":90,
+              "y":28},
+            "size":{
+              "width":790,
+              "height":942}},
+          "adaptiveStyles":{
+},
+          "objects":[{
+              "id":"b20b220f6be8461c8d118a742ec8e139",
+              "label":"",
+              "isContained":true,
+              "type":"richTextPanel",
+              "styleType":"paragraph",
+              "visible":true,
+              "style":{
+                "location":{
+                  "x":90,
+                  "y":28},
+                "size":{
+                  "width":790,
+                  "height":942}},
+              "adaptiveStyles":{
+}}],
+          "images":{
+            "normal~":"images/_______10001sgib_2ba/u0.png"}}]}},
+  "masters":{
+},
+  "objectPaths":{
+    "5a31b4a88eb14c3abc3c7ed464028c59":{
+      "scriptId":"u0"},
+    "b20b220f6be8461c8d118a742ec8e139":{
+      "scriptId":"u1"}}});

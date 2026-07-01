@@ -1,0 +1,245 @@
+﻿$axure.loadCurrentPage({
+  "url":"_______10001sgib_rlar.html",
+  "generationDate":new Date(1403865870153.35),
+  "isCanvasEnabled":false,
+  "variables":["OnLoadVariable"],
+  "page":{
+    "packageId":"46996e9c6b0e418383fc0ec1f797e1bd",
+    "type":"Axure:Page",
+    "name":"出廠申請單列印10001SGIB_RLAR",
+    "notes":{
+},
+    "style":{
+      "baseStyle":"627587b6038d43cca051c114ac41ad32",
+      "pageAlignment":"near",
+      "fill":{
+        "fillType":"solid",
+        "color":0xFFFFFFFF},
+      "image":null,
+      "imageHorizontalAlignment":"near",
+      "imageVerticalAlignment":"near",
+      "imageRepeat":"auto",
+      "favicon":null,
+      "sketchFactor":"0",
+      "colorStyle":"appliedColor",
+      "fontName":"Applied Font",
+      "borderWidth":"0"},
+    "adaptiveStyles":{
+},
+    "interactionMap":{
+},
+    "diagram":{
+      "objects":[{
+          "id":"9dbf0b4fc39f466aa1352d4519dd1258",
+          "label":"",
+          "type":"buttonShape",
+          "styleType":"paragraph",
+          "visible":true,
+          "style":{
+            "fontSize":"20px",
+            "foreGroundFill":{
+              "fillType":"solid",
+              "color":0xFFFF0000,
+              "opacity":1},
+            "location":{
+              "x":50,
+              "y":50},
+            "size":{
+              "width":190,
+              "height":24}},
+          "adaptiveStyles":{
+},
+          "objects":[{
+              "id":"a9557100acc84204b991f52f0d148130",
+              "label":"",
+              "isContained":true,
+              "type":"richTextPanel",
+              "styleType":"paragraph",
+              "visible":true,
+              "style":{
+                "fontSize":"20px",
+                "foreGroundFill":{
+                  "fillType":"solid",
+                  "color":0xFFFF0000,
+                  "opacity":1},
+                "location":{
+                  "x":50,
+                  "y":50},
+                "size":{
+                  "width":190,
+                  "height":24}},
+              "adaptiveStyles":{
+}}],
+          "images":{
+            "normal~":"resources/images/transparent.gif"}},
+{
+          "id":"ea9e6b13b91d4111972e1fe17a44fea2",
+          "label":"",
+          "type":"horizontalLine",
+          "styleType":"horizontalLine",
+          "visible":true,
+          "style":{
+            "location":{
+              "x":50,
+              "y":100},
+            "size":{
+              "width":850,
+              "height":10}},
+          "adaptiveStyles":{
+},
+          "images":{
+            "start~":"resources/images/transparent.gif",
+            "end~":"resources/images/transparent.gif",
+            "line~":"images/_______10001sgib_rlar/u2_line.png"}},
+{
+          "id":"0c36c10045fd439eaf7a5e6da9e27716",
+          "label":"",
+          "type":"referenceDiagramObject",
+          "styleType":"referenceDiagramObject",
+          "visible":true,
+          "style":{
+            "location":{
+              "x":50,
+              "y":10}},
+          "adaptiveStyles":{
+},
+          "masterId":"4fa7d6cd1e9a45598af1b07944f413ea"},
+{
+          "id":"e9ea91d77f2747ae9d10276bd1fce4b6",
+          "label":"",
+          "type":"imageBox",
+          "styleType":"imageBox",
+          "visible":true,
+          "style":{
+            "location":{
+              "x":50,
+              "y":138},
+            "size":{
+              "width":820,
+              "height":922}},
+          "adaptiveStyles":{
+},
+          "objects":[{
+              "id":"fcf69868fb2747e3bb86c0a73e092f98",
+              "label":"",
+              "isContained":true,
+              "type":"richTextPanel",
+              "styleType":"paragraph",
+              "visible":true,
+              "style":{
+                "location":{
+                  "x":50,
+                  "y":138},
+                "size":{
+                  "width":820,
+                  "height":922}},
+              "adaptiveStyles":{
+}}],
+          "images":{
+            "normal~":"images/_______10001sgib_rlar/u7.png"}}]}},
+  "masters":{
+    "4fa7d6cd1e9a45598af1b07944f413ea":{
+      "packageId":"4fa7d6cd1e9a45598af1b07944f413ea",
+      "type":"Axure:Master",
+      "name":"清單列表",
+      "notes":{
+},
+      "style":{
+        "baseStyle":"627587b6038d43cca051c114ac41ad32",
+        "pageAlignment":"near",
+        "fill":{
+          "fillType":"solid",
+          "color":0xFFFFFFFF},
+        "image":null,
+        "imageHorizontalAlignment":"near",
+        "imageVerticalAlignment":"near",
+        "imageRepeat":"auto",
+        "favicon":null,
+        "sketchFactor":"0",
+        "colorStyle":"appliedColor",
+        "fontName":"Applied Font",
+        "borderWidth":"0"},
+      "adaptiveStyles":{
+},
+      "interactionMap":{
+},
+      "diagram":{
+        "objects":[{
+            "id":"561ecf6b56304b229c921a5068d34aa3",
+            "label":"",
+            "type":"buttonShape",
+            "styleType":"paragraph",
+            "visible":true,
+            "style":{
+              "foreGroundFill":{
+                "fillType":"solid",
+                "color":0xFF000000,
+                "opacity":1},
+              "size":{
+                "width":130,
+                "height":16}},
+            "adaptiveStyles":{
+},
+            "objects":[{
+                "id":"f230f2569b244b3389bd8c3daa5ac5cb",
+                "label":"",
+                "isContained":true,
+                "type":"richTextPanel",
+                "styleType":"paragraph",
+                "visible":true,
+                "style":{
+                  "foreGroundFill":{
+                    "fillType":"solid",
+                    "color":0xFF000000,
+                    "opacity":1},
+                  "size":{
+                    "width":130,
+                    "height":16}},
+                "adaptiveStyles":{
+},
+                "objects":[{
+                    "id":"2f40892da0ff4587a32a67a67eb69910",
+                    "label":"",
+                    "type":"hyperlink",
+                    "styleType":"hyperlink",
+                    "visible":true,
+                    "style":{
+                      "fontSize":"14px"},
+                    "adaptiveStyles":{
+},
+                    "interactionMap":{
+                      "onClick":{
+                        "description":"OnClick",
+                        "cases":[{
+                            "description":"Case 1",
+                            "isNewIfGroup":false,
+                            "actions":[{
+                                "action":"linkWindow",
+                                "description":"Open 報表清單 in Current Window",
+                                "target":{
+                                  "targetType":"page",
+                                  "url":"報表清單.html",
+                                  "includeVariables":true},
+                                "linkType":"current"}]}]}},
+                    "tabbable":true}]}],
+            "images":{
+              "normal~":"resources/images/transparent.gif"}}]}}},
+  "objectPaths":{
+    "9dbf0b4fc39f466aa1352d4519dd1258":{
+      "scriptId":"u0"},
+    "a9557100acc84204b991f52f0d148130":{
+      "scriptId":"u1"},
+    "ea9e6b13b91d4111972e1fe17a44fea2":{
+      "scriptId":"u2"},
+    "0c36c10045fd439eaf7a5e6da9e27716":{
+      "scriptId":"u3",
+      "561ecf6b56304b229c921a5068d34aa3":{
+        "scriptId":"u4"},
+      "f230f2569b244b3389bd8c3daa5ac5cb":{
+        "scriptId":"u5"},
+      "2f40892da0ff4587a32a67a67eb69910":{
+        "scriptId":"u6"}},
+    "e9ea91d77f2747ae9d10276bd1fce4b6":{
+      "scriptId":"u7"},
+    "fcf69868fb2747e3bb86c0a73e092f98":{
+      "scriptId":"u8"}}});

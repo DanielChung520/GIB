@@ -1,0 +1,171 @@
+  cursor d is select prt_no,type,sum(qty_requ)qty_requ
+                from bnd_fgc_m,bnd_fgc_d
+               where year = :year
+                 and id = bfgm_id
+              group by prt_no,type;
+      
+  cursor d2 is select prt_no,/*type,*/MAX(PHY_NO) PHY_NO,MAX(BG_GROUP_PRT) BG_GROUP_PRT,MAX(PRIORITY) PRIORITY
+                from bnd_fgc_m,bnd_fgc_d
+               where year = :year
+                 and id = bfgm_id
+                 AND PRT_NO NOT IN (SELECT A.PRT_NO FROM BND_PHY_ANALYSIS A,BND_PHY B WHERE A.PHY_NO = B.NO AND B.YEAR = BND_FGC_M.YEAR)
+                 GROUP BY PRT_NO--,TYPE
+                 HAVING NVL(SUM(QTY_REQU),0) > 0;
+
+  cursor scr is select b.prt_no,B.app_id,sum(B.sc_qty/DECODE(NVL(TO_NUMBER(C.NOTE1),1),0,1,NVL(TO_NUMBER(C.NOTE1),1)))tran_qty 
+                  from bnd_scr_m a,bnd_scr_d b,bnd_prtmst c
+                 where no = bscrm_no
+                   and b.prt_no = c.prt_no
+                   AND B.APP_ID IS NOT NULL
+                   and a.status = 'C'
+                   and trunc(A.sc_date) between :beg_date and :end_date
+                   and c.prt_type in ('FG','SF')
+                   and nvl(c.beg_date,:end_date) <= :end_date--Add by Effie 20110728
+                  /* and trunc(sc_date) between trunc(d.beg_date) and trunc(d.end_date)*/
+                 group by b.prt_no,B.app_id;
+
+         cursor c is select c.prt_no,C.app_id,
+                            decode(substr(C.tran_code,1,2),'RF','SF','RI','SI','RS','SF',tran_code)tran_code,
+                            sum(decode(substr(C.tran_code,1,2),'RI',-tran_qty/DECODE(NVL(TO_NUMBER(D.NOTE1),1),0,1,NVL(TO_NUMBER(D.NOTE1),1)),
+                                                               'RF',-tran_qty/DECODE(NVL(TO_NUMBER(D.NOTE1),1),0,1,NVL(TO_NUMBER(D.NOTE1),1)),
+                                                               'SI-',-tran_qty/DECODE(NVL(TO_NUMBER(D.NOTE1),1),0,1,NVL(TO_NUMBER(D.NOTE1),1)),
+                                                               'SF-',-tran_qty/DECODE(NVL(TO_NUMBER(D.NOTE1),1),0,1,NVL(TO_NUMBER(D.NOTE1),1)),
+                                                               'RF-',-tran_qty/DECODE(NVL(TO_NUMBER(D.NOTE1),1),0,1,NVL(TO_NUMBER(D.NOTE1),1)),
+                                                               'RI-',-tran_qty/DECODE(NVL(TO_NUMBER(D.NOTE1),1),0,1,NVL(TO_NUMBER(D.NOTE1),1)),
+                                                               'SC-',-tran_qty/DECODE(NVL(TO_NUMBER(D.NOTE1),1),0,1,NVL(TO_NUMBER(D.NOTE1),1)),
+                                                               'RS-',-tran_qty/DECODE(NVL(TO_NUMBER(D.NOTE1),1),0,1,NVL(TO_NUMBER(D.NOTE1),1)),
+                                                               tran_qty/DECODE(NVL(TO_NUMBER(D.NOTE1),1),0,1,NVL(TO_NUMBER(D.NOTE1),1)))) tran_qty
+                       from bnd_trans c,BND_PRTMST D
+                      where  c.period_id between :beg_id and :end_id
+                        AND C.PRT_NO = D.PRT_NO
+                        and substr(C.tran_code,1,2) in ('SF','SI','RF','RI','RS')
+                        and decode(c.prt_type,'SF','FG',c.prt_type) = 'FG'
+                        AND C.APP_ID IS NOT NULL
+                        AND C.STATUS = 'O'
+                      /*  and trunc(c.tran_date) between nvl(trunc(a.beg_date),trunc(c.tran_date)) and nvl(trunc(a.end_date),trunc(c.tran_date))*/
+                      group by c.prt_no,C.app_id,decode(substr(C.tran_code,1,2),'RF','SF','RI','SI','RS','SF',C.tran_code);
+
+         update bnd_phy_analysis set f_sale_qty = nvl(f_sale_qty,0) + nvl(d1.qty_requ,0)
+          where phy_no = :no
+            and prt_no = d1.prt_no;
+
+     update bnd_phy_analysis set book_qty = nvl(b_beg_qty,0)+nvl(b_ttl_in,0)-
+                                            nvl(f_sale_qty,0)-nvl(sale_qty,0)-nvl(out_qty,0)-nvl(scrap_qty,0)                                      
+      where phy_no = :no 
+        and nvl(cal_flag,'N')<>'Y';
+
+ cursor d is select A.prt_no,A.bg_group_prt,nvl(A.pi_alw,0)pi_alw,bbeg_qty,nbeg_qty,A.priority,A.cal_flag 
+               from bnd_analysis_prt_v a,bnd_group_beg b,BND_PRTMST P
+                where a.prt_no = b.bp_prt_no(+)
+                  and NVL(b.year(+),:YEAR) = :year
+                  and a.prt_no = p.prt_no
+                  and nvl(beg_date,:end_date) <= :end_date;--Add by Effie 20110728
+
+      select nvl(in_yttl,0),nvl(ni_yttl,0),
+             /*nvl(rs_yttl,0)*/ NVL(SIF_YTTL,0),nvl(sc_yttl,0),nvl((mi_yttl-mr_yttl),0)
+        into v_bin,v_nin,
+             v_rs,v_sc,v_ma_mi
+        from bnd_prtmst_flow 
+       where period_id = :end_id
+         and bp_prt_no = d1.prt_no;
+
+    if d1.cal_flag='N' then         
+      select nvl(sum(stk_qty),0)
+        into v_phy
+        from bnd_stock
+       where phy_no = :no
+         and prt_no = d1.prt_no;
+    elsif d1.cal_flag='Y' then 
+      select nvl(sum(stk_qty),0)
+        into v_phy
+        from bnd_stock
+       where phy_no = :no
+         and prt_no = d1.prt_no
+         and stk_type<>'2';
+    end if;
+
+      select sum(sc_qty) into v_sc
+        from bnd_scr_m a,bnd_scr_d b,bnd_prtmst c
+       where no = bscrm_no
+         and trunc(sc_date) between :beg_date and :end_date
+         and a.status = 'C'
+         and b.prt_no = c.prt_no
+         and b.prt_no = d1.prt_no
+         and c.prt_type in ('RM','MA');
+
+  cursor FG is select b.id,stk_no,b.prt_no,
+                      STK_QTY/DECODE(NVL(TO_NUMBER(E.NOTE1),1),0,1,NVL(TO_NUMBER(E.NOTE1),1))  stk_qty,stk_type,b.prt_type,seq,B.app_id,e.bg_group_prt
+                from bnd_phy a,bnd_stock b,bnd_prtmst e
+               where a.no = :no
+                 and b.phy_no = a.no
+                 and b.prt_type IN ('FG','SF')
+                 AND B.APP_ID IS NOT NULL
+                /* and trunc(a.end_date) between nvl(trunc(d.beg_date),trunc(a.end_date)) and nvl(trunc(d.end_date),trunc(a.end_date))*/           
+                 and e.prt_no = b.prt_no       
+                 AND NVL(E.BEG_DATE,:BND_PHY.END_DATE)<=:BND_PHY.END_DATE -- ADD in 2011.7.27 NEKO
+               order by stk_no;
+               
+  cursor d is select prt_no,sum(nvl(fg_qty,0)+nvl(wfg_qty,0)+nvl(wsf_qty,0))s_qty
+                from bnd_stock_sum
+               where phy_no = :no
+               group by prt_no;
+
+      cursor c is select prt_no,b_beg_qty,b_ttl_in,n_beg_qty,n_ttl_in,
+                         f_sale_qty,sale_qty,out_qty,scrap_qty,book_qty,phy_qty
+                    from bnd_phy_analysis
+                   where phy_no = :no
+                   order by prt_no;
+
+  cursor c is select id,stk_no,a.prt_no,stk_type,stk_qty,bg_group_prt
+                from bnd_stock a,bnd_prtmst b
+               where a.phy_no = :no              
+                 and a.prt_type ='MA'
+                 and b.prt_no = a.prt_no
+                 and NVL(b.cal_flag,'N')='Y'
+                 AND NVL(B.BEG_DATE,:BND_PHY.END_DATE)<=:BND_PHY.END_DATE -- ADD in 2011.7.27 NEKO
+               order by a.prt_no;
+
+  cursor d is select prt_no,type,sum(qty_requ)qty_requ
+                from bnd_fgc_m,bnd_fgc_d
+               where year = :year
+                 and id = bfgm_id
+              group by prt_no,type;
+
+  cursor d2 is select prt_no,/*type,*/MAX(PHY_NO) PHY_NO,MAX(BG_GROUP_PRT) BG_GROUP_PRT,MAX(PRIORITY) PRIORITY
+                from bnd_fgc_m,bnd_fgc_d
+               where year = :year
+                 and id = bfgm_id
+                 AND PRT_NO NOT IN (SELECT A.PRT_NO FROM BND_PHY_ANALYSIS A,BND_PHY B WHERE A.PHY_NO = B.NO AND B.YEAR = BND_FGC_M.YEAR)
+                 GROUP BY PRT_NO--,TYPE
+                 HAVING NVL(SUM(QTY_REQU),0) > 0;
+
+  cursor scr is select DECODE(:PARAMETER.GROUP,'Y',NVL(C.COMPILE_GROUP_PRT_NO,B.PRT_NO),C.prt_no) PRT_NO,B.app_id,sum(B.sc_qty/DECODE(NVL(TO_NUMBER(C.NOTE1),1),0,1,NVL(TO_NUMBER(C.NOTE1),1)))tran_qty 
+                  from bnd_scr_m a,bnd_scr_d b,bnd_prtmst c
+                 where no = bscrm_no
+                   and b.prt_no = c.prt_no
+                   AND B.APP_ID IS NOT NULL
+                   and a.status = 'C'
+                   and trunc(A.sc_date) between :beg_date and :end_date
+                   and c.prt_type in ('FG','SF')
+                   and nvl(c.beg_date,:end_date) <= :end_date--Add by Effie 20110728
+                 group by DECODE(:PARAMETER.GROUP,'Y',NVL(C.COMPILE_GROUP_PRT_NO,B.PRT_NO),C.prt_no) ,B.app_id;
+
+         cursor c is select DECODE(:PARAMETER.GROUP,'Y',NVL(D.COMPILE_GROUP_PRT_NO,C.PRT_NO),D.prt_no)prt_no,c.app_id,
+                            decode(substr(C.tran_code,1,2),'RS','SF',tran_code)tran_code,
+                           -- substr(C.tran_code,1,2) tran_code,
+                            sum(decode(c.tran_code,'SI-',-tran_qty/DECODE(NVL(TO_NUMBER(D.NOTE1),1),0,1,NVL(TO_NUMBER(D.NOTE1),1)),
+                                                   'SF-',-tran_qty/DECODE(NVL(TO_NUMBER(D.NOTE1),1),0,1,NVL(TO_NUMBER(D.NOTE1),1)),
+                                                   'RF-',-tran_qty/DECODE(NVL(TO_NUMBER(D.NOTE1),1),0,1,NVL(TO_NUMBER(D.NOTE1),1)),
+                                                   'RI-',-tran_qty/DECODE(NVL(TO_NUMBER(D.NOTE1),1),0,1,NVL(TO_NUMBER(D.NOTE1),1)),
+                                                   'SC-',-tran_qty/DECODE(NVL(TO_NUMBER(D.NOTE1),1),0,1,NVL(TO_NUMBER(D.NOTE1),1)),
+                                                   'RS-',-tran_qty/DECODE(NVL(TO_NUMBER(D.NOTE1),1),0,1,NVL(TO_NUMBER(D.NOTE1),1)),
+                                                   tran_qty/DECODE(NVL(TO_NUMBER(D.NOTE1),1),0,1,NVL(TO_NUMBER(D.NOTE1),1))))tran_qty
+                       from bnd_trans c,BND_PRTMST D
+                      where  c.period_id between :beg_id and :end_id
+                        AND  C.PRT_NO = D.PRT_NO
+                        and substr(C.tran_code,1,2) in ('SF','SI','RF','RI','RS')
+                        and decode(D.prt_type,'SF','FG',D.prt_type) = 'FG'
+                        AND C.APP_ID IS NOT NULL
+                        AND C.STATUS = 'O'
+                      group by DECODE(:PARAMETER.GROUP,'Y',NVL(D.COMPILE_GROUP_PRT_NO,C.PRT_NO),D.prt_no),C.app_id
+                               ,decode(substr(C.tran_code,1,2),'RS','SF',tran_code);

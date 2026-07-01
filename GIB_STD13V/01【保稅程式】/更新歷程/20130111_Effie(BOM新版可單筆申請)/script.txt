@@ -1,0 +1,2 @@
+alter table BND_BOM_APP_TEMP_LIST add app_flag  varchar2(1);
+comment on column BND_BOM_APP_TEMP_LIST.app_flag is '¥Ó½ÐºX¼Ð';

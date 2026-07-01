@@ -1,0 +1,32 @@
+[06/13/14 12:06:50 台北標準時間]::Client Status [ConnId=0, PID=904]
+	>> ERROR: Abnormal termination, Error Code: C0000006 IN_PAGE_ERROR
+
+======================= STACK DUMP =======================
+
+Fault address:  67DF6BAC 01:00045BAC
+Module: C:\oracle\D2KP16\BIN\DEB60.dll
+
+System Information:
+Operating System: Windows NT Version 5.1 Build 2600 Service Pack 2
+Command line: "C:\oracle\D2KP16\BIN\ifrun60.EXE" SC_SMAIN
+FORM/BLOCK/FIELD: SC_SMAIN:NAVIGATOR_CONTROL.TREE_OPEN
+Last Trigger: KEY-EXIT - (In Progress)
+Msg: <NULL>
+Last Builtin: Add_List_Element - (Successfully Completed)
+
+Registers:
+EAX:01CFE918
+EBX:01B64DE0
+ECX:0000001A
+EDX:00000289
+ESI:01B65000
+EDI:01CFEB38
+CS:EIP:001B:67DF6BAC
+SS:ESP:0023:0012DCE8  EBP:00000014
+DS:0023  ES:0023  FS:003B  GS:0000
+Flags:00010212
+------------------- Call Stack Trace ---------------------
+Frameptr   RetAddr  Param#1  Param#2  Param#3  Param#4  Function Name       
+------------------- End of Stack Trace -------------------
+
+
