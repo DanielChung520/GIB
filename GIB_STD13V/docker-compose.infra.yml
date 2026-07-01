@@ -1,0 +1,45 @@
+version: "3.8"
+
+# ============================================
+# docker-compose.infra.yml — 共享 PostgreSQL 基礎設施
+# ============================================
+# 用途：作為跨專案的基礎服務，類似 ArangoDB 的單實例多 Database 模式
+# 每個專案一個獨立的 database（類似 Oracle SID），完全隔離
+#
+# 啟動方式：
+#   docker compose -f docker-compose.infra.yml up -d
+#
+# 預設帳號：
+#   user:     gibuser
+#   password: gibpass
+#   database: 僅供管理員連線用（實際專案各自創建 database）
+
+services:
+  shared-postgres:
+    image: postgres:16-alpine
+    container_name: shared-postgres
+    environment:
+      POSTGRES_USER: ${PGUSER:-gibuser}
+      POSTGRES_PASSWORD: ${PGPASSWORD:-gibpass}
+      POSTGRES_DB: postgres          # 預設管理 database，專案各自獨立
+    ports:
+      - "5432:5432"
+    volumes:
+      - shared_postgres_data:/var/lib/postgresql/data
+      - ./scripts/init-multidb.sql:/docker-entrypoint-initdb.d/01_init.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${PGUSER:-gibuser}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    networks:
+      - shared-postgres-network
+
+volumes:
+  shared_postgres_data:
+    name: shared_postgres_data
+
+networks:
+  shared-postgres-network:
+    name: shared-postgres-network
+    driver: bridge
